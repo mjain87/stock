@@ -20,7 +20,7 @@
    "intra": {
     "session_date": "2026-12-01",
     "bars": 26,
-    "last_bar": "15:29",
+    "last_bar": "15:30",
     "open": 26031.7,
     "high": 26076.75,
     "low": 25864.35,
@@ -71,7 +71,7 @@
    "intra": {
     "session_date": "2026-12-01",
     "bars": 26,
-    "last_bar": "15:29",
+    "last_bar": "15:30",
     "open": 64362.15,
     "high": 64661.75,
     "low": 64019.6,
@@ -103,14 +103,14 @@
    }
   },
   "sensex": {
-   "price": 84702.54,
+   "price": 84483.08,
    "prev": 85021.02,
-   "chg_pct": -0.375,
-   "rsi": 69.97,
-   "ema20": 81615.91,
-   "ema50": 78698.68,
-   "sma200": 77116.48,
-   "macd_hist": 89.969,
+   "chg_pct": -0.633,
+   "rsi": 68.61,
+   "ema20": 81595.01,
+   "ema50": 78690.07,
+   "sma200": 77115.38,
+   "macd_hist": 75.964,
    "atr": 1187.5,
    "pivot": 84603.02,
    "r1": 85439.03,
@@ -121,22 +121,22 @@
    "lo20": 74978.12,
    "intra": {
     "session_date": "2026-12-01",
-    "bars": 25,
-    "last_bar": "15:14",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 84892.41,
     "high": 84979.31,
-    "low": 84231.87,
-    "last": 84702.54,
-    "ema9": 84557.5,
-    "ema21": 84506.69,
-    "rsi15": 61.2,
+    "low": 83699.66,
+    "last": 84483.08,
+    "ema9": 84518.63,
+    "ema21": 84492.94,
+    "rsi15": 50.27,
     "or_ready": true,
     "lv_next": {
-     "p": 84637.91,
-     "r1": 85043.95,
-     "s1": 84296.5,
-     "r2": 85385.35,
-     "s2": 83890.46
+     "p": 84387.35,
+     "r1": 85075.04,
+     "s1": 83795.39,
+     "r2": 85667.01,
+     "s2": 83107.69
     },
     "or_high": 84979.31,
     "or_low": 84529.19,
@@ -181,34 +181,34 @@
    "chg_pct": -0.443
   },
   "ftse": {
-   "price": 10751.7695,
+   "price": 10724.9902,
    "prev": 10695.2002,
-   "chg_pct": 0.529
+   "chg_pct": 0.279
   },
   "dax": {
-   "price": 25522.3691,
+   "price": 25559.5391,
    "prev": 25373.6797,
-   "chg_pct": 0.586
+   "chg_pct": 0.732
   },
   "crude": {
-   "price": 83.21,
+   "price": 83.69,
    "prev": 82.4,
-   "chg_pct": 0.983
+   "chg_pct": 1.566
   },
   "gold": {
-   "price": 3680.0,
+   "price": 3682.1001,
    "prev": 3665.8,
-   "chg_pct": 0.387
+   "chg_pct": 0.445
   },
   "usdinr": {
-   "price": 92.515,
+   "price": 92.51,
    "prev": 92.988,
-   "chg_pct": -0.509
+   "chg_pct": -0.514
   },
   "dxy": {
-   "price": 104.193,
+   "price": 104.187,
    "prev": 104.39,
-   "chg_pct": -0.189
+   "chg_pct": -0.194
   },
   "us10y": {
    "price": 4.923,
@@ -216,9 +216,9 @@
    "chg_pct": -0.263
   },
   "vix": {
-   "price": 15.8225,
+   "price": 15.7725,
    "prev": 16.16,
-   "chg_pct": -2.088
+   "chg_pct": -2.398
   }
  },
  "oi": {},
@@ -403,8 +403,10 @@
   ],
   "global_score": 0.417
  },
- "updated": "2026-12-01T09:59:55+00:00",
+ "updated": "2026-12-01T12:11:34+00:00",
  "errors": [
-  "nse session: HTTP Error 403: Forbidden"
+  "nse session: HTTP Error 403: Forbidden",
+  "news india: HTTP Error 503: Service Unavailable",
+  "news global: HTTP Error 503: Service Unavailable"
  ]
 }
