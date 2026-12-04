@@ -1,15 +1,15 @@
 {
  "indices": {
   "nifty": {
-   "price": 25698.6,
+   "price": 25711.7,
    "prev": 25648.5,
-   "chg_pct": 0.195,
-   "rsi": 62.02,
-   "ema20": 25270.97,
-   "ema50": 24494.79,
-   "sma200": 24004.05,
-   "macd_hist": -57.527,
-   "atr": 360.09,
+   "chg_pct": 0.246,
+   "rsi": 62.18,
+   "ema20": 25272.21,
+   "ema50": 24495.31,
+   "sma200": 24004.11,
+   "macd_hist": -56.691,
+   "atr": 360.07,
    "pivot": 25649.75,
    "r1": 25818.75,
    "r2": 25989.0,
@@ -19,22 +19,22 @@
    "lo20": 24296.3,
    "intra": {
     "session_date": "2026-12-04",
-    "bars": 13,
-    "last_bar": "12:07",
+    "bars": 19,
+    "last_bar": "13:36",
     "open": 25677.65,
     "high": 25802.35,
     "low": 25457.15,
-    "last": 25698.6,
-    "ema9": 25709.27,
-    "ema21": 25678.69,
-    "rsi15": 54.2,
+    "last": 25711.35,
+    "ema9": 25708.61,
+    "ema21": 25690.91,
+    "rsi15": 55.06,
     "or_ready": true,
     "lv_next": {
-     "p": 25652.7,
-     "r1": 25848.25,
-     "s1": 25503.05,
-     "r2": 25997.9,
-     "s2": 25307.5
+     "p": 25656.95,
+     "r1": 25856.75,
+     "s1": 25511.55,
+     "r2": 26002.15,
+     "s2": 25311.75
     },
     "or_high": 25683.85,
     "or_low": 25567.45,
@@ -52,14 +52,14 @@
    }
   },
   "banknifty": {
-   "price": 64050.55,
+   "price": 64108.35,
    "prev": 63275.7,
-   "chg_pct": 1.225,
-   "rsi": 64.83,
-   "ema20": 62026.15,
-   "ema50": 59510.19,
-   "sma200": 56915.63,
-   "macd_hist": -70.033,
+   "chg_pct": 1.316,
+   "rsi": 65.03,
+   "ema20": 62031.66,
+   "ema50": 59512.46,
+   "sma200": 56915.91,
+   "macd_hist": -66.344,
    "atr": 1148.5,
    "pivot": 63428.87,
    "r1": 63933.78,
@@ -70,22 +70,22 @@
    "lo20": 56718.2,
    "intra": {
     "session_date": "2026-12-04",
-    "bars": 13,
-    "last_bar": "12:07",
+    "bars": 19,
+    "last_bar": "13:36",
     "open": 63284.5,
     "high": 64374.2,
     "low": 62618.45,
-    "last": 64050.55,
-    "ema9": 63987.85,
-    "ema21": 63747.6,
-    "rsi15": 64.27,
+    "last": 64110.15,
+    "ema9": 64082.99,
+    "ema21": 63904.4,
+    "rsi15": 62.04,
     "or_ready": true,
     "lv_next": {
-     "p": 63681.07,
-     "r1": 64743.68,
-     "s1": 62987.93,
-     "r2": 65436.82,
-     "s2": 61925.32
+     "p": 63700.93,
+     "r1": 64783.42,
+     "s1": 63027.67,
+     "r2": 65456.68,
+     "s2": 61945.18
     },
     "or_high": 63318.25,
     "or_low": 62835.4,
@@ -103,14 +103,14 @@
    }
   },
   "sensex": {
-   "price": 83932.8,
+   "price": 83879.92,
    "prev": 83367.37,
-   "chg_pct": 0.678,
-   "rsi": 63.94,
-   "ema20": 82129.08,
-   "ema50": 79250.73,
-   "sma200": 77110.43,
-   "macd_hist": -185.444,
+   "chg_pct": 0.615,
+   "rsi": 63.76,
+   "ema20": 82124.05,
+   "ema50": 79248.66,
+   "sma200": 77110.17,
+   "macd_hist": -188.818,
    "atr": 1193.72,
    "pivot": 83515.18,
    "r1": 84029.14,
@@ -121,22 +121,22 @@
    "lo20": 78520.56,
    "intra": {
     "session_date": "2026-12-04",
-    "bars": 12,
-    "last_bar": "11:52",
+    "bars": 18,
+    "last_bar": "13:21",
     "open": 83623.68,
     "high": 84177.22,
     "low": 82967.88,
-    "last": 83932.8,
-    "ema9": 83889.04,
-    "ema21": 83721.51,
-    "rsi15": 60.0,
+    "last": 83883.61,
+    "ema9": 83870.46,
+    "ema21": 83778.28,
+    "rsi15": 57.0,
     "or_ready": true,
     "lv_next": {
-     "p": 83692.63,
-     "r1": 84417.38,
-     "s1": 83208.05,
-     "r2": 84901.97,
-     "s2": 82483.3
+     "p": 83676.24,
+     "r1": 84384.59,
+     "s1": 83175.26,
+     "r2": 84885.57,
+     "s2": 82466.9
     },
     "or_high": 83654.93,
     "or_low": 83292.35,
@@ -171,14 +171,14 @@
    "chg_pct": -0.196
   },
   "nikkei": {
-   "price": 60047.7812,
+   "price": 59944.7305,
    "prev": 61609.8984,
-   "chg_pct": -2.535
+   "chg_pct": -2.703
   },
   "hangseng": {
-   "price": 22289.6309,
+   "price": 22234.7891,
    "prev": 22536.6191,
-   "chg_pct": -1.096
+   "chg_pct": -1.339
   },
   "ftse": {
    "price": 10926.5,
@@ -191,24 +191,24 @@
    "chg_pct": 0.044
   },
   "crude": {
-   "price": 83.88,
+   "price": 83.49,
    "prev": 84.36,
-   "chg_pct": -0.569
+   "chg_pct": -1.031
   },
   "gold": {
-   "price": 3669.2,
+   "price": 3655.6001,
    "prev": 3770.8999,
-   "chg_pct": -2.697
+   "chg_pct": -3.058
   },
   "usdinr": {
-   "price": 93.04,
+   "price": 92.96,
    "prev": 92.9859,
-   "chg_pct": 0.058
+   "chg_pct": -0.028
   },
   "dxy": {
-   "price": 105.1,
+   "price": 105.188,
    "prev": 105.04,
-   "chg_pct": 0.057
+   "chg_pct": 0.141
   },
   "us10y": {
    "price": 5.076,
@@ -216,9 +216,9 @@
    "chg_pct": 0.0
   },
   "vix": {
-   "price": 15.45,
+   "price": 15.3275,
    "prev": 15.31,
-   "chg_pct": 0.914
+   "chg_pct": 0.114
   }
  },
  "oi": {},
@@ -324,11 +324,18 @@
     "score": -1.0
    },
    {
-    "title": "India’s Central Bank Surprises With Outsized Rate Hike - WSJ",
+    "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears - WSJ",
     "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
-    "date": "Fri, 04 Dec 2026 04:50:00 GMT",
-    "score": 0.0
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+    "date": "Fri, 04 Dec 2026 06:30:00 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Crude Oil Futures Fall on Profit Booking - Rediff MoneyWiz",
+    "source": "Rediff MoneyWiz",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcENEbDZVT08yZHpUZDJ0cU9kWUwwT056bUpzX2dHWktZVnJ3TEgzYzl4VWlNN05jYTlCTmZTMTZjcVFJdHlkWFh6d2tmcERkZm14ZXVwSkJsa0dBSEgyejcyc2h0Yk9iSnZpVGNMWEF0V0h2TWZzdUtBeVJHX1VJeko2cThvTlFCVkZOWGNZRlM3QXRsN2tF0gGcAUFVX3lxTE1IWnR3QUNPZDdnTzlOcVJkU1dZdGM4bEYwUml3RV9lSmxjWHpWZGU5bmU3NGxnVzk2dHNEVkFXUE1jMUU2clREOVBzajU2VXhhRVlMN3hLVmt3d1g3UjM3ejkzX2RvX0hVQmdlejNOQTRmdjFBbElzWHhPdFhab25oQlFiVGVjTjNPLW9HUjI1VjRPUGJHbXZhYXFuSw?oc=5",
+    "date": "Fri, 04 Dec 2026 07:57:25 GMT",
+    "score": -1.0
    },
    {
     "title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - StoneX",
@@ -338,31 +345,31 @@
     "score": 0.0
    },
    {
-    "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSUM2V0dFQk5EUEgtQ214bTh4ejdGVzdmcmpfN2NpdzgtZmxnTWRjUDVkSkFuOHBOLVFqal9XOWY1V2pJaEN4bURtVGp5NThLS2NvcWtGSklEa3lPbkYzU2xiaVVyTjJkd1g4Vkk5Wk5YRWFubmdGY2QtU0taS2pNUFJMNjFEWWxwMmV2Nzh4c3ZQb3ItcTNJM2Fac0Fnd3hNY0R2R1Bwd2pIZFg0cXYyT1luMnZyRzlmYmVnRGg5LWVRaFZLbjZwNUxyQ2JSTW84NGxfb1NYU09Xa25HQktENjdic2RuNl9jOXhrNElWXzRzOWVnWEphWnNDMkdfRk5zZjk2YXI3bGwxZ9IBjwJBVV95cUxOV2ZoUjlKNURnMG5zQWRpRXcxVEV2OXZmU1NlNFl2bWV4MWM1Zm4wSlA1WWdhUy05VXhFa3ZBallydHIzX3lYQWZVOTduNmd3ejNTeTFoTlNmS2F1Q28xOEZneTJHTU5pVGFHeWlLd09ZM0lmUE0ydzFHUHpIS1hkeTFQc3NGTENQaUp5TEZmMDVNcGFNQzJaWHBPd1VUN3p1ZXh5V2tWUk1yUVlhMVZmZVRrTENIdE16dmtsUzR0MU1GVUpJMF9ZMEFoQUwyVTA0Nkp2d1JWTzJ5SlJfXzkwQ1J4am1WNmVPeFhQVm1VYmYxbzQ3Q1RxOXd0V0xuQWRLcUFSUzU1MEtpNzE5YlNN?oc=5",
-    "date": "Fri, 04 Dec 2026 05:45:31 GMT",
+    "title": "US trade deal, lower crude oil prices to aid CAD, says RBI Governor - ThePrint",
+    "source": "ThePrint",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU3ByRmJUM3hVbjVKOWRIaUJiUkJWYjFOZXNMellDaFpxa3hpWjY3UERENHNsaXRVWktTLWZLeDlXZ3Vic2EzS213UG43cEx5VFNBeGlsYTVzWWpoVjY5TWlqWEhCTkFERG9sUWdEREFtbFh3Z2lWMVZjYWRMQkhCMjBwSEhPZW50TGRVS1FiVFpZQk9ERmJMazZHWHN2QmtiR1J3MNIBqgFBVV95cUxQNFZWemVCRmM3eWdRaUMtR1pCb05IRkE4RFR6dExiZkxBdFRhRHY4OS1sck1OMjFfdkptZkNTOEhpVWp1TjZueV9XY3hwNFBOaUFFeXVQTjVVSTY5STdXSERmTG5rakphYU9JYTAxOEtXbUloejdDN183dHZsT0tMVGEzaFIzeFFFc0JhcVBGUVQ2OWZ2Z1hKSEVxS0V1Ri1tYWlfSV9VTWRFZw?oc=5",
+    "date": "Fri, 04 Dec 2026 06:47:47 GMT",
     "score": 0.0
-   },
-   {
-    "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue - YourStory.com",
-    "source": "YourStory.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0NYQ2k0Y2Z1MGswbHlxdmk1RnZESUVUSUlkWGs1RXY4eDVhVnpBNzdxT1o3aEw1WWpsMG5XSmVtbG50Nmtxb05GTnV6MHhUNFhRbFFOUmlFa1NTV201N3dKTm9GVkNMMWNoYzEtZ3pBU3hseFE2WWdLWFAxU0R5M3ZWTFkzcEdRbzA1RklUM3BTa2Vrc3FMQVJiN0kwLUNIam40VTY3S003V2ZZNDY2RUJRWmM?oc=5",
-    "date": "Fri, 04 Dec 2026 02:15:00 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Asian Markets Today: Kospi Stares At Bull Market, Nikkei Gains As Chip Stocks Rally - NDTV Profit",
-    "source": "NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmtFcER4YmN2ZnlWdEhWMjNrRWJaVFViRDdXc2lnaHN1Q0dFWlJXZWpMMURXaFFDZS1UdXdIbnE0dVF5S2o2RnV6aHpKcXMyOEdlR0VqR09ZVk54cXV6eHJQX1RhSURMZEE2LXFrTGRRUFhlV3lKc1NGeS0tbWtpdFg1c1ZlMENfQ0dRVG9GTE14czNCN2hQcmdxV2x0WE1sUy1KZzhsU1UyTmI2Y2RIb1BWaURZc2YtWldod3dhTzk0MTjSAcsBQVVfeXFMTk5YZHl4OXFLc09HaENpTHNXS0Z3a2ZfZVZJdGY5SDFrM0dyUGoyNUFCc1QyM1BnYmJnRWYtS0k3VDAzX0E4OHhNNllOWjI3d1V1dWV2T3hGSmE0LTlGN2NZOGF6QWwzZTVsZHhvelpCQURTZzFHNjJHZEN5OHZIS0lrT1g1aXJCc3NCTXNvSjZGeXlzeU5xZXRkOTU4VHBoQ0o0cENsUENiRWNVcHJfeHFDSlNjNG5jODAxbGQwR1pURUw2TWMxclQ2N0k?oc=5",
-    "date": "Fri, 04 Dec 2026 01:07:53 GMT",
-    "score": 1.0
    },
    {
     "title": "Bitcoin hits 2-year low as Wall Street swings after Nvidia CEO's Senate grilling - The Times of India",
     "source": "The Times of India",
     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQcVd0aUg2SjMzX0R2a2hyNDVHMW9qb0VWbVVHZWVpSy1FRDV2a1pYNjhJMk1NSVFPSGpPV0ViaXBfb0gxRGlWbzAydmhHUXliY1ZXMm5tWG9jdjVJWHB2ZDZmejZidHI5MklXdDVJS0VsdFpWenRMeWJqZnFhRWp1MjV3dzFxTHo2ZkFnVlhDQ2I1UVQ2R2lCZUxVQkozRXkwalVRV2UzQTI3T0wtZVl6MGZvejRWcVJfd0NZbkpBRkoxY0ZkSEJFbEZGOHQ3RzdtZ0JlSFowOFZ6c1RuWnJwT0pNYnBVQW9Xa3VQRzFmaWR3ZldJa3AwY0JWREJKb2M3TFhjbzhYRjlGbzZMa21fYnJxVmlabXBTUXZSZ3hjR21UTTBVV0tVdGpsRG1GUlJvXzVWMF9ETkEtUXhDWThNOXpha2FXLU5xMm45R2FueWk0b1XSAYgCQVVfeXFMTTVkNTBVT2hsYk5WYTBUbUxWSGdqRXJtemNfLVY4WDJla0VJbHotX2ZZb2llZkotMldobW1VS2lmcWhza3lEeVNDa0hFNElBVmhSRGVtSUZ6QmVwWFBBeEdOY016MHhCdDNhakJVRnlLeDlFOTRMWjdYeEVUakZYbDhXeGxudl9TWGpsZW9vcHliN3ZTQWhDSlRVYk56UV9iMFJucGxhZzFFbzZQdmlOaHI2RWVXUXl1YzMwXzBkelRjTGhRdnFtcEt0SWlPbUhna0MwYncyOUMtN2ptWjJ6VjZoLWhoZWx4b2lXZG9WUEhhOEsxS2VadHpyRGRGRGxyZ1RyMklCbC1z?oc=5",
     "date": "Fri, 04 Dec 2026 04:56:00 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "KOSPI Plunges on Wall Street AI Revenue Warning; Breaks 5,600 Intraday as Samsung Electronics, SK Hynix Fall Over 3% - BigGo Finance",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRQkhFOFZ1dDlfN0lldjVWazEwd21OU01zeFVOU2JKUUc1cVh5cEFqMEZBR1k5XzliVWYtbHdGY01ELTBtTmYwcTFrbHpaZEJEZkNYZkd2Y0tDemYzandxMnRQU01KN2FocUI3LWh1YUJhVldpa2c?oc=5",
+    "date": "Fri, 04 Dec 2026 05:05:00 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue - YourStory.com",
+    "source": "YourStory.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0NYQ2k0Y2Z1MGswbHlxdmk1RnZESUVUSUlkWGs1RXY4eDVhVnpBNzdxT1o3aEw1WWpsMG5XSmVtbG50Nmtxb05GTnV6MHhUNFhRbFFOUmlFa1NTV201N3dKTm9GVkNMMWNoYzEtZ3pBU3hseFE2WWdLWFAxU0R5M3ZWTFkzcEdRbzA1RklUM3BTa2Vrc3FMQVJiN0kwLUNIam40VTY3S003V2ZZNDY2RUJRWmM?oc=5",
+    "date": "Fri, 04 Dec 2026 02:15:00 GMT",
     "score": 0.0
    },
    {
@@ -380,11 +387,11 @@
     "score": 0.0
    },
    {
-    "title": "KOSPI Plunges on Wall Street AI Revenue Warning; Breaks 5,600 Intraday as Samsung Electronics, SK Hynix Fall Over 3% - BigGo Finance",
-    "source": "BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRQkhFOFZ1dDlfN0lldjVWazEwd21OU01zeFVOU2JKUUc1cVh5cEFqMEZBR1k5XzliVWYtbHdGY01ELTBtTmYwcTFrbHpaZEJEZkNYZkd2Y0tDemYzandxMnRQU01KN2FocUI3LWh1YUJhVldpa2c?oc=5",
-    "date": "Fri, 04 Dec 2026 05:05:00 GMT",
-    "score": -1.0
+    "title": "WTI crude oil settles at $84.36 as sellers eye the 200-hour moving average - investingLive",
+    "source": "investingLive",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2p6N2Fob2d4RE1LRkc3NloyV09EaUF6a2pOS2tkTmViQWljdVROSGRER1M5TmMwbmVZcDNLWGVWOW04eXJxUzF2MWZiTGFiZFFIOTRKUjR4WFdLRzhOUDdGQ1VrbjNRNEZpR0Jmd2F3eVFCYTFtNGw4R2tCNTd5eDNsOXR2VkJYMktxX3ZObnZ5aE9HdnFib2hyV3NaTVFNbWUwbHBhUGFLZVM1R05RaUZ3?oc=5",
+    "date": "Thu, 03 Dec 2026 19:43:28 GMT",
+    "score": 0.0
    },
    {
     "title": "Wall Street gears up for 23/5 trading: What investors need to know - TradingView",
@@ -392,19 +399,13 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFSTmU5Y1VmY2ZxYWRYeTl4WEZTaDdtcHRGb25oVjE2MGFuRUNMSG9QcWowUk1UMDJrM2oyV2s1OUFHT09GVEpySXdRQVZycWd3QVFZVC1GdkxEVmZCMi1ka0RlcE5TUi1PQ0ljek83eEdNTFBXb0VRbEN0T25pR3RQV3dNTXNOM2dHM3BvcHBobUlWNTRlQklEaUNZZEx0QWVvUFNQcDU2bmpxc19GSzNsVFZPNHdkeS13Vk1UWXpxbDV0cXJSVUp0V0QtVUdE?oc=5",
     "date": "Fri, 04 Dec 2026 06:00:00 GMT",
     "score": 0.0
-   },
-   {
-    "title": "WTI crude oil settles at $84.36 as sellers eye the 200-hour moving average - investingLive",
-    "source": "investingLive",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2p6N2Fob2d4RE1LRkc3NloyV09EaUF6a2pOS2tkTmViQWljdVROSGRER1M5TmMwbmVZcDNLWGVWOW04eXJxUzF2MWZiTGFiZFFIOTRKUjR4WFdLRzhOUDdGQ1VrbjNRNEZpR0Jmd2F3eVFCYTFtNGw4R2tCNTd5eDNsOXR2VkJYMktxX3ZObnZ5aE9HdnFib2hyV3NaTVFNbWUwbHBhUGFLZVM1R05RaUZ3?oc=5",
-    "date": "Thu, 03 Dec 2026 19:43:28 GMT",
-    "score": 0.0
    }
   ],
-  "global_score": -0.083
+  "global_score": -0.333
  },
- "updated": "2026-12-04T06:37:59+00:00",
+ "updated": "2026-12-04T08:07:01+00:00",
  "errors": [
-  "nse session: HTTP Error 403: Forbidden"
+  "nse session: HTTP Error 403: Forbidden",
+  "news india: HTTP Error 429: Too Many Requests"
  ]
 }
