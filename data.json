@@ -1,14 +1,14 @@
 {
  "indices": {
   "nifty": {
-   "price": 25928.45,
+   "price": 25865.65,
    "prev": 25963.35,
-   "chg_pct": -0.134,
-   "rsi": 64.41,
-   "ema20": 25490.93,
-   "ema50": 24708.1,
-   "sma200": 24008.22,
-   "macd_hist": -63.419,
+   "chg_pct": -0.376,
+   "rsi": 62.85,
+   "ema20": 25484.95,
+   "ema50": 24705.64,
+   "sma200": 24007.9,
+   "macd_hist": -67.427,
    "atr": 324.13,
    "pivot": 25948.47,
    "r1": 26056.73,
@@ -19,29 +19,29 @@
    "lo20": 25054.4,
    "intra": {
     "session_date": "2026-12-10",
-    "bars": 5,
-    "last_bar": "10:08",
-    "open": 25899.8,
+    "bars": 12,
+    "last_bar": "11:58",
+    "open": 25891.3,
     "high": 26008.15,
     "low": 25832.65,
-    "last": 25930.8,
-    "ema9": 25920.01,
-    "ema21": 25920.85,
-    "rsi15": 51.13,
+    "last": 25865.65,
+    "ema9": 25874.07,
+    "ema21": 25890.53,
+    "rsi15": 44.12,
     "or_ready": true,
     "lv_next": {
-     "p": 25923.87,
-     "r1": 26015.08,
-     "s1": 25839.58,
-     "r2": 26099.37,
-     "s2": 25748.37
+     "p": 25902.15,
+     "r1": 25971.65,
+     "s1": 25796.15,
+     "r2": 26077.65,
+     "s2": 25726.65
     },
     "or_high": 26008.15,
     "or_low": 25832.65,
     "prev_close": 25911.65,
     "prev_high": 26041.85,
     "prev_low": 25840.2,
-    "gap_pct": -0.046,
+    "gap_pct": -0.079,
     "lv_prev": {
      "p": 25931.23,
      "r1": 26022.27,
@@ -52,14 +52,14 @@
    }
   },
   "banknifty": {
-   "price": 64286.55,
+   "price": 64325.25,
    "prev": 64295.95,
-   "chg_pct": -0.015,
-   "rsi": 65.29,
-   "ema20": 62765.35,
-   "ema50": 60213.64,
-   "sma200": 56987.88,
-   "macd_hist": -172.39,
+   "chg_pct": 0.046,
+   "rsi": 65.49,
+   "ema20": 62769.03,
+   "ema50": 60215.16,
+   "sma200": 56988.07,
+   "macd_hist": -169.92,
    "atr": 998.46,
    "pivot": 64284.17,
    "r1": 64582.53,
@@ -70,22 +70,22 @@
    "lo20": 60723.1,
    "intra": {
     "session_date": "2026-12-10",
-    "bars": 5,
-    "last_bar": "10:08",
+    "bars": 12,
+    "last_bar": "11:58",
     "open": 64102.45,
     "high": 64490.8,
     "low": 64008.45,
-    "last": 64286.55,
-    "ema9": 64229.67,
-    "ema21": 64225.36,
-    "rsi15": 52.95,
+    "last": 64326.35,
+    "ema9": 64277.41,
+    "ema21": 64247.99,
+    "rsi15": 54.86,
     "or_ready": true,
     "lv_next": {
-     "p": 64261.93,
-     "r1": 64515.42,
-     "s1": 64033.07,
-     "r2": 64744.29,
-     "s2": 63779.58
+     "p": 64275.2,
+     "r1": 64541.95,
+     "s1": 64059.6,
+     "r2": 64757.55,
+     "s2": 63792.85
     },
     "or_high": 64490.8,
     "or_low": 64008.45,
@@ -103,14 +103,14 @@
    }
   },
   "sensex": {
-   "price": 84390.81,
+   "price": 84363.4,
    "prev": 84512.45,
-   "chg_pct": -0.144,
-   "rsi": 64.86,
-   "ema20": 82884.46,
-   "ema50": 80014.44,
-   "sma200": 77129.63,
-   "macd_hist": -233.628,
+   "chg_pct": -0.176,
+   "rsi": 64.65,
+   "ema20": 82881.85,
+   "ema50": 80013.36,
+   "sma200": 77129.49,
+   "macd_hist": -235.377,
    "atr": 1078.4,
    "pivot": 84553.43,
    "r1": 84884.71,
@@ -121,22 +121,22 @@
    "lo20": 81288.75,
    "intra": {
     "session_date": "2026-12-10",
-    "bars": 4,
-    "last_bar": "09:52",
+    "bars": 11,
+    "last_bar": "11:43",
     "open": 84384.0,
     "high": 84804.55,
     "low": 84221.74,
-    "last": 84390.81,
-    "ema9": 84476.61,
-    "ema21": 84498.71,
-    "rsi15": 44.59,
+    "last": 84364.01,
+    "ema9": 84377.46,
+    "ema21": 84426.65,
+    "rsi15": 45.78,
     "or_ready": true,
     "lv_next": {
-     "p": 84472.37,
-     "r1": 84722.99,
-     "s1": 84140.19,
-     "r2": 85055.17,
-     "s2": 83889.56
+     "p": 84463.43,
+     "r1": 84705.12,
+     "s1": 84122.32,
+     "r2": 85046.24,
+     "s2": 83880.63
     },
     "or_high": 84804.55,
     "or_low": 84221.74,
@@ -161,7 +161,7 @@
    "chg_pct": 0.014
   },
   "nasdaq": {
-   "price": 24063.3828,
+   "price": 24063.3809,
    "prev": 24026.1094,
    "chg_pct": 0.155
   },
@@ -171,14 +171,14 @@
    "chg_pct": -0.007
   },
   "nikkei": {
-   "price": 59917.0,
+   "price": 59822.0703,
    "prev": 59354.9883,
-   "chg_pct": 0.947
+   "chg_pct": 0.787
   },
   "hangseng": {
-   "price": 22439.5996,
+   "price": 22433.8398,
    "prev": 22443.2891,
-   "chg_pct": -0.016
+   "chg_pct": -0.042
   },
   "ftse": {
    "price": 10978.2002,
@@ -191,24 +191,24 @@
    "chg_pct": 0.84
   },
   "crude": {
-   "price": 81.95,
+   "price": 82.1,
    "prev": 82.01,
-   "chg_pct": -0.073
+   "chg_pct": 0.11
   },
   "gold": {
-   "price": 3808.2,
+   "price": 3797.5,
    "prev": 3801.8,
-   "chg_pct": 0.168
+   "chg_pct": -0.113
   },
   "usdinr": {
-   "price": 92.5625,
+   "price": 92.6975,
    "prev": 92.5423,
-   "chg_pct": 0.022
+   "chg_pct": 0.168
   },
   "dxy": {
-   "price": 104.692,
+   "price": 104.655,
    "prev": 104.65,
-   "chg_pct": 0.04
+   "chg_pct": 0.005
   },
   "us10y": {
    "price": 4.937,
@@ -216,9 +216,9 @@
    "chg_pct": -1.339
   },
   "vix": {
-   "price": 14.235,
+   "price": 14.2275,
    "prev": 14.45,
-   "chg_pct": -1.488
+   "chg_pct": -1.54
   }
  },
  "oi": {},
@@ -237,18 +237,18 @@
     "score": 0.0
    },
    {
+    "title": "Share Market Today, Dec 10: Sensex Up, Nifty Down at Open - HDFC Sky",
+    "source": "HDFC Sky",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlJjdUNIVGtwZEF0UktmWUo1bkFZeU9jMDVnQzhZaTJ5RHFfc1JwQW5KZi0xb0k0bTVHOXBCZWc4THhKVi0zNHlDazQ2cjB6bk4tZE9udnM0eTFXV0ZXN0NrZmhEbG53bTFYcy1QUng4MmlHMGJyQ0IwM1NzUF9aUENNbnc3Xy1zSXVrc0VSUVhwWTFnSjM4YkpLS0o5WXZBYVFOdzNGdkZYR2pkM1NqQjdNZW9UUk04VUR5R1hTeURlUQ?oc=5",
+    "date": "Thu, 10 Dec 2026 04:43:02 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open In Red, US Fed Hikes Interest Rate - NDTV",
     "source": "NDTV",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5",
     "date": "Thu, 10 Dec 2026 03:19:48 GMT",
     "score": 0.0
-   },
-   {
-    "title": "Stock Market Today: Gift Nifty Hints at Weak Opening - HDFC Sky",
-    "source": "HDFC Sky",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3loVDJCd05nX29LOTBLUWxmSzJDcTRaZEZKRzRnUjZaNlhrNG5DbXhOZFh1MllUbFVhQjY4UDB0LS1MZEhSOERMT0t0Ny1malVjdU9FYkRnN0ZIMHlhMEZEMWg1NTEwYXNJMllBWlNWS1FOWEZsSlVMa1RHVTVRUlVMVmdTUWN3RzNQRVk4TzhsMU42Sy1qX0Z1T29kLXhRcjdGWGQ1V3pHZ2NWcU85dm9vcHo3ZXM5bDk4M2EyaE0?oc=5",
-    "date": "Thu, 10 Dec 2026 03:29:49 GMT",
-    "score": -1.0
    },
    {
     "title": "Nifty 22750 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
@@ -258,11 +258,11 @@
     "score": 0.0
    },
    {
-    "title": "Gift Nifty at 25,955 signals negative opening for Indian markets - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2hLOGpzSkRvdXhlLVZaSC13ZXRWRmZzTWY4QU1HbjFOYXhpRkRoVmRYaWxTRlFrbW9IcU9xR21udHQ2dDEyY1RHOVhlQktHcVZmUmpJYUtaaVEzV1dzRzY5UkVKbzUwRGQxOUxvaklrcUxUYkRSNEJnUUFOc3RJLTNDR2hBUjlYbzRtNXAxQklrQzJ2bWx5d05rREVhVmxwc0xYUHduX2xrcmFYdFRMYVgyV0Q5RDRvTVJRLUNKYU81OGk4UV9v0gHOAUFVX3lxTE1obW9sQ09oTzR3X3JkVmNzeW5fYldWWG1YUkMwc3FENHVOeWEtOXhjRUlNZ0JUUnljVFdWZ251VTlmQlBLLTJrbFFKX1ZuOUtXVmxtaUM2UHp5ZkZpOWVBZXUxOGRqeTA4d3RaS1c1SzNCMElQdDVoMkh2Wmk3UkNTZ3hfUFAxQ0VvTzI5Si1QcnlJSXRpaEJ4S3JGdW9fTFVERWFsU01EYWV2NzJ5cFpfRl9hck04Y01YOHNuOXU5dEdmZWhjY1lmb3QwNndn?oc=5",
-    "date": "Thu, 10 Dec 2026 02:08:29 GMT",
-    "score": -1.0
+    "title": "Nifty 23700 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUtEZlI4VGgyeWpMV3VwbWJ0el9ETXVyUEpWemVaUFlQUktIeVRBSklMWmM5cFpQb01yTHV5UHF2bXk5dGNVc3l3ZlgwcDQtelFKdVBad3hJSFA2T0tLZjBqbENheWEyNzNaV0pxclFmWlFvd21GTU41elpzWGotYWd0WQ?oc=5",
+    "date": "Thu, 10 Dec 2026 04:28:40 GMT",
+    "score": 0.0
    },
    {
     "title": "Nifty 25000 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
@@ -286,11 +286,11 @@
     "score": 0.0
    },
    {
-    "title": "Nifty 24200 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
+    "title": "Stock Market Update 10 December 2026: Sensex Gains Over 250 Pts; Nifty 50 Above 26,000 in Early Trading - Kotak Neo",
     "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVWpxeUpTR2tHUENTSjNPYXgxQUtEeTh0ZF9GQXRFU2RaaTdxT0tzOWlvVEhxUzZWN1kxTW1iU0FZdnFid2Y5dTVlNV9UMmQ3bk4xR2F2dHBZYi1JSTQtRzdvTkZIcm9aXzlnV0Q1cDFPWldsblQtYm1tX1Z4YW5IRmVZRQ?oc=5",
-    "date": "Wed, 09 Dec 2026 19:14:17 GMT",
-    "score": 0.0
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVmRFaDk3UmxJMnpFQWdYMlEyelZmWXJ0Q1ZyZG10X3FTQUFoTlFWelhoV3p6YXd0Qzk1dXAyYlQ2aVpDTVlpbmo1cE5ZRzFublplU3UxSHZRQWJRdkUzV3EyWnY0bjdqU0lKeVJEdzVDY3RpdXpNeFYxTDJWN2ZWeV8wWHZEcVpQYUdDNXpPYkppVEk0QVF2TDVHWEFOeHI2ajI5TmJWVHBYdTF4eHp0cjZmeFhDNnAtbWtCaXZORWpYdGFTRGxPeTVxUXQwanZOVkp0dlZRcUpncXM?oc=5",
+    "date": "Thu, 10 Dec 2026 05:06:12 GMT",
+    "score": 1.0
    },
    {
     "title": "Pre-Market 10 December 2026: GIFT Nifty Signals Negative Opening as Markets Assess Fed Rate Hike and 2027 Outlook - Kotak Neo",
@@ -300,28 +300,28 @@
     "score": -1.0
    },
    {
+    "title": "Nifty 24200 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVWpxeUpTR2tHUENTSjNPYXgxQUtEeTh0ZF9GQXRFU2RaaTdxT0tzOWlvVEhxUzZWN1kxTW1iU0FZdnFid2Y5dTVlNV9UMmQ3bk4xR2F2dHBZYi1JSTQtRzdvTkZIcm9aXzlnV0Q1cDFPWldsblQtYm1tX1Z4YW5IRmVZRQ?oc=5",
+    "date": "Wed, 09 Dec 2026 19:14:17 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Sensex 77300 PE 10 DEC 2026: Option Premium, OI & Price - Kotak Neo",
     "source": "Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjJTSi05TnhHODdwX2d3cGFTd3lHRGdwQnd2MXBsQkFCVnZ5TVpSUWs3dTE1czRjUEU0NWNFUjZhVWk0RmozYVp2dEo3UXN3dkhKR2JyUXpzbzE4SVZOR042blVEQVdhSjhKMEJTYV9zVFl5bmt0Z3JLX0ItRU5ucWhZX0JnQQ?oc=5",
     "date": "Wed, 09 Dec 2026 12:09:18 GMT",
     "score": 0.0
-   },
-   {
-    "title": "Nifty 25800 PE 15 DEC 2026: Option Premium, OI & Price - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTQtTjd4UmV5ekNrOTBCMUY4R3c2NjRsMU9qYmxyWV9Mbmdxbl9WNU40TllGTy1iTWdFQnZyd1FjbzJ4Y3k4VU1HaWdsOEJOdFI3d3FNbFBZLTdfN2kyU2toeU1FMHpidEw5VmpEY0pWQi15Y1FZTlMxeGpHRlBodVFINA?oc=5",
-    "date": "Wed, 09 Dec 2026 20:33:12 GMT",
-    "score": 0.0
    }
   ],
-  "india_score": -0.25,
+  "india_score": 0.0,
   "global": [
    {
-    "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-    "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-    "date": "Wed, 09 Dec 2026 22:52:00 GMT",
-    "score": -1.0
+    "title": "Crude oil price today: Brent futures edge up despite US inventory build-up - BusinessLine",
+    "source": "BusinessLine",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYk1SVUdqSjRRNHBSdlpLYnZGMnJoZHRCVmhHQUhudTYxVkFIMHhCcm5RV21hSUlwR0RjSVFjVHJtMmhmNHo2SU53U2JZbWh3bDdxQnJxNDRsUTBhSjFzLVV5YkxRakNXQVNSd2VBWkRmRXJ2aHlIT0s1SEZ2dzZNQTdvR3RWSlFFeTNLUGIwRHBabjRiVkktVVJDYXg1S29iS05nYXRoU0NLcGhNdHZ6MktkQWJiS3RyNkFHbUFmWURiWUpHRnhBMi1oUkl3UmI1U1NNTDFR0gHcAUFVX3lxTE4tLVpXOFp0MWRkX2hZZnFiRVFFc042MGxCMWZDX2NqRHFQQmFFdGQ0WHZnOFl5WkM1enh6ME1DeTdJUVRsUzRtVTNEX0R3SVBwMmJWUk5XSnVHMmhBTHoxOFJOQmtOdk93QTVzUkJBLVBfcnZ1STJzZmxRbXk0dU9LZXJLcVlndUw0UFphLWtDSWVFTVJPQk41Zk1rUTdkNU9NaWJKV1huU25RWGxJN29PMHFWa2MxZnRsWE9yaG1nZ0RDb1VOR3Mxci14ZG5XT3JNQnhpMFp3SHRkeHM?oc=5",
+    "date": "Thu, 10 Dec 2026 04:23:55 GMT",
+    "score": 0.0
    },
    {
     "title": "Crude Oil Settles Lower Following EIA Report - WSJ",
@@ -331,24 +331,24 @@
     "score": -1.0
    },
    {
-    "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-    "source": "EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-    "date": "Thu, 10 Dec 2026 02:54:52 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Brent crude oil futures trade flat after US inventory build-up - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYk1SVUdqSjRRNHBSdlpLYnZGMnJoZHRCVmhHQUhudTYxVkFIMHhCcm5RV21hSUlwR0RjSVFjVHJtMmhmNHo2SU53U2JZbWh3bDdxQnJxNDRsUTBhSjFzLVV5YkxRakNXQVNSd2VBWkRmRXJ2aHlIT0s1SEZ2dzZNQTdvR3RWSlFFeTNLUGIwRHBabjRiVkktVVJDYXg1S29iS05nYXRoU0NLcGhNdHZ6MktkQWJiS3RyNkFHbUFmWURiWUpHRnhBMi1oUkl3UmI1U1NNTDFR0gHcAUFVX3lxTE4tLVpXOFp0MWRkX2hZZnFiRVFFc042MGxCMWZDX2NqRHFQQmFFdGQ0WHZnOFl5WkM1enh6ME1DeTdJUVRsUzRtVTNEX0R3SVBwMmJWUk5XSnVHMmhBTHoxOFJOQmtOdk93QTVzUkJBLVBfcnZ1STJzZmxRbXk0dU9LZXJLcVlndUw0UFphLWtDSWVFTVJPQk41Zk1rUTdkNU9NaWJKV1huU25RWGxJN29PMHFWa2MxZnRsWE9yaG1nZ0RDb1VOR3Mxci14ZG5XT3JNQnhpMFp3SHRkeHM?oc=5",
-    "date": "Thu, 10 Dec 2026 04:23:55 GMT",
-    "score": 0.0
+    "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "source": "AP News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "date": "Wed, 09 Dec 2026 22:52:00 GMT",
+    "score": -1.0
    },
    {
     "title": "US Fed Meeting Updates: 5 Key Things to Watch After the Federal Reserve Raises Interest Rates by 25 Basis Points - Kotak Neo",
     "source": "Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNDJPeTZxOU93UGxKUHNVZVlpRy10c25adlhjenpidmdsSWFpMFBEUU1pWGRiMVBXM0NHOGtUNFJEVm9MYU8tb3JqSk5YcFNPVHRwd0VKVlRycms5MmVxMG5rajJGdnRMVElqZm1EWkRXSjZCOHNJUjNXMHZOVTJ5Tk9zMF91YjQ4Z2YzdGR0TEVHUXN3TXh0cE9LVHQ5MzUwS3VnejZFWG82TVY5ZWNDdGdHOHBZRURVVEVReG9YMHBtem5ROWIwUG1WWHJCUGkza1NKTjVpME93QUVGWnVyMDdvdG1yRnRFWHktYjFn?oc=5",
     "date": "Thu, 10 Dec 2026 03:48:10 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+    "source": "EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+    "date": "Thu, 10 Dec 2026 02:54:52 GMT",
     "score": 0.0
    },
    {
@@ -380,17 +380,17 @@
     "score": 0.0
    },
    {
+    "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+    "date": "Thu, 10 Dec 2026 04:38:00 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Wall Street Won’t Sleep - The Atlantic",
     "source": "The Atlantic",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWhIYm9mUUg4d2U4SkczeGRBQW5JaGlWZ1h6c20wdzJ2THR6WXRpc09uYlctcDFDeVFLaXQ5N2dXakZfN0hCdTZzalRjMzBTak92WTg1V1BVaWVsdjk4aS1ORF9JRUIwdXREdjRrWGd1cHc5NXdvMGZHY3VUMzFzTlhDTnVaUUdJNW9GN1NJQThJQQ?oc=5",
     "date": "Thu, 10 Dec 2026 00:52:00 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
-    "source": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
-    "date": "Thu, 10 Dec 2026 02:33:00 GMT",
     "score": 0.0
    },
    {
@@ -403,7 +403,7 @@
   ],
   "global_score": -0.25
  },
- "updated": "2026-12-10T04:38:21+00:00",
+ "updated": "2026-12-10T06:28:43+00:00",
  "errors": [
   "nse session: HTTP Error 403: Forbidden"
  ]
