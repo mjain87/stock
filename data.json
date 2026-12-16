@@ -2,19 +2,19 @@
  "indices": {
   "nifty": {
    "price": 25666.7,
-   "prev": 25931.5,
-   "chg_pct": -1.021,
-   "rsi": 56.36,
-   "ema20": 25564.48,
-   "ema50": 24828.46,
-   "sma200": 24009.78,
-   "macd_hist": -93.029,
-   "atr": 329.22,
-   "pivot": 25925.33,
-   "r1": 26052.57,
-   "r2": 26173.63,
-   "s1": 25804.27,
-   "s2": 25677.03,
+   "prev": 25900.6,
+   "chg_pct": -0.903,
+   "rsi": 55.98,
+   "ema20": 25594.37,
+   "ema50": 24870.15,
+   "sma200": 24011.42,
+   "macd_hist": -94.759,
+   "atr": 320.59,
+   "pivot": 25922.02,
+   "r1": 26028.78,
+   "r2": 26156.97,
+   "s1": 25793.83,
+   "s2": 25687.07,
    "hi20": 26150.55,
    "lo20": 25104.8,
    "intra": {
@@ -53,21 +53,21 @@
   },
   "banknifty": {
    "price": 63250.95,
-   "prev": 64391.65,
-   "chg_pct": -1.772,
-   "rsi": 55.48,
-   "ema20": 63061.68,
-   "ema50": 60632.75,
-   "sma200": 57029.45,
-   "macd_hist": -289.606,
-   "atr": 1029.22,
-   "pivot": 64324.57,
-   "r1": 64749.68,
-   "r2": 65107.72,
-   "s1": 63966.53,
-   "s2": 63541.41,
+   "prev": 64081.75,
+   "chg_pct": -1.296,
+   "rsi": 55.08,
+   "ema20": 63151.29,
+   "ema50": 60766.73,
+   "sma200": 57044.0,
+   "macd_hist": -311.81,
+   "atr": 999.56,
+   "pivot": 64291.75,
+   "r1": 64633.45,
+   "r2": 65185.15,
+   "s1": 63740.05,
+   "s2": 63398.35,
    "hi20": 65193.4,
-   "lo20": 61488.0,
+   "lo20": 61765.45,
    "intra": {
     "session_date": "2026-12-16",
     "bars": 26,
@@ -104,19 +104,19 @@
   },
   "sensex": {
    "price": 83528.36,
-   "prev": 84602.55,
-   "chg_pct": -1.27,
-   "rsi": 56.55,
-   "ema20": 83189.11,
-   "ema50": 80472.14,
-   "sma200": 77142.14,
-   "macd_hist": -324.47,
-   "atr": 1114.07,
-   "pivot": 84560.44,
-   "r1": 85022.56,
-   "r2": 85442.57,
-   "s1": 84140.43,
-   "s2": 83678.31,
+   "prev": 84459.91,
+   "chg_pct": -1.103,
+   "rsi": 56.11,
+   "ema20": 83301.69,
+   "ema50": 80627.09,
+   "sma200": 77150.37,
+   "macd_hist": -332.627,
+   "atr": 1081.36,
+   "pivot": 84552.38,
+   "r1": 84891.96,
+   "r2": 85324.02,
+   "s1": 84120.32,
+   "s2": 83780.74,
    "hi20": 85230.97,
    "lo20": 81698.63,
    "intra": {
@@ -126,17 +126,17 @@
     "open": 84124.57,
     "high": 84459.91,
     "low": 83522.15,
-    "last": 83537.32,
-    "ema9": 83607.48,
-    "ema21": 83748.23,
-    "rsi15": 33.45,
+    "last": 83528.36,
+    "ema9": 83605.68,
+    "ema21": 83747.41,
+    "rsi15": 32.78,
     "or_ready": true,
     "lv_next": {
-     "p": 83839.79,
-     "r1": 84157.43,
-     "s1": 83219.68,
-     "r2": 84777.55,
-     "s2": 82902.03
+     "p": 83836.8,
+     "r1": 84151.46,
+     "s1": 83213.7,
+     "r2": 84774.56,
+     "s2": 82899.05
     },
     "or_high": 84332.45,
     "or_low": 83818.98,
@@ -156,49 +156,49 @@
  },
  "global": {
   "sp500": {
-   "price": 6984.5801,
-   "prev": 7066.1699,
-   "chg_pct": -1.155
+   "price": 6893.46,
+   "prev": 6984.5801,
+   "chg_pct": -1.305
   },
   "nasdaq": {
-   "price": 23308.75,
-   "prev": 23587.9609,
-   "chg_pct": -1.184
+   "price": 23106.4297,
+   "prev": 23308.75,
+   "chg_pct": -0.868
   },
   "dow": {
-   "price": 48499.5508,
-   "prev": 48993.8789,
-   "chg_pct": -1.009
+   "price": 47713.5117,
+   "prev": 48499.5508,
+   "chg_pct": -1.621
   },
   "nikkei": {
    "price": 58033.1094,
-   "prev": 58683.5586,
-   "chg_pct": -1.108
+   "prev": 58198.2109,
+   "chg_pct": -0.284
   },
   "hangseng": {
    "price": 21956.8105,
-   "prev": 22332.3691,
-   "chg_pct": -1.682
+   "prev": 22126.3594,
+   "chg_pct": -0.766
   },
   "ftse": {
-   "price": 10529.04,
-   "prev": 10757.7002,
-   "chg_pct": -2.126
+   "price": 10531.2402,
+   "prev": 10604.9004,
+   "chg_pct": -0.695
   },
   "dax": {
-   "price": 24958.4707,
-   "prev": 25358.3203,
-   "chg_pct": -1.577
+   "price": 24960.6406,
+   "prev": 25141.7695,
+   "chg_pct": -0.72
   },
   "crude": {
-   "price": 76.94,
+   "price": 78.2,
    "prev": 76.08,
-   "chg_pct": 1.13
+   "chg_pct": 2.787
   },
   "gold": {
-   "price": 3668.3999,
+   "price": 3657.8,
    "prev": 3738.1001,
-   "chg_pct": -1.865
+   "chg_pct": -2.148
   },
   "usdinr": {
    "price": 92.08,
@@ -206,34 +206,34 @@
    "chg_pct": -0.112
   },
   "dxy": {
-   "price": 106.341,
-   "prev": 105.92,
-   "chg_pct": 0.397
+   "price": 106.318,
+   "prev": 105.72,
+   "chg_pct": 0.566
   },
   "us10y": {
-   "price": 4.859,
-   "prev": 4.883,
-   "chg_pct": -0.491
+   "price": 4.879,
+   "prev": 4.839,
+   "chg_pct": 0.827
   },
   "vix": {
    "price": 14.5775,
-   "prev": 14.97,
-   "chg_pct": -2.622
+   "prev": 14.25,
+   "chg_pct": 2.298
   }
  },
  "oi": {},
  "fii_dii": {
-  "date": "15-Dec-2026",
-  "fii_net": 1068.2,
-  "dii_net": -2475.95
+  "date": "16-Dec-2026",
+  "fii_net": 1984.41,
+  "dii_net": -426.36
  },
  "news": {
   "india": [
    {
-    "title": "Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD News",
-    "source": "DD News",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzF4ODdKRGZDSjVjTXd2QjJteGx6NlJkWDE3aC1ZUndYbTZqNnp1aUlPUHJ5bW9ucTYxbE9mWXUxYkpteVU1ZFhOdlFxNi0wVzZERjhZbFd1RjMtMUM4cXBWRjZ0LUIzaF9jWXB4UEhGUTRKbnIzV3VzemtFc0NOQnZOYXNiYnhtWFZacF9RTndhazBhV2c?oc=5",
-    "date": "Wed, 16 Dec 2026 10:52:13 GMT",
+    "title": "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag - The Hindu",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3hwRWxSUVZiVlNkMXFNY21MNWZ0RlJfUVB4RXRCcW4tdERsbGRRRks5cENscEFmVTZYM1dSam50MWluYW1NMzcxRFBZRjNjV2pFcmhlZ2VyR25Razkzdlh6UnZBYi1hN1BVNENOZnZnc3YtZHRiQkxjaFRVZEx2R2xzZFNGQ3RUSF83dF80X0xnaEYxSlRpb3ZaLV9SbXZLSm9BQjJMSHdLbWsxVFpGT0hZNkhtWWUyNnpJeE5KSkJrd9IByAFBVV95cUxNYzI1TFZ2am5jTm1FMVJsb3YyZlkwSzdmUU41NkxkQzZ5aF91YzNCMGF3WXFnQ1hkZ1c4dzViM2dnTVZ5TkgzaFFQN19hakh6YkdhQi05MHNCazE2YzZ6elBhcVE1eTRnTy05N3JpQ3BMVUFxemcxNUM3SDBLSm5rM1N3MTRwdkFXM1dhMHhSTEZBd0lwSFJMdnVpejZ1cUlXbmNfRlBSVldvSlcwY0NaUzZtbXJKYWRXckdUVElCYmpEMk5wbm1NTQ?oc=5",
+    "date": "Wed, 16 Dec 2026 11:19:22 GMT",
     "score": -1.0
    },
    {
@@ -244,25 +244,53 @@
     "score": 1.0
    },
    {
-    "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
+    "title": "Sensex opens lower, Nifty slips below key 25,800 mark - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNWVYd2gwS0V4RmJIYzl4RHZLeVFEc05pWWhfdjhrY1NDWE9ydXBzWmZKMDlrRXZsaWNZS3B2TWtzZkttNXpEYVRTV01LODNXMG1VSXVyeDlReW1teVBQUXd3MW5hY3BaZnN1bVpVOG1wcEUwMlRsWDh6c1Q4bjFmdU1GRQ?oc=5",
+    "date": "Wed, 16 Dec 2026 04:31:11 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India",
+    "source": "Fortune India",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFlZZEl6MjUxZXlGNWVzcVhzWWdVbWpHM3dfQ1E3bXhreER1dWgyRGN6U3dhc3NQOFBOUUE1VG5MY2s5Q1M0dlVZLWNXZVNlZXRnZEU5alZPeFozcDU2dkhKdHR0WnJtdWZhZXJtN01jZy0wV3cwZTZJN0JqN2FEME1yWUk2eDZ0VkR0eE5VanE4TnppekJTYy1KZWFSNGJ4UFdfQmlJcjV0LUx5S2EwTGh1ckJ6TFZ6TFd0NzdjZ2PSAc4BQVVfeXFMTVhiUXp2RXN3QkFmRGwxbEc2VDJvaUpOVWdYeUV1STBZS1hjSEh2bkx2ZGNhWUhnUXBsQU9TZEoxY01pbmZ5amNTeUVXYjdoR3FENTVMbmt3VDEzYnYySldGN2xTLXo1Z0MwQXJYQkVhWGlXemdTRG5QZy1Dc19mbVVQbEhIcVhNbGxJbW1sdFNFNktZemc2MTJrcVMxQ241akVGVFh6cGYtWEp0b3djTzEzZVhPMkFZUG1rcUdSUVZFVE41Mlg3TUhvWFAwbHc?oc=5",
+    "date": "Wed, 16 Dec 2026 11:18:25 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Sensex, Nifty crash over 1%: PSU banks plunge 4%, IT stocks slide 3% as selling grips D-Street - CNBC TV18 - LinkedIn",
+    "source": "LinkedIn",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEcxV0NBZzczeDVLYkJKZmpONV85by1TMXFqaDA5RWJjRUhHZXQxT09haTZQNGhGLWJpN0NJbkRDanJhcllLbVVuTE4zazlQb1FFbHhob2NmanNYZnZBNEp6MkFEZy1zNnc4SXVaNTlCUUhWY2tnWGpmTTdEYzFZNlIzLXcxS3VfM3BLZzhJeU9WMmpEMnktNFJIM01wN21oSXNlemVyWWEwTEc0UFFYeW9CNTlCT1ZX?oc=5",
+    "date": "Wed, 16 Dec 2026 10:23:20 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons - NDTV Profit",
+    "source": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbGNYNW41QmVnZHFibnNJZUhYdGNzdWtBTm1LZ0dRd3o0MjM4YUpGR2dDcnV5cHRxZVdTZVQ2Zjhkb1B0LU85Y2E3dDJPclhwYmVEU1c4RExOVmRPMGFOYjE2aWpvNXdlbDRYUmphTGw2bk4xT0FFcERtSzVUWDg1Ync1R2xHeVN5UGZKNkl5TWtPZ05mR3RyZGNrdnFXSDJFblJ6VUNLY0dwSUR2YWhwX281NjhLaHZ5bEd2V2ZGVTIwdzZGZ2k4U3g2S3M4YmZJenhhemEteUhmenJadzhjMXlFNnFoRHViUHlhZGxqam9LdXRPS2NWQjRDNTA1RHNKZXF0YVBmZ1A3RkJZeGlqYk5XMkRMbXdKZjF1Z2pHNNIBpwJBVV95cUxObE9tV2VoUWt2a1RNVVVjY1JaVzdpUmpmY043VlZDcGdJZDVGMEMwM0I1OEtGWGEtMEdkQko1ZXAtbkFkNUl0S3ZmeDQtb2hVZEszR3RvamRQMXZ0U1BnQm95Mkxib2plUFNiamFUT19tYTAzMlRFY0FieWVYWmlxdWVRX0hubWRITm1fWWNURWc4M2UzQ2MzZGZLVzNFWDhaMTM1dGQzTVBGMGFHSVBoVmd1RGt1eVBhMjlZWlJfREZVUjNRMURDYkVfa1N4ZVdPLXdrMTMteWg3ZUZZeDlVNWs0cnRHT0lJZnBFUkhnejkxYkd2RGhvRWNDczZURFVlSXZBeV9SYkZDMEdhUk1oYlMzYmpWSGNJemtKNDU4dFZQaG0ydlFn?oc=5",
+    "date": "Wed, 16 Dec 2026 04:58:37 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag - TradingView",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1ZWaVQ1VGNUcmJHUkdFRkp2Z1dPYW43SjlDQVNkT0w5UlNkSlZNOHktT0tuWkRRdjg5VGg0UXBTb1dNQlBSbFlERWZtemZ1SW92TjZRMFdqUXZIZl9NY1p4Rm16a2dKMUx5TXFPb09seml0b3E2eVRreENYQi1neDBMUEdaWUNXLXdRLVd2eU1ScFNoX2dWUmJCUkM5b2haWTB1ZmpVRFVWenNVbTh5OHdzMHBFZFp2SW1HT2Yyb2lPQUkxUC1paVhn?oc=5",
+    "date": "Wed, 16 Dec 2026 13:55:56 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points - The New Indian Express",
+    "source": "The New Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWF2eGNOejZTY3E3U0x0T2pRdmxIYkNCZVZiWlpDRldpSjgwbTRiWFlmNno3N3pyNTJaV1R6NkllTEZycWNVLWQxQjgxZlBBV2R0U1lIZjBrZlp5TzJkSXUwYmdrN1E1NEtSZVlOQ2FhY0xiaWxjdldBUVdvU0t2dDI0Y0F5Y3c2ckZKMlNxdzhMTUVnY19VRWptc1p4TGxzVTNfdHpYd05YMTU4RmVvdEFlblVFSUNQcG91VUFTUG1RRTlCTmJRMlFmenZPbUxINGEtaVB1LVB6d9IB5wFBVV95cUxNNUZqaGJWMjhyRk9tbi0zOWtBWkVPZC14eWtiWmduOFE4TXVCYzk4MVZiRUF6T2xydTdaZmZ1ZzBRVENvVDhDMHNoWVBfeFlVTmVEdmw4Z3o2cW5RVkgzN0piMEVpREtodktpWUwwX2RXTW5oajFlZXVrNUNwNUxMalFzMFVoLUpvNlI3Y1lwLURXeC1nblczQW00YUdDUjhiTjJzc2NJaXZIYTl2YzFkTU10cndOM3IyVVphQlJVMlV3dURuTXVaUy1USFdIcHU5bzU1Wlo2VDRYM2JYMkR2Mks3MjQxcGM?oc=5",
+    "date": "Wed, 16 Dec 2026 13:33:09 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
     "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-    "date": "Wed, 16 Dec 2026 07:28:23 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
-    "date": "Wed, 16 Dec 2026 05:23:01 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag - The Hindu",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3hwRWxSUVZiVlNkMXFNY21MNWZ0RlJfUVB4RXRCcW4tdERsbGRRRks5cENscEFmVTZYM1dSam50MWluYW1NMzcxRFBZRjNjV2pFcmhlZ2VyR25Razkzdlh6UnZBYi1hN1BVNENOZnZnc3YtZHRiQkxjaFRVZEx2R2xzZFNGQ3RUSF83dF80X0xnaEYxSlRpb3ZaLV9SbXZLSm9BQjJMSHdLbWsxVFpGT0hZNkhtWWUyNnpJeE5KSkJrd9IByAFBVV95cUxNYzI1TFZ2am5jTm1FMVJsb3YyZlkwSzdmUU41NkxkQzZ5aF91YzNCMGF3WXFnQ1hkZ1c4dzViM2dnTVZ5TkgzaFFQN19hakh6YkdhQi05MHNCazE2YzZ6elBhcVE1eTRnTy05N3JpQ3BMVUFxemcxNUM3SDBLSm5rM1N3MTRwdkFXM1dhMHhSTEZBd0lwSFJMdnVpejZ1cUlXbmNfRlBSVldvSlcwY0NaUzZtbXJKYWRXckdUVElCYmpEMk5wbm1NTQ?oc=5",
-    "date": "Wed, 16 Dec 2026 11:19:22 GMT",
-    "score": -1.0
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
+    "date": "Wed, 16 Dec 2026 04:38:22 GMT",
+    "score": 0.0
    },
    {
     "title": "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
@@ -272,46 +300,18 @@
     "score": -1.0
    },
    {
-    "title": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
-    "source": "NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
-    "date": "Wed, 16 Dec 2026 10:29:06 GMT",
+    "title": "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low - The Hindu",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNXk5cUhiNmNjaXZvMXhEeVh6enh6Vlh1OHNGcWhZaUFhd2ZuTW43TG1kQ2s0RVR5M1dlZTV6TlRBMFJrR2ItTG1ydFFGVUhJTkFzMFdzVFJoVG8yc2l5eHBaY0F3TW1xd1NQYnNwSFpqMU5vRmF1Rms2a2h1SnRGT05YZ2UxSGZKSHVLM0I2MkRPcnE5cUJla01hb3htdXpTdE1TblBjSlo2TmVJbG9faFRrM2Q1cTdTa1FsS1pKX1ZZWGd1a09KMFYwaUtncVRMMnpTYUJrczVTajNyZjdrZWtlV3Q3QTNKTEHSAfABQVVfeXFMTUV0SjExc2hnc1JXb25qWTlnRzl0cEtKNU85Q3pjYmI5OXNXS1poZU5wZ2N1a1lYZ1RSVTNrSFIyM3dBZFVHTlBHQUFBeEhDRTY4bERMNE1oWGN3Q3JGQ0h6SUlXQmRWdFRoaHAxNkFsVjQ2VlpOSGhrYUh0WW9salNhdlFWSkZRRUJoZUFmNzdfbHVCQUVrakVYM2tPc0FlQWkzcUZjSU9RVzZSd3pSeXNLT1J0TXhmNXhzbWdnMHBtcXBNY1RhSXFZQkVCSmkySFBuSHpndnJzeDBSLVNpWkwyR2VmVTVFaUhWVlY0bndn?oc=5",
+    "date": "Wed, 16 Dec 2026 13:40:09 GMT",
     "score": -1.0
    },
    {
-    "title": "Sensex opens lower, Nifty slips below key 25,800 mark - DD News",
-    "source": "DD News",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNWVYd2gwS0V4RmJIYzl4RHZLeVFEc05pWWhfdjhrY1NDWE9ydXBzWmZKMDlrRXZsaWNZS3B2TWtzZkttNXpEYVRTV01LODNXMG1VSXVyeDlReW1teVBQUXd3MW5hY3BaZnN1bVpVOG1wcEUwMlRsWDh6c1Q4bjFmdU1GRQ?oc=5",
-    "date": "Wed, 16 Dec 2026 04:31:11 GMT",
+    "title": "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag - BusinessLine",
+    "source": "BusinessLine",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRUpyN3BmWHhDVXE0NGVfVFJsRlVOamhCY3V5Qk1vVDJPSU5QOW82bzlNT0FlV1kxUnMzdjVLVWFZMHZTbUxrWjZjbjFXZVFWU2x2aU01VWlhSGI2RTlrazVoQnJldkRBc0t4VUNocjdGZDVQd1VzaW9MeWlfUEZZaGtYc0RkRUZZekRkZGNHMUVhX3Q2RVRUZFhyMGUzMEdvVDE5bEZrYVhIcWJyRzRfQmhQSzNLWVR1UkhnVUQ2Q2dpMUpuYnBpazh3aDlfUzdsTEkw0gHaAUFVX3lxTE1EWDdKbVgycTFDZmRwZ0ZMM3l5UEE4R28wWFlaNU54d1RyZ19MUjFRczB0RHVxZjdFSW1hUVJ5RGJnNnJVUDk0d2JYWkprNzhRWV9GbDhnYmlsbUZjMlZQblFvQXpuYXN0dmZyY3MzSUdnd2pQM1IxRUN0SC15MUl4Y3BZam94LUg3QW5HWmlRdnBzN2lpNERGamQ2N2lfVXN3NzB1RlBjSlByQ21nMERVWk5qYVpnNmtEeTVtR1o4a0JPZklxQlkyZlZLbW9GWVk2bS1PNTllMmpn?oc=5",
+    "date": "Wed, 16 Dec 2026 12:42:24 GMT",
     "score": -1.0
-   },
-   {
-    "title": "Infosys Share Price Falls Over 3% as Nifty IT Stocks Slide. What Is Driving the Sell-Off? - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVTNnbzNHQ1ZxZmtpQm9uTlhqRUNiRmN6S1JUMnNRbFRrR3lSNzdJU045NjJCVUlVUVUxWlVuUVViX21fTTQtWTZlUC0wVjdBMXRRMFJXTHVkZm5JV0YtOTk4RmUteUN4VFdJSzZpejdHdXFhQmw0QmpQWHM0aGIxaGxuVWY2UHd5c0VMT25MdGdJNGVheWx4UjJqY25IWmVjS1Rod2NuQXFOd2dvbWpuTXJEb0pIRDRZbkdPb1Vha1hyMTZrNk4xRmZ5LUQ?oc=5",
-    "date": "Wed, 16 Dec 2026 05:23:34 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R?oc=5",
-    "date": "Wed, 16 Dec 2026 07:47:33 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Why is market falling today? Sensex tumbles over 900 points, Nifty ends below 25,700. 4 key factors behind - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU1J5VWd4dm5GRG5fa3YtVnMtR1puV0QtZE5ERzE1a0EwVW1kWWhjdld4NDBtdUdmaXM1VndsekpNTWp1WEFjZEFjOVM1aTloVU9rOXZoRm0yWVA5dEpRYmNPR0tmRlZsRmFSU01GbklIb2ZEUTZGbzJFS0psSUdPTFNWczdpLXd0VXZLX2RvMkxZTXJFaUVGQ0F6NHJXVG41OUE2MWhCTFNtbVdpN1gtYXZvQ280OVFJVmlwcldodUlmaDd5R2t0aGZJcllDT1p3YU5BMjR0czAyLVdGYWRYcXNTR3RMSXdUazJ2bUpzSThIeVo1VnotbXFOal9adW9sXzV6YXNFd2ljNF9iR09PNzRB0gGXAkFVX3lxTE1sTXpWYjJaOVhLRE5KeHd5VXlZZTctU1pvOG9xTEt3YjJSZGsycENfaDZTQ1lQR085UEFyMXlHcmFaVjdiaEZEX1hzSk93SmphTHc1Q00tamh2blN2eEZrTG1oTThLWUtwUVNMekxNdTRHbGl1THJlQ2pPX0JzV2Y4T2Vtd1dVS0VZRV9WOURqWnNSZ204TkJrMkQyTWlrVmdNWnRjQ1BFTVVNTF9PM3dzeGRnZjZCWkJ0Z1BkNVp5aFlueUVBRkpXU0FocXU5N1BjcWpmaUs0WGViMDFhTGROMXJoeUtiT3c0djhqUmJUQi1VTzVvMC1acmx4VkFZanpGN2FDOTNRTTV5el9XMWU1RFhpSEdqSQ?oc=5",
-    "date": "Wed, 16 Dec 2026 04:29:49 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
-    "date": "Wed, 16 Dec 2026 04:38:22 GMT",
-    "score": 0.0
    }
   ],
   "india_score": -0.75,
@@ -403,9 +403,10 @@
   ],
   "global_score": -0.083
  },
- "updated": "2026-12-16T11:27:27+00:00",
+ "updated": "2026-12-16T14:21:17+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
-  "option chain banknifty: HTTP Error 404: Not Found"
+  "option chain banknifty: HTTP Error 404: Not Found",
+  "news global: HTTP Error 429: Too Many Requests"
  ]
 }
