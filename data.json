@@ -1,15 +1,15 @@
 {
  "indices": {
   "nifty": {
-   "price": 25623.25,
+   "price": 25660.25,
    "prev": 25666.7,
-   "chg_pct": -0.169,
-   "rsi": 54.94,
-   "ema20": 25597.12,
-   "ema50": 24899.68,
-   "sma200": 24010.97,
-   "macd_hist": -107.147,
-   "atr": 312.94,
+   "chg_pct": -0.025,
+   "rsi": 55.82,
+   "ema20": 25600.64,
+   "ema50": 24901.13,
+   "sma200": 24011.16,
+   "macd_hist": -104.786,
+   "atr": 313.67,
    "pivot": 25728.03,
    "r1": 25819.07,
    "r2": 25971.43,
@@ -19,22 +19,22 @@
    "lo20": 25104.8,
    "intra": {
     "session_date": "2026-12-17",
-    "bars": 25,
-    "last_bar": "15:08",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 25596.2,
-    "high": 25669.25,
+    "high": 25678.95,
     "low": 25456.2,
-    "last": 25623.25,
-    "ema9": 25627.73,
-    "ema21": 25627.46,
-    "rsi15": 47.85,
+    "last": 25660.25,
+    "ema9": 25643.14,
+    "ema21": 25635.22,
+    "rsi15": 53.88,
     "or_ready": true,
     "lv_next": {
-     "p": 25582.9,
-     "r1": 25709.6,
-     "s1": 25496.55,
-     "r2": 25795.95,
-     "s2": 25369.85
+     "p": 25598.47,
+     "r1": 25740.73,
+     "s1": 25517.98,
+     "r2": 25821.22,
+     "s2": 25375.72
     },
     "or_high": 25596.2,
     "or_low": 25470.2,
@@ -52,14 +52,14 @@
    }
   },
   "banknifty": {
-   "price": 63505.8,
+   "price": 63579.75,
    "prev": 63250.95,
-   "chg_pct": 0.403,
-   "rsi": 56.54,
-   "ema20": 63185.05,
-   "ema50": 60874.14,
-   "sma200": 57055.21,
-   "macd_hist": -340.324,
+   "chg_pct": 0.52,
+   "rsi": 56.95,
+   "ema20": 63192.1,
+   "ema50": 60877.04,
+   "sma200": 57055.58,
+   "macd_hist": -335.605,
    "atr": 988.35,
    "pivot": 63443.57,
    "r1": 63816.33,
@@ -70,22 +70,22 @@
    "lo20": 61951.1,
    "intra": {
     "session_date": "2026-12-17",
-    "bars": 25,
-    "last_bar": "15:08",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 63175.45,
     "high": 63702.7,
     "low": 62861.15,
-    "last": 63505.8,
-    "ema9": 63535.28,
-    "ema21": 63493.72,
-    "rsi15": 51.39,
+    "last": 63579.75,
+    "ema9": 63571.48,
+    "ema21": 63516.39,
+    "rsi15": 54.88,
     "or_ready": true,
     "lv_next": {
-     "p": 63356.55,
-     "r1": 63851.95,
-     "s1": 63010.4,
-     "r2": 64198.1,
-     "s2": 62515.0
+     "p": 63381.2,
+     "r1": 63901.25,
+     "s1": 63059.7,
+     "r2": 64222.75,
+     "s2": 62539.65
     },
     "or_high": 63219.65,
     "or_low": 62861.15,
@@ -103,15 +103,15 @@
    }
   },
   "sensex": {
-   "price": 83577.11,
+   "price": 83527.41,
    "prev": 83537.32,
-   "chg_pct": 0.048,
-   "rsi": 56.39,
-   "ema20": 83328.69,
-   "ema50": 80743.11,
-   "sma200": 77151.82,
-   "macd_hist": -369.096,
-   "atr": 1055.27,
+   "chg_pct": -0.012,
+   "rsi": 56.1,
+   "ema20": 83323.96,
+   "ema50": 80741.16,
+   "sma200": 77151.57,
+   "macd_hist": -372.268,
+   "atr": 1055.77,
    "pivot": 83773.92,
    "r1": 84098.04,
    "r2": 84658.75,
@@ -121,22 +121,22 @@
    "lo20": 81698.63,
    "intra": {
     "session_date": "2026-12-17",
-    "bars": 24,
-    "last_bar": "14:53",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 83407.57,
     "high": 83662.62,
     "low": 82948.12,
-    "last": 83575.28,
-    "ema9": 83543.25,
-    "ema21": 83518.71,
-    "rsi15": 52.47,
+    "last": 83527.41,
+    "ema9": 83525.09,
+    "ema21": 83512.25,
+    "rsi15": 49.96,
     "or_ready": true,
     "lv_next": {
-     "p": 83395.34,
-     "r1": 83842.56,
-     "s1": 83128.06,
-     "r2": 84109.84,
-     "s2": 82680.84
+     "p": 83379.38,
+     "r1": 83810.64,
+     "s1": 83096.14,
+     "r2": 84093.88,
+     "s2": 82664.88
     },
     "or_high": 83407.57,
     "or_low": 82955.46,
@@ -181,34 +181,34 @@
    "chg_pct": -0.383
   },
   "ftse": {
-   "price": 10522.4297,
+   "price": 10532.79,
    "prev": 10496.5996,
-   "chg_pct": 0.246
+   "chg_pct": 0.345
   },
   "dax": {
-   "price": 25072.0508,
+   "price": 25121.0898,
    "prev": 24823.3691,
-   "chg_pct": 1.002
+   "chg_pct": 1.199
   },
   "crude": {
-   "price": 79.42,
+   "price": 79.21,
    "prev": 78.34,
-   "chg_pct": 1.379
+   "chg_pct": 1.111
   },
   "gold": {
-   "price": 3704.5,
+   "price": 3701.3,
    "prev": 3638.8,
-   "chg_pct": 1.806
+   "chg_pct": 1.718
   },
   "usdinr": {
-   "price": 92.31,
+   "price": 92.2925,
    "prev": 92.01,
-   "chg_pct": 0.326
+   "chg_pct": 0.307
   },
   "dxy": {
-   "price": 106.245,
+   "price": 106.282,
    "prev": 106.62,
-   "chg_pct": -0.352
+   "chg_pct": -0.317
   },
   "us10y": {
    "price": 4.895,
@@ -216,9 +216,9 @@
    "chg_pct": 1.157
   },
   "vix": {
-   "price": 14.205,
+   "price": 14.1625,
    "prev": 14.58,
-   "chg_pct": -2.572
+   "chg_pct": -2.864
   }
  },
  "oi": {},
@@ -338,6 +338,20 @@
     "score": -1.0
    },
    {
+    "title": "Market Quick Take - Chipmakers lead Wall Street rebound while oil climbs again - 17 December 2026 - Saxo",
+    "source": "Saxo",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU3Y4M3ZqZXNkdFZpR0tzTUJobXpJem5FZ0U0cldhSUFvenIzUDd6WlRULUxqVGFUdFJhYTEtY3ZpVFFIWXhqYmowYzNIV25MN0dpNnBhcEt6a0NtTDZpTWs3Q0tOenkyS1NQa2pOZGpqSjFfRS1BeVpmTVd3LTUwSW9oLVNLenhjQXh4TjZWWXkyNExrOGRja1RvMzRyQ051MWNVd1d3d29welBJMEFyLTZKTmtGQkQ3RW9DUERaWGQwZkhjSHdncVd1RmxFcGo2UzZoNlNXUS11TWxSU3dyN0R5d3ROZw?oc=5",
+    "date": "Thu, 17 Dec 2026 08:42:10 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "IndiGo Shares Fall 2% to Emerge as Top Nifty Loser Amid Rising Crude Oil Prices and Recent Flight Disruptions - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTmxTWC0xSGliNEtNamJjd1lyakR3T0FPME1HbU53TGZzUWVEeFI0OTlHak5GbGtwUGUyeDNDVnM3dzhnZHI4eExhTzJScDNKUlBrNWVXNVhabk9hcWlJd19uRHNkUGRjZW9sUXRyV1QzMWhUeXcxOUdBZHl0dDA4YjJJOC05VnpwaElDYlZVTjVZZXBnYURGdVJBdUZESEdlODFNYTV6c25zSDh0MzdiNk8yMmhGMndfbGcxTE1MY2Z5SzY5b3dkV0E0N1hveWQyUDZ1bC16X196RDlJc282aEJaQ1cybS0tVFE?oc=5",
+    "date": "Thu, 17 Dec 2026 07:18:20 GMT",
+    "score": -1.0
+   },
+   {
     "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains - TradingView",
     "source": "TradingView",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZlZyNFF6OXNHSjJCWGpsajVsZFhWazhnVkJuOWRYWXY2dkp0UDZMLWxNc2U0Z1FWRmtMdWF5NDlvc0t5MThwZ1pCX29PZGlVRkhCZEh6bkpZNDk5bzhISGE3UmJQWVBIMW00MkFNV1FZSmhtV0NkUWp1REx5VHBtckEwanpRaWRqVzQxVGdESUMyeVpHNmlMejVqRTN1ZVNFSERfbWp1VFdrZVRKekxkU21sbHBJSVptQ3o5YXJjTWYwMjhDUVg4QTJRa2Q4czBrV1FLallIM0lvNzFPZXc?oc=5",
@@ -366,6 +380,13 @@
     "score": 0.0
    },
    {
+    "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
+    "source": "Rediff MoneyWiz",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGs3bG5zMDZNM0pMNWxFVUdjVUxEQkh6ZGZYYm5heElodHhBOTZJWG90QjhBa2NTUzdFSVFaemN0U2Zwc0EwejVFa3ZOR2YxdmstdEN0cUE1LVpQSjY4QXJOdVlIRE5mSWJCR1dDTlF1eDlDWjdFbmJLQ1ZhSjNPRXZuaEI3dkpsa1ViVXNwYl85NndQMjlpZllLbkNnblk0SWfSAacBQVVfeXFMTndMX3JxU28tWkJpWnhPMjFneHo5QzBZcTl0LUVRSTN5Ujd0UHJEdVpNLWs1QzRoOFFzSHJuU3V6NExxbjRwLTRzOE9HT1dyV3lyUTBhN2RKSGlBVC1yU01Nb1VtbzBWWXVkVkNTNDFrZWxHSHk3M1VIRDBUNjhPNDdENXBvNDBjVEROeWtVY202ZUxFXzYtR3gtdFhKSzN3NFVCYnZhcFU?oc=5",
+    "date": "Thu, 17 Dec 2026 06:20:53 GMT",
+    "score": 1.0
+   },
+   {
     "title": "Stock market's biggest risk in 2027, Wall Street rally, Carlsberg India IPO, mutual funds in November and more - LinkedIn",
     "source": "LinkedIn",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlEwUUt1aVBEU285Y3VLNzVlcWZSaC1VczduYW9zQlJhaTYwbGpVM0tjbFQycWktNTJBbnNKZUxRZ2dra0FKSWtNWjRXQnJlbXI0OXJzbnYwdDBDdmtGWjIyT0daM2E1Y0V0V1lGZnExYVZvYUw1X0VPWDlYZUpicjlMZjR4TjNUWFA5V01sbXhLSjU5UENlWGRxc1c?oc=5",
@@ -378,34 +399,14 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZGRzVhb3BVTDFOVWxHcHVPODA3SHdiVHVrSHJERzdJN2dKeFBiZmJuM1VJWDUyX0U0T01xeDdjWFh3ZTZ5XzVkMU1DTS1QcGRpellWODdzcEhDRUNWS0lZWnF6b3JQWjFGcHZ4d3c3YXpvSDBIV3BCd3dfQVBPYlVSWV9uQ0FSMl9UcHdZN0ZOUUd4RXhBM2FQZWdpZW96bDNnQjQ3UDJTbGJnblozWg?oc=5",
     "date": "Thu, 17 Dec 2026 08:08:21 GMT",
     "score": 0.0
-   },
-   {
-    "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
-    "source": "Rediff MoneyWiz",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGs3bG5zMDZNM0pMNWxFVUdjVUxEQkh6ZGZYYm5heElodHhBOTZJWG90QjhBa2NTUzdFSVFaemN0U2Zwc0EwejVFa3ZOR2YxdmstdEN0cUE1LVpQSjY4QXJOdVlIRE5mSWJCR1dDTlF1eDlDWjdFbmJLQ1ZhSjNPRXZuaEI3dkpsa1ViVXNwYl85NndQMjlpZllLbkNnblk0SWfSAacBQVVfeXFMTndMX3JxU28tWkJpWnhPMjFneHo5QzBZcTl0LUVRSTN5Ujd0UHJEdVpNLWs1QzRoOFFzSHJuU3V6NExxbjRwLTRzOE9HT1dyV3lyUTBhN2RKSGlBVC1yU01Nb1VtbzBWWXVkVkNTNDFrZWxHSHk3M1VIRDBUNjhPNDdENXBvNDBjVEROeWtVY202ZUxFXzYtR3gtdFhKSzN3NFVCYnZhcFU?oc=5",
-    "date": "Thu, 17 Dec 2026 06:20:53 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
-    "date": "Wed, 16 Dec 2026 16:37:12 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "US crude oil inventories down 0.5% in week ending Dec. 11 - Anadolu Ajansı",
-    "source": "Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1JmaTgwV0wzZ0NVN1ItWHpPMlRSVW9BYmVUc25nbzVpbVg5UjlnTjZuUnVLQlE3VW81M1pRbTZqYVp5X215LTNzcnR5SE1nUldUZC1zOXNvZ0tERm9vQmpxb2VkQWctY2hxZ042ak94Wk9TOXhLeG51S1dVTkZvVWpHX0x1R0lGTWVmYS1hbkxBZ2p0Vm1pMUJORnM?oc=5",
-    "date": "Thu, 17 Dec 2026 08:38:32 GMT",
-    "score": 0.0
    }
   ],
   "global_score": 0.0
  },
- "updated": "2026-12-17T09:38:36+00:00",
+ "updated": "2026-12-17T10:24:07+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
-  "option chain banknifty: HTTP Error 404: Not Found"
+  "option chain banknifty: HTTP Error 404: Not Found",
+  "news india: HTTP Error 429: Too Many Requests"
  ]
 }
