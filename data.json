@@ -1,15 +1,15 @@
 {
  "indices": {
   "nifty": {
-   "price": 25791.65,
+   "price": 25728.55,
    "prev": 25660.25,
-   "chg_pct": 0.512,
-   "rsi": 58.38,
-   "ema20": 25618.83,
-   "ema50": 24936.05,
-   "sma200": 24012.99,
-   "macd_hist": -101.096,
-   "atr": 309.23,
+   "chg_pct": 0.266,
+   "rsi": 57.19,
+   "ema20": 25612.82,
+   "ema50": 24933.58,
+   "sma200": 24012.68,
+   "macd_hist": -105.123,
+   "atr": 311.0,
    "pivot": 25598.6,
    "r1": 25741.3,
    "r2": 25822.35,
@@ -19,22 +19,22 @@
    "lo20": 25343.85,
    "intra": {
     "session_date": "2026-12-18",
-    "bars": 25,
-    "last_bar": "15:08",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 25709.6,
-    "high": 25794.8,
+    "high": 25819.05,
     "low": 25543.4,
-    "last": 25791.65,
-    "ema9": 25769.23,
-    "ema21": 25739.54,
-    "rsi15": 62.79,
+    "last": 25728.55,
+    "ema9": 25764.67,
+    "ema21": 25740.46,
+    "rsi15": 49.78,
     "or_ready": true,
     "lv_next": {
-     "p": 25709.95,
-     "r1": 25876.5,
-     "s1": 25625.1,
-     "r2": 25961.35,
-     "s2": 25458.55
+     "p": 25697.0,
+     "r1": 25850.6,
+     "s1": 25574.95,
+     "r2": 25972.65,
+     "s2": 25421.35
     },
     "or_high": 25713.8,
     "or_low": 25543.4,
@@ -52,15 +52,15 @@
    }
   },
   "banknifty": {
-   "price": 63988.25,
+   "price": 63909.6,
    "prev": 63579.75,
-   "chg_pct": 0.643,
-   "rsi": 59.22,
-   "ema20": 63267.92,
-   "ema50": 60999.04,
-   "sma200": 57070.28,
-   "macd_hist": -320.067,
-   "atr": 973.2,
+   "chg_pct": 0.519,
+   "rsi": 58.8,
+   "ema20": 63260.43,
+   "ema50": 60995.96,
+   "sma200": 57069.89,
+   "macd_hist": -325.086,
+   "atr": 975.46,
    "pivot": 63380.87,
    "r1": 63901.58,
    "r2": 64223.42,
@@ -70,22 +70,22 @@
    "lo20": 62546.2,
    "intra": {
     "session_date": "2026-12-18",
-    "bars": 25,
-    "last_bar": "15:08",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 63697.2,
-    "high": 64005.2,
+    "high": 64036.05,
     "low": 63229.55,
-    "last": 63988.25,
-    "ema9": 63908.69,
-    "ema21": 63805.24,
-    "rsi15": 63.89,
+    "last": 63909.6,
+    "ema9": 63907.69,
+    "ema21": 63814.02,
+    "rsi15": 58.24,
     "or_ready": true,
     "lv_next": {
-     "p": 63741.0,
-     "r1": 64252.45,
-     "s1": 63476.8,
-     "r2": 64516.65,
-     "s2": 62965.35
+     "p": 63725.07,
+     "r1": 64220.58,
+     "s1": 63414.08,
+     "r2": 64531.57,
+     "s2": 62918.57
     },
     "or_high": 63697.2,
     "or_low": 63229.55,
@@ -103,15 +103,15 @@
    }
   },
   "sensex": {
-   "price": 83845.63,
+   "price": 83665.76,
    "prev": 83586.55,
-   "chg_pct": 0.31,
-   "rsi": 57.92,
-   "ema20": 83378.74,
-   "ema50": 80865.13,
-   "sma200": 77159.97,
-   "macd_hist": -369.61,
-   "atr": 1036.26,
+   "chg_pct": 0.095,
+   "rsi": 56.9,
+   "ema20": 83361.61,
+   "ema50": 80858.07,
+   "sma200": 77159.07,
+   "macd_hist": -381.09,
+   "atr": 1038.72,
    "pivot": 83401.02,
    "r1": 83855.32,
    "r2": 84124.09,
@@ -121,22 +121,22 @@
    "lo20": 82395.88,
    "intra": {
     "session_date": "2026-12-18",
-    "bars": 24,
-    "last_bar": "14:53",
+    "bars": 26,
+    "last_bar": "15:30",
     "open": 83694.27,
     "high": 83952.59,
     "low": 83170.99,
-    "last": 83843.78,
-    "ema9": 83810.09,
-    "ema21": 83741.06,
-    "rsi15": 58.2,
+    "last": 83665.76,
+    "ema9": 83802.54,
+    "ema21": 83751.03,
+    "rsi15": 46.9,
     "or_ready": true,
     "lv_next": {
-     "p": 83655.79,
-     "r1": 84140.59,
-     "s1": 83358.98,
-     "r2": 84437.39,
-     "s2": 82874.19
+     "p": 83596.45,
+     "r1": 84021.9,
+     "s1": 83240.3,
+     "r2": 84378.05,
+     "s2": 82814.85
     },
     "or_high": 83694.27,
     "or_low": 83170.99,
@@ -181,34 +181,34 @@
    "chg_pct": 0.613
   },
   "ftse": {
-   "price": 10620.75,
+   "price": 10639.7998,
    "prev": 10596.2998,
-   "chg_pct": 0.231
+   "chg_pct": 0.411
   },
   "dax": {
-   "price": 25291.1992,
+   "price": 25299.5293,
    "prev": 25175.5098,
-   "chg_pct": 0.46
+   "chg_pct": 0.493
   },
   "crude": {
-   "price": 79.91,
+   "price": 80.33,
    "prev": 81.51,
-   "chg_pct": -1.963
+   "chg_pct": -1.448
   },
   "gold": {
-   "price": 3671.8,
+   "price": 3663.8999,
    "prev": 3734.6001,
-   "chg_pct": -1.682
+   "chg_pct": -1.893
   },
   "usdinr": {
-   "price": 92.35,
+   "price": 92.31,
    "prev": 92.0952,
-   "chg_pct": 0.277
+   "chg_pct": 0.233
   },
   "dxy": {
-   "price": 106.098,
+   "price": 106.119,
    "prev": 106.05,
-   "chg_pct": 0.045
+   "chg_pct": 0.065
   },
   "us10y": {
    "price": 4.971,
@@ -216,9 +216,9 @@
    "chg_pct": 1.553
   },
   "vix": {
-   "price": 13.4525,
+   "price": 13.3925,
    "prev": 14.16,
-   "chg_pct": -4.996
+   "chg_pct": -5.42
   }
  },
  "oi": {},
@@ -300,21 +300,21 @@
     "score": 0.0
    },
    {
-    "title": "Sensex At 1,00,000, Nifty At 30,000? Check Top 10 Stock Picks For 2027 By ICICI Direct - NDTV Profit",
-    "source": "NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ0UyeFppeFptR2pLU2l4d1JoVF8zOEVMdWJ5M0xnYmNTQlo2V3pOam9ycjR0UHVuOTBrSGEwbHFpUFpoV3l6blpreFZLSnlYenByaDZxZDJ3b2Q3LVJKMnB2Vmx6Z20wT2hjbElhc2FjUy0wVHczb0lMOE5kWURiWmRRd1ctd1BUY09GZHFpT25ubS13LUE3NnkydU5qWXdWN3BXWTJRQlpyMTE5bzVZaEN4VWc1bEIzTlc3SHZCTlJndUFISFdxUGJraGZFa0xqNEFZcm1ZNk05TWVN0gHkAUFVX3lxTE5VU2s2aGRDcnpFekREcTM0blFHSkNSOXQ2T2VLbWR2RFk5THZwQXV1dHc1VU5ra2hZOWo4eXA5c3NCVzY0X1lRa0dfRERzMTkzTTR4aVk1ZUY1WUxxU29iV3RrcWRmbkF2R05Bck43RUM3NGJ0bWxUN1d1Zkk3M3FpeVBZMkltOWljZmxDT3BVMWFPMEJBUHMwWWRybXpXRmxTcFBqZnlpS1JBQ2NrUDhsQzFMZ2Fka21Mano1RXl3bzEtNkhWMkdxWUxfeEV0aEotZDV0OTd0NGcwTnZDQlk2UXFTNw?oc=5",
-    "date": "Fri, 18 Dec 2026 06:43:11 GMT",
-    "score": 0.0
-   },
-   {
     "title": "Sensex, Nifty slip after higher open; IndiGo falls 3.26% - BusinessLine",
     "source": "BusinessLine",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWk5MXhiNDlpVFZ5eGNHNGhIcWJDNGtYVG1OSVN5SFJiRUN2X1lld1kzS3hzalY5b0JPUnpVcFR1UWM0YzV3b1V0LWhuUmM5VFk0Ym55ai1UZ1dTaXdWVzhuc3F0Q25aaHcwM0wxZGdTRFlHTGVmeVhqRjRjeThyakFpSGN6ZTFDdGY2TFZTUjlGODI0cDI1UkxKQmR3YjRYeWEyYks3elNPWkU1ejJsaTFYeGZQT3JV0gG_AUFVX3lxTE9BTDJvUUdOQjlQcW5sd19QdmJSTk5aUVNRcG5KY252QllnOFVsU3dBVFNHSUpla0JpazR2Q3N2MkVpaTBUdFBkTHR6SnJ5aHdCeVpKQWlRZGdLajdPLTNpVzlwU25XanlCT2NFSTRrRzhjNHpRb3J3eGFIVnBKd0xNdjZHeE9kRDEySTNlem9fRjM1TVR4WHdzUk5hTDlkb1p5XzBhZDdJOHdkNVhvdkJDVlVsTS1QbzUybDNCbXpN?oc=5",
     "date": "Fri, 18 Dec 2026 04:13:08 GMT",
     "score": 0.0
+   },
+   {
+    "title": "Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzNUX1ZoVnBDZ2JsRmpOd3VQZ1BCY0xOSjZOY0l6aUF2RzFJeURlNnZlZ1Zsekp4eEl4eWZ1c1VlQlZja2Y3RGllZnZ0ajYtc2czcTMwbmdpWDl1TTdhQmhxalZVdTFyNUwxNWdmT1NrQmJYeG1ZYUlXN1Z1OGxFSHZsbC1rZDZBOWE4ZW12LXR0aUVPQTMxakdYX3RubmZWM010bllqUWZQR0dmeVM4MGU4cURZY0RaMXdocEpHMGJYZXBRbUx5QjRpNERudXQzY25KUmo4c3hfeUxuN09DZ0J5LVY?oc=5",
+    "date": "Fri, 18 Dec 2026 02:42:37 GMT",
+    "score": 1.0
    }
   ],
-  "india_score": 0.111,
+  "india_score": 0.194,
   "global": [
    {
     "title": "Crude oil price today: Futures fall despite attacks on tankers - BusinessLine",
@@ -338,17 +338,17 @@
     "score": -1.0
    },
    {
+    "title": "KOSPI fails to ride Wall Street rally as foreign selling persists - The Korea Times",
+    "source": "The Korea Times",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYlhFR3FGZC1PbXU3V21XRkNKaWhnbGt2VDFLWVhuSEFLblJkQVNYcDZQY1MwNDBYX3FId3lWd2VQd1hrdndpU05VeS1mQ2I0ODVqdmtzbUFlT3ZCSHZrcWNwMFBTMHdpLWVIMDFnSlhnNGVBb0xxalVwcVJFZTFlc2NMdFpnendEQjhKYUJRNXFBR2hoclpwNmtqREY3ZDRWY05vbkpWTEd6bUxub1FFNdIBtgFBVV95cUxQUTdGRTBNd2EwN3Zld2xVOUZKM2Nhd2hEY0VyejFGYllzUEswUXJVMmJ1Z0Z0UTFSdDF2SlNweWpPRWVkbUJnNXF0M2dGV2lGT3B3Vm56TlplTWJubDduanB0MmVwWjAyNmZHcl9lUjlkVG1LQWJ4MGxPODJZLWE5el9kRWlCZjVsamhhVGFSUkk1NmJnY1NTYUhuY0tmNlVCNGNRQ1ZjOVk0NVJabmthdnVLVXdPUQ?oc=5",
+    "date": "Fri, 18 Dec 2026 07:11:02 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus - Kotak Neo",
     "source": "Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzNUX1ZoVnBDZ2JsRmpOd3VQZ1BCY0xOSjZOY0l6aUF2RzFJeURlNnZlZ1Zsekp4eEl4eWZ1c1VlQlZja2Y3RGllZnZ0ajYtc2czcTMwbmdpWDl1TTdhQmhxalZVdTFyNUwxNWdmT1NrQmJYeG1ZYUlXN1Z1OGxFSHZsbC1rZDZBOWE4ZW12LXR0aUVPQTMxakdYX3RubmZWM010bllqUWZQR0dmeVM4MGU4cURZY0RaMXdocEpHMGJYZXBRbUx5QjRpNERudXQzY25KUmo4c3hfeUxuN09DZ0J5LVY?oc=5",
     "date": "Fri, 18 Dec 2026 02:42:37 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "Asian markets mostly rise after Wall Street's AI-led rally - Awaz The Voice",
-    "source": "Awaz The Voice",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ05lQ1ZpbHZUYl9qSVhPZXk2RVZVMXVfLURhdlJFWmxHOHlmaS1NcG9FQWRpYjlFQ3c3dC13MlRPUzM5dEhsNFh2cS1oYmJMMHJhWmptOThjdGx5OTRhYWJwcnFJZE8zMUFXWFpVN3lMcWd2WTNYTHBVN3hBeXplX1h3UTlQbWQ5bHg2dVR4bHhTb0hzUjRFeDRuSU9VaFRMSWlQNmpXVVI1UExlVGhvdw?oc=5",
-    "date": "Fri, 18 Dec 2026 08:22:54 GMT",
     "score": 1.0
    },
    {
@@ -366,25 +366,11 @@
     "score": -1.0
    },
    {
-    "title": "IndiGo shares fall 4% as crude oil prices jump; reports of Adani Group's airline plans add to focus - Upstox",
-    "source": "Upstox",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON281MDlQdE9yMlROT1RpeDdzTkE5X3paSHFJNFJTN0J0ODA0U094b0pEMF9zNVdWQk1JN3YzNlhfNHlPcHpEZVZWNmRudXNyRk1tQXFoXzhyalVkWnZPeUZ1WTRjMVdOcHYwMkNRMmNFV1UxcFZJWEEwVGNXNV9SZzAtNUh1d1VLZUJuMXFPWVZaU0Ffc1ozLS1OdlpvbFg4UGo4WnVRYUZMNV9OSW5icktCOXNWeFFsbzRYLXg3RmRrWGtFampWc3FsWFZJQ2VSa25GWlpTQXlGX2Y3cjFvTUhLTUtyVGdibS1YMzln?oc=5",
-    "date": "Fri, 18 Dec 2026 04:05:07 GMT",
-    "score": 0.0
-   },
-   {
     "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next? - Livemint",
     "source": "Livemint",
     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXF6anZFLWRCbEh0WVUwejVEdGlwSi00SmZfYV9BWGloOWlZbGxLOU9XNnpkdXdkU1o0SWpaVXljMVRiUDgzZEQ3UkVESWNCSUZkUE1zYUJoR0dsMm9vcHg1dkdweGRxcVFVVVFPc3FPbE9rWlJHT1hPVGNyOFRYWU1URWFUZ2ZqZS0tZmF5by1ja0JGRkxoRG40eWdXcjMyMXhOVFFOY082UUJ2TzhoUEtIN1FqYVlOS2VyV3U2VWxKbk1YOVRIZDY5dGM3em1oX3k5U2lIUUs0cHUxUmN3RW5LSEFBeV9GMnRIWGFkRjBlbC1JaXRNRDBZMVJWN2JWcmlxRHFzeEJwdHPSAZACQVVfeXFMTkY4UFRJWFJ2bG5XM0VxcF8wbXY3eHFKYnk2X21NaWV5Rm1CMU1zb1RQWHVTY2NDMXltbkE1TDMxT2FuTGxIcjFBSlNLTzE3TkpPbVoyNEtoR1RFZmhacWN1aUZCeEVtWFFieHo3ZzRMQmlLWmtLd0YtLUsyRzY2RXdTbVdpWFFoWEJhQmtLYUw5cTRsSGFCd2lEc2Z4M1luckUzVnlfUUh4cnBreTl4U2VDZDduWG05N1JoYjhUZVlhQXc5MVhQUXl6a3pDV2NNNXRvVG1QRnNDWm1WOXp0VXdmV2t3RnZOX1lPaVdTX3lzb2Q3S3Q4SEpZdHNKM09JMDR3cV82cEtjVHFmMTA5Mlc?oc=5",
     "date": "Fri, 18 Dec 2026 05:08:33 GMT",
     "score": -1.0
-   },
-   {
-    "title": "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPU0xqdERiajRHdkM2R0lDdEtXbnQzTHZBdWZaUWNmSko3elRUcldCeEFhX0NOTFpjOWs1aGRpZnlXSVdRTEJjeDVyc1A0ZFBTdVlDam53YWR2WDFOOVFNTEVwejFnYUp1LWRXdnNHZlk1SE5xRXdLVTR1Ny13SDU4TlVTdDhYWi1jME9yMEliOVNMZGZNTHU1V2Y5aEl0d0FxeUQwS0dGMV94ZFQ3UnhKOXlfaGRKSXQxQ0ZXdkt3aFNUYUwxTE1DeUIyalFLSXBjalpIeXNUdXA5cURwZTQ3cFg5MUJjVnRLRDFtWGlEQ0RTc3pZV1NlNnRka1RFaWlLeFJKTlRScjJESHpjT19fbWt2blBMdjhfUm5Za9IBogJBVV95cUxNM3RlbXgyajlCdWFVLTZKY3ctZ2J2em9Mb1pYS3BXdGgtUWhCZDN2Z2hBeERZYVBCSjFQbENfbzJxTGNNcUhzTHQ4ZVRNWF8yM3ZNSUUyT1NGdlRwRWJKVTRLZzBQdHN1My01VzVhZ0Q4ZHJDb2Fob0lCLXBVX0hXQjJfWjZDQ1ViVUMzUURqSXBHQmxMN1doRUhKLVdKTUg0VlA5b1RtZUEweFZoaXlNM3daMk9PUTNLRXYySjl2YjRnVEpBMDN1SGExNW5qMmJXME5DSDVDN3p4ZkNWUnhZZ3Z3YUd5YlNfUjduSnBfTFNGa3lqVUpoUDBxdERsWU5PZUpoNVdBc3NYb0s5MDJDQzA4c01ZaDdzbFZsY2dhXzY4QQ?oc=5",
-    "date": "Fri, 18 Dec 2026 05:49:43 GMT",
-    "score": 0.0
    },
    {
     "title": "Crude Oil Prices Rise on Gulf Shipping Attacks, 18 Dec 2026 - CMB News",
@@ -394,16 +380,30 @@
     "score": 1.0
    },
    {
-    "title": "KOSPI fails to ride Wall Street rally as foreign selling persists - The Korea Times",
-    "source": "The Korea Times",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYlhFR3FGZC1PbXU3V21XRkNKaWhnbGt2VDFLWVhuSEFLblJkQVNYcDZQY1MwNDBYX3FId3lWd2VQd1hrdndpU05VeS1mQ2I0ODVqdmtzbUFlT3ZCSHZrcWNwMFBTMHdpLWVIMDFnSlhnNGVBb0xxalVwcVJFZTFlc2NMdFpnendEQjhKYUJRNXFBR2hoclpwNmtqREY3ZDRWY05vbkpWTEd6bUxub1FFNdIBtgFBVV95cUxQUTdGRTBNd2EwN3Zld2xVOUZKM2Nhd2hEY0VyejFGYllzUEswUXJVMmJ1Z0Z0UTFSdDF2SlNweWpPRWVkbUJnNXF0M2dGV2lGT3B3Vm56TlplTWJubDduanB0MmVwWjAyNmZHcl9lUjlkVG1LQWJ4MGxPODJZLWE5el9kRWlCZjVsamhhVGFSUkk1NmJnY1NTYUhuY0tmNlVCNGNRQ1ZjOVk0NVJabmthdnVLVXdPUQ?oc=5",
-    "date": "Fri, 18 Dec 2026 07:11:02 GMT",
+    "title": "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed - The Economic Times",
+    "source": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPU0xqdERiajRHdkM2R0lDdEtXbnQzTHZBdWZaUWNmSko3elRUcldCeEFhX0NOTFpjOWs1aGRpZnlXSVdRTEJjeDVyc1A0ZFBTdVlDam53YWR2WDFOOVFNTEVwejFnYUp1LWRXdnNHZlk1SE5xRXdLVTR1Ny13SDU4TlVTdDhYWi1jME9yMEliOVNMZGZNTHU1V2Y5aEl0d0FxeUQwS0dGMV94ZFQ3UnhKOXlfaGRKSXQxQ0ZXdkt3aFNUYUwxTE1DeUIyalFLSXBjalpIeXNUdXA5cURwZTQ3cFg5MUJjVnRLRDFtWGlEQ0RTc3pZV1NlNnRka1RFaWlLeFJKTlRScjJESHpjT19fbWt2blBMdjhfUm5Za9IBogJBVV95cUxNM3RlbXgyajlCdWFVLTZKY3ctZ2J2em9Mb1pYS3BXdGgtUWhCZDN2Z2hBeERZYVBCSjFQbENfbzJxTGNNcUhzTHQ4ZVRNWF8yM3ZNSUUyT1NGdlRwRWJKVTRLZzBQdHN1My01VzVhZ0Q4ZHJDb2Fob0lCLXBVX0hXQjJfWjZDQ1ViVUMzUURqSXBHQmxMN1doRUhKLVdKTUg0VlA5b1RtZUEweFZoaXlNM3daMk9PUTNLRXYySjl2YjRnVEpBMDN1SGExNW5qMmJXME5DSDVDN3p4ZkNWUnhZZ3Z3YUd5YlNfUjduSnBfTFNGa3lqVUpoUDBxdERsWU5PZUpoNVdBc3NYb0s5MDJDQzA4c01ZaDdzbFZsY2dhXzY4QQ?oc=5",
+    "date": "Fri, 18 Dec 2026 05:49:43 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "News On AIR | December 18, 2026 3:42 PM - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVldSbmNRSHZ5Tl96Z1c3TVZkUWNvOVZTZHNQNDFYTDhQcHRvMC1oLWkyNTk4MDNTUnlnb29tVDc3bmI3VE4tUTlsdkNIaGR0ZGJUa2dDdjc0YXVuc0l0Mjk5RmdtWExoeUhqeW16ZEFpdXhrV2JQc08yVnVCczVKRXR6NVFMRlNxcmRfSnZFVXpvVEJOVVBzNlRYSGNqeXdrZ0lEeTcwVDBHU09XUzg0NFU2QlhvUTJZV0dybkVtbjVnWElKZ05jQXBidXhiWG1xUkRfdGVjTVJOY3Y4UHNkdjVsNXJVNVZhdUpwdFpRWjBXenc?oc=5",
+    "date": "Fri, 18 Dec 2026 10:13:57 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "Crude oil tanker with 15 Indians targeted in Hormuz, all crew members safe: Sonowal - Telegraph India",
+    "source": "Telegraph India",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2dseGVBd3U4OGRuVUZ4WVBPWDFPcENnMHRCWi1tUFQ0dVFXbVdyM2YtLWl1Q1d1X2VtbEhPOFg3eUZMN0NEUG9JdmZrS2JCc25WSXlDaDJwNGRfRy1rTHdfR08yTVozX09jaFlrb3pSNXVMVTNONnVIWmhIeVI4b2dWSXhpNE1ZOFU0TWFDQTlMak5OQ3I0a3MxcXhqSjZmQThtcGFsUENKU2lIWk1pUkZuTkN5NFF6RExkYWd4S2ZVSFFVV1pFOVR30gHPAUFVX3lxTE1ZaHlnSkxPRndZZm02VzN3LWk3WnlwVkxpZ1h1Mm5penJhRDBBUVN0UFZmWkRzTHFlX21URmZFck5ENW1EZUdIa3BGckpPZEtuNERHc3ozV3FNejJ2cVI4dVUtbHpsRVI4XzdhbXItTVdGYnlCeGlpcXhtQURLM3BKRFBNYVVDcWlnaVd1eFRNT1FNclI3Q1JETmtZYU5WZkJZa0NXekIwMk93MGhOOWJlaE51bnFzTTBMX29VcnBiM2p1SGo4VURwUlJwWHUxYw?oc=5",
+    "date": "Fri, 18 Dec 2026 09:20:42 GMT",
     "score": 0.0
    }
   ],
-  "global_score": 0.0
+  "global_score": -0.083
  },
- "updated": "2026-12-18T09:38:15+00:00",
+ "updated": "2026-12-18T10:23:08+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
   "option chain banknifty: HTTP Error 404: Not Found"
