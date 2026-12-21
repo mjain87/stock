@@ -103,14 +103,14 @@
    }
   },
   "sensex": {
-   "price": 83277.82,
+   "price": 83165.62,
    "prev": 83654.4,
-   "chg_pct": -0.45,
-   "rsi": 53.89,
-   "ema20": 83352.65,
-   "ema50": 80952.6,
-   "sma200": 77164.02,
-   "macd_hist": -407.441,
+   "chg_pct": -0.584,
+   "rsi": 53.07,
+   "ema20": 83341.96,
+   "ema50": 80948.2,
+   "sma200": 77163.46,
+   "macd_hist": -414.601,
    "atr": 1014.03,
    "pivot": 83603.97,
    "r1": 84037.72,
@@ -126,17 +126,17 @@
     "open": 83613.89,
     "high": 83785.66,
     "low": 83110.09,
-    "last": 83277.82,
-    "ema9": 83203.18,
-    "ema21": 83258.47,
-    "rsi15": 49.06,
+    "last": 83165.62,
+    "ema9": 83180.74,
+    "ema21": 83248.27,
+    "rsi15": 40.83,
     "or_ready": true,
     "lv_next": {
-     "p": 83391.19,
-     "r1": 83672.29,
-     "s1": 82996.72,
-     "r2": 84066.75,
-     "s2": 82715.63
+     "p": 83353.79,
+     "r1": 83597.48,
+     "s1": 82921.92,
+     "r2": 84029.35,
+     "s2": 82678.23
     },
     "or_high": 83785.66,
     "or_low": 83202.34,
@@ -181,24 +181,24 @@
    "chg_pct": 0.946
   },
   "ftse": {
-   "price": 10691.2305,
+   "price": 10705.54,
    "prev": 10684.7998,
-   "chg_pct": 0.06
+   "chg_pct": 0.194
   },
   "dax": {
-   "price": 25675.25,
+   "price": 25735.3496,
    "prev": 25464.8809,
-   "chg_pct": 0.826
+   "chg_pct": 1.062
   },
   "crude": {
-   "price": 80.56,
+   "price": 80.75,
    "prev": 81.25,
-   "chg_pct": -0.849
+   "chg_pct": -0.615
   },
   "gold": {
-   "price": 3662.6001,
+   "price": 3663.0,
    "prev": 3677.8999,
-   "chg_pct": -0.416
+   "chg_pct": -0.405
   },
   "usdinr": {
    "price": 92.36,
@@ -206,9 +206,9 @@
    "chg_pct": 0.07
   },
   "dxy": {
-   "price": 106.195,
+   "price": 106.136,
    "prev": 106.29,
-   "chg_pct": -0.089
+   "chg_pct": -0.145
   },
   "us10y": {
    "price": 4.979,
@@ -230,25 +230,39 @@
  "news": {
   "india": [
    {
-    "title": "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo",
+    "title": "Nifty IT Remains Nearly Flat on Monday Amid IT Spending Concerns; TCS Share Price Falls While Infosys and HCLTech Gain - Kotak Neo",
     "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGEzdkdEOGFIOXEwWFBkLWVWQ2poZkk1dTZnbFBWSEhveENNQ0dqTHA2S0hGYjQ1QUNKWk9DNXVQMmZzb0NsSll2T0pGUHRPdS1LLTFXdUtwME5POXJ6Vm1ZanNsN2VTcnBwQXdCWmVjUWxHTU9SNE1LMm8yaVlYaUhOdUxJdUR6VVExVjZqM0RuVnRMa0pXTVJBY0dQS1lZZEEyM3B5Zkh5cS1IcGFhUDI1S0FISE9rWTNiT0U5N0ktSHptLWZ2Y3RQb0ZKbEpPTXJ4MlFQZmxaZ3M?oc=5",
-    "date": "Mon, 21 Dec 2026 08:09:38 GMT",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOekcxNDZTdDBhTjZzY1FiczRiUlU1SE1xUWxNeVhfQlJKazFQTUtPUHNpdS1OWUpBN1BPX0hOOWtBRXBuUk0yZV9hZWZFeGs5UXROV1pJbVhHR3I1V014RDQ0N2padGtQajZHeTlrTE5CdXRCV2tuODkwdkhuM3FFRUpYN1N2SDRaNGJILXo4Uzk0a1NqWUx6TWg5U3BIUGpiZjkwTGU4U2hqd1hsU1RXQ1pvN3RBS0tUNmEtTnJLTTlQRUJkT2l0WEpsekN3NTdnZGhySklCWTRUeGlia1U2OGNadDRmT25DUGZF?oc=5",
+    "date": "Mon, 21 Dec 2026 10:35:32 GMT",
+    "score": -0.33
+   },
+   {
+    "title": "Stock Market Highlights: Sensex Settles 370 Points Lower; Nifty Closes Above 25,560; Dr. Reddy's, Cipla Drag Most - NDTV Profit",
+    "source": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWXIxb3JORW5HMVRicHBzMzlhVGNncUlNTkZoWnJwd09VME56MGlWYTd5Z3JUVGQ3OU1yc292U2JpdVZ4SGZaZ2tpSUtTQmNJSDQ3RnZuMmdRX28zQ1VMSndlLThUd2FZdHRvYTdkS3Rua2wtM21JakxsNGduLUNQbDZycWtJRWZ5SlBXLTlCN3pKY1dnZUtzTWpqRVIxNDEzaU9qREEtWGRYQ21sV3UwTGRoMmo3Mm52QUhSSGtXYVFlX0R6c3BBQ0JFbUlxWnk0b0E5TDBJbm1uODFDRC1r0gHnAUFVX3lxTE9jcHY2cEZxSzM5WWZ4cnZUa29ma3BqLTFIS05heFBRNXFsOXdCNFRGNXBqVHZqSmxseVdWZHhEYWRHa0tBSGkxWTB5dklJYUdMWHBOb0NRN3BObXQ1YzNMVUVDN0QtejFNRkxqc0JEUElubVpsZFV3M0hGckE4WGVqVS1yZjZLb1poQVNmSUw1YkZiYlh6QXRkWXVUM0xMMDJZMmdFTHBySkY3TjE0OV9lTXdzQ2tsSmdxLXFsYS0zQzBSbFA0STF1X0xQZlU3YTFpTy1obDkxMS16RC1qMmRlRXJTVEpVWQ?oc=5",
+    "date": "Mon, 21 Dec 2026 10:32:54 GMT",
     "score": -1.0
    },
    {
-    "title": "Three years after Mohit Joshi took charge, Tech Mahindra's margins are up 2.7x and the stock has surged around 51%, backed by four straight quarters of $1 billion-plus deal wins. Reema Tendulkar explains the turnaround story #TechMahindra #MohitJoshi # - LinkedIn",
-    "source": "LinkedIn",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFhTc1Y1VkJpckhrc3d3ZGpmdDBSSTRPX1lUa3ZnR3RPQXBzcFdMeUd5MEJSWElqRDBNSHlFd0dKNlR2ODEydWRZMFpmTHE0Z2plQ29kN2U5SzV3YnJBVmlpdHNQeFZ2aXdKUHBIZ0FPc21OV21QSHcxazA2cTlWZTEwNWUxT1RFZHFUTVkweGdTT1RMVnJudV96dl9EY1pnbmo1WHlNX1lXQ2M0ZmVRaE10aw?oc=5",
-    "date": "Mon, 21 Dec 2026 09:33:22 GMT",
-    "score": 1.0
+    "title": "Closing Bell, 21 December 2026: Domestic and Global Headwinds Pull Down BSE Sensex and Nifty 50 in Today’s Trade - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNjZ1dGp6LWYtRVlVU0ZZSjdUU0lfelRPM2JBM28ySHYxRUJGX2hRV3JFT1BUVDA4NWZfZVBJU1FqU3VfdE1tRUZlUEtSR2hZZmpkZk5JbnlLUy1PN0JSZW0xRTZZUW44bHZlSVV1RGh1bnVDcHdIRDdtMGs0VjhxaUR5aDc0cWlOdUJ3S0xVWFpsSk00RmUxUzlIWml4cXR2Qldid2xhbXVCRUlhSXlQSVlMWWw4a1pZYzdxU1BSckpwQW9NMDF5c1FjcTc5elBBNWNHREMyS1UweEx5N2NyZW1WdDZONmM?oc=5",
+    "date": "Mon, 21 Dec 2026 10:53:55 GMT",
+    "score": 0.0
    },
    {
-    "title": "Market Midday, 21 December 2026: Sensex and Nifty 50 in Red as High Oil Prices and Bond Yields Hurt Sentiment - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT1AxMnVLU25ZQjNmMi12a1hXZUliVDFudExRbnZ4NTVXaHFtQjBOWmczbGYxa21xWm80WldYdVZoWnByQkpxT0MwSFFUelBUYVc0S05kSWI3TG1udjRuYWRqNi1tTkstRWtocVpOUjdmazM0bWxPQzdGVE1zTWZsQjBkUVRmWXRKTXpGR255XzlTLXRvWTEzVkRwMUlGSW1vMkNrSFA5bHJRNUNyNDkwWEhRS3QzTW1LTEU1YS11X1VvbVdYbEEtTmxIdEtwMGkxSXl2SjUtRUtrZTViMmpYS01qNFQ?oc=5",
-    "date": "Mon, 21 Dec 2026 06:55:30 GMT",
+    "title": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6% - Business Standard",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdEpRbFJGVHVwNzhWbkhXcU1BOG5XamVBT2JESzdCYld5YmZ0NjhZdVZsR2pqSkIwSTE1cnpMM241TmtpTDVuM3h0RnBUOE54WEdEbjhuOXRQUVFPZXJOekswVkp3OUFPY25nYm5MUkZOWDZqQXIxc1Z0TlMxM2ZFVTM3cW9pSTBhcHlFNm1zbmxqckVSS3lUSXUwX2Y2STBsdWtTQ2JBbmJJT1g5R09aME52eUZZTjFsdDVQbDBhdk12R04tYnhuVVo4YnTSAdIBQVVfeXFMT3l3SW52aGhOSk1jTEpMb3NkNnRadTBsY0Q1UUVCM0xjaU5ZUEFTWWdob0pMQjNRaWQ2dWlLaFlkb2xPNEozZkdiQWI1UDNybTdpLXVrOVdjQm8yak11dHBidUpHMEo4UXNELWVHVGVLSmtKZWxGNTJCNWxnc1ZENGJyaEhLb2JxOExJWm1xdUk3QVc1R2xWUVZSajZ2ODd6UXNzeUY5b3I5R204WVJuLWJNSDU1MEZGUF9IMkRBV21YNWFjblB3SmRWSk90WlQxcDZ3?oc=5",
+    "date": "Mon, 21 Dec 2026 09:49:49 GMT",
     "score": 0.0
+   },
+   {
+    "title": "BHEL Share Price Edges Lower on Monday; Stock Joins BSE 100 and Sensex Next 50 Indices - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGF0UE1Ya3kwZFlFSzY2NERWUERhT043RGk5TUh5aEJISlVMZlEwb0YzcGpWbVhtSF9lQ3VxbW5mY1pzNG40dmxMTS0xWmlSSG1EMHhfRFJEWFROdHVYSGdiTHdDY2YtV2h5bG5CaGQyLXV5Sl9SeEpIbTlhRTRUUzhuS0ExY18weHVENjNyTjBYYU44bFkyU2xtMVRPVWduYzlNTjYtV0ZxUlNJbjhUalREU2RBVTVvUTlpZmxNZw?oc=5",
+    "date": "Mon, 21 Dec 2026 10:14:13 GMT",
+    "score": -1.0
    },
    {
     "title": "Sensex down 384 points as PSU Banks drag markets - BusinessLine",
@@ -258,10 +272,31 @@
     "score": 0.0
    },
    {
-    "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes - Business Standard",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkhWallSR1lYd2llcGVHX1ZhVHQtWGxubTZUcmFMZEhNQTFnNU1iUmhyN2ZfWFp2bmUzYnFYQnBqOXl1M3VfRGdFV1d5YU92R1NvQjJXRGlDSGdNU2RtTDJjRVVqOVFZd21lb2VXOEpkcFVkcEpDNWlscF9La0RGNEliNTllN0lqM1hCbFdNbHh2YU0zZkllUkw4TjVhU3BDRmhRYVF3ajl6RDh2cjhMbllXRkRrc1luQV9zWjFRY29YelZlY2xz0gHMAUFVX3lxTE95cDZtVFZpSGktVEV3dkVsY0RwSHQ3RS1BbjR1V3NMNG9DY3FRQXVXMlhSYzhwTmVyT1J3RE43REN3bU1SazJmZTNEeWVJUHRTMXpyX3BTY0ZEcVhmZElBMk5ULVJhak51T0R1dFhYVVdIMHFqcHU1Ny1BX1JlSER5MkNiR195a0FUQzlJRnFWbDJDQUZkUm1heEVlWDV5U2hrMmtoTDVRZ3dsVFRBMW9IdUlEYzA4eEd0U2pIU0c4UEFISmZPcklUT3FUZA?oc=5",
-    "date": "Mon, 21 Dec 2026 09:43:16 GMT",
+    "title": "Suzlon Share Price Falls Over 4% to Hit Fresh 52-Week Low; Stock Exits BSE Sensex Next 30 Index - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjFVdk52WlAyc1NHUG83M19BeXNkdXpqenNNRmRSLUFxaHNHcnR5S2x5TXBqRXNKeU1sa2pfdmU5cUZIc2FCWEUzSmdhYUtNWUFGLWxTLU5vR3BLN0JSM1Y2ZUVxUTE0NFhnaXFIQmtXdGo0S2RfUHpwWXZHYzU1NVNKdWIyNnpxbzhtUDJLdkMyWmxXTHVCVU11LWNvcHoyNExhNnY5RWpFaUp5ajhuVmZGMGVadWNGMl9lcTZjTTh4bVlzZE9RVUhrcGlYSEpoMVBrRQ?oc=5",
+    "date": "Mon, 21 Dec 2026 10:42:31 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGEzdkdEOGFIOXEwWFBkLWVWQ2poZkk1dTZnbFBWSEhveENNQ0dqTHA2S0hGYjQ1QUNKWk9DNXVQMmZzb0NsSll2T0pGUHRPdS1LLTFXdUtwME5POXJ6Vm1ZanNsN2VTcnBwQXdCWmVjUWxHTU9SNE1LMm8yaVlYaUhOdUxJdUR6VVExVjZqM0RuVnRMa0pXTVJBY0dQS1lZZEEyM3B5Zkh5cS1IcGFhUDI1S0FISE9rWTNiT0U5N0ktSHptLWZ2Y3RQb0ZKbEpPTXJ4MlFQZmxaZ3M?oc=5",
+    "date": "Mon, 21 Dec 2026 08:09:38 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Market Midday, 21 December 2026: Sensex and Nifty 50 in Red as High Oil Prices and Bond Yields Hurt Sentiment - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT1AxMnVLU25ZQjNmMi12a1hXZUliVDFudExRbnZ4NTVXaHFtQjBOWmczbGYxa21xWm80WldYdVZoWnByQkpxT0MwSFFUelBUYVc0S05kSWI3TG1udjRuYWRqNi1tTkstRWtocVpOUjdmazM0bWxPQzdGVE1zTWZsQjBkUVRmWXRKTXpGR255XzlTLXRvWTEzVkRwMUlGSW1vMkNrSFA5bHJRNUNyNDkwWEhRS3QzTW1LTEU1YS11X1VvbVdYbEEtTmxIdEtwMGkxSXl2SjUtRUtrZTViMmpYS01qNFQ?oc=5",
+    "date": "Mon, 21 Dec 2026 06:55:30 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "Nifty India Defence Hits Record High of 10,102; Paras Defence, HAL, BEL and BDL Shares Rally - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXZLd0kwNmJycTdoYzZBQ3pocmxaQkc5SXVvb2pxOEo0dzRnUHY0MTEwczhLeGhxMWNKVDRMbDFFVFl5TlNNUU9FSlBDeXBkZFozZ0syTXlmSDRQd2xQTWxLUXFORll1elBleXZCZ19SZVZWOC0wN0lUdlZ1U0xWdUNKNXFfQnBhMGRjR3lYRk81LWJHRG9JSzRoMnFxZlJxQWpKTXZTM25HWjhFcEJNR1FLMGNKeXlxTXpWVVJxVjBrM3B3MUVz?oc=5",
+    "date": "Mon, 21 Dec 2026 08:00:48 GMT",
     "score": 1.0
    },
    {
@@ -272,50 +307,22 @@
     "score": 0.0
    },
    {
-    "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why - Business Standard",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWGFXZ3g1T3dMajZOQjFSZ0R0RmFHVG8xZVRMcmZZTnJGVkI3RGlZcjNyS0cyc2pKT3pjWGhyci00MnBfZWp3Y0o3NWVBdXZoMmlROEhCa090YnczMHEwckptWWJFWlFia1FoWkZWVHVmSGx0VUw3QkROazJFb3NkOU1yaEY1TkJmY0hITmFJMk5IcVRDS2d3VWlHMzRwWEJ4OTZrLVYzdWRRajZienhBM0R2aWpZNk10X2JEbUlhUWplUnFlVGZtcEJWNENUbTUzQzZZMFRn0gHbAUFVX3lxTE0ySXJVTlFnZVRlWTFsb1plaWdtZS1aQWc3UG9KSE1tRXBIUGYxdnJ0RlFYckxMUmh6RG8tb0M2MW5jdktpSzZXb1J3c0pac1RZbEQxNDJ4RVRXNF9OVms5bTlSZnhnQzlXQWtrbHdxOEFfZDBFanNFYXBEUE11bjZXZlFLazdaM3hxM2FMTmRyVG5ydThINjFfUHBiazNQdmcxMkJhVTVYQ3NwX2ViVUh0MEJIZkNJczEyMVVlZkdqeXUtYTVhTlduT0E2OFNrWWs3X0xBMzM0UkYyVQ?oc=5",
-    "date": "Mon, 21 Dec 2026 07:22:33 GMT",
+    "title": "Market wrap, Dec 21: SENSEX closed 376 pts lower, NIFTY50 ends at 25,553; Adani Enterprises leads pack of losers - Upstox",
+    "source": "Upstox",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQenlfRDZuYlBmelROa01JUV9WbUN1aWRtQVYyMklkZ3hObkxRN09UOVh1VEl0MGVjOVRQT1Y1cEx3Z0NqdElaTWlaVnM1Y3A2LXc2YWpKZGhfdFV1MEFraXJYWTVrcFR0VkhjMXVJd3FBMmpsdFZ2RHJXbEpaM0JTYU4zb1RBVVd4eHQzWWJvTmd1Skg2VTZsRDE2OTNtSHdYZkQ5UzQ5cG4yNVZHaDlfN3p5MGVBM1IxRzlWUkFlMFpzUzdXNzBJNFdhRGw5cDV0cVQ5Z0diYVBhU0YwZkp5TmpyTG5WVjNGMlVqVGJhWFpObTFZUmlGMXFuUy0?oc=5",
+    "date": "Mon, 21 Dec 2026 10:16:43 GMT",
     "score": 0.0
-   },
-   {
-    "title": "Nifty Prediction today – December 21, 2026: Nifty futures: Hovering near a base - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQVFhakVnQ0l4cDJCTFBYX1F6bEM0N1RSSTZOZWlWcUpnZmJLZ01jZUkwVUJJckM2SmZOWTR3X21KOE5pZjZtVTRDQnVFZV9qM3dKelk5VXRtNzNOTHhxdUg2eW43SHNBczRqV0hJZm1PV0lyQU1YS3pFUkJBazhGOGcyQmJVd3ZxYjA1VFJmMHEwZFhGZXdFNHZhdmJ1c083b2RhalFFTy0zOW5LQ0FKMG1uWWlBcjNBTXMzWjVNLUdUS2h5eFNhd1ptNzNSdENpUlVNd1VkbXhGM0dKM0JGdWY3ZHZoY1VfVm9tNHhLZnJYZ9IB-AFBVV95cUxObzhsd0Vqb0FQVk9PQVVORFFDZ183V1R1a0hXV04xdEJqa1R1ZzVpd3l4MS16c2FIZ0ZnNm1YRHZ4TkFrMXgyZ0R6OHNTTlIwV3NJVEtCNC1yWVl4SkRwS1M2TUk0c2VldUNOOXNlMEU4NGJPRDdvbWx3S3ktOUIxUzZndnpWSDFFWV9lN096WHVHVHJubEtWOTh4MGE2YWhwZm5pMFdEX3FLY0JObkZUcUFvOGlnWWJLandEQ1piUnNrd1I0ZEpfaHhyMkIyeVJ4eDhlXzFOS21IazBjaWNoWGRhUnd6RzVUUzc2dWVoWUl4UklTcHp4bA?oc=5",
-    "date": "Mon, 21 Dec 2026 05:38:36 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Sensex falls 318 points, Nifty slips below 25,650 - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTR5YjNQeXB3RkpIR1pFU0R1anNRcF95SnMtdk5jYi1vb0pTNk5PRlFkMWxqcG5pVDBSLTU5d0gyQjZyY0xRNzk5a3lKcmZXU251UGJ4SFBTc2hkdExwUmJ6RUF1LU1Xdmt5NkxqOEYtUjczMnAwVzBxM2VEakxBTmZmTm52SVJtUVk4M2FDcEJZS1doRjJOaElnS0JCY2NNNFlwTHlqdURKa3FtYVQ0T01R0gG4AUFVX3lxTFBxcG84eHZNVnN2SndyTEpmb1pLeW5BQURjUFNSNXRtZ0QwZHlrWVBpeUgyLUV6UGZCUTZuY3ZkN2Z1VDM4WlZiYXNKNU5UMjJYYW5BanRIbmZ1RXZlSHBpS3dfYUJVTnhkQjNfSTZQanQ1NUY2VUxBUGptZWR6ZWlyWEFvZUxjVUZOUEd5UDVyV0ZKR21qNlVaUlNYQTFaMktJRjFfRlJkS3pyaGFLUDZtaGtHbmZsQUY?oc=5",
-    "date": "Mon, 21 Dec 2026 04:14:56 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Nifty India Defence Hits Record High of 10,102; Paras Defence, HAL, BEL and BDL Shares Rally - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXZLd0kwNmJycTdoYzZBQ3pocmxaQkc5SXVvb2pxOEo0dzRnUHY0MTEwczhLeGhxMWNKVDRMbDFFVFl5TlNNUU9FSlBDeXBkZFozZ0syTXlmSDRQd2xQTWxLUXFORll1elBleXZCZ19SZVZWOC0wN0lUdlZ1U0xWdUNKNXFfQnBhMGRjR3lYRk81LWJHRG9JSzRoMnFxZlJxQWpKTXZTM25HWjhFcEJNR1FLMGNKeXlxTXpWVVJxVjBrM3B3MUVz?oc=5",
-    "date": "Mon, 21 Dec 2026 08:00:48 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "World Stock Market Today – Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTFlBU0JvbENrTnpVbUhZT01hQjFMY1l4RFNtUlU2UDhERl96QXVXN0lsOENHMUVWcm5KNkJlSDRSbHV4Znk5LTVPVlNUNTdTaHFpX0JDY3doWEdQQjBPZ2FlQVRyRlVFVGlqbnhVRHk0a2RWN0VBRXZwclVnMkFVa2sxNTc4b24zTENLaXR2eGtBVXI0NGR1OHJNNTZWejZ2cjhKbDJyOVcwOGtVWUhVVDJibU9jQnVKU2JVazI0UkVuT3Qwa0Ywc3lsYTFMQjQ3VE1iSjE3TFRXNWFsU3ZVUHpB?oc=5",
-    "date": "Mon, 21 Dec 2026 07:36:17 GMT",
-    "score": 0.33
-   },
-   {
-    "title": "Pre-Market 21 December 2026: GIFT Nifty Points to Positive Start as Global Markets Rally and Crude Oil Prices Stay High - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0xXY2FoeThHVkd6UjB3cFU0RWRjZlNFQVZYeUNwa0dCdmd1X3piUk9LbkhuRE1sOXBnSmpmME9jeEJQWHlfSjNPdE5kMEFnZ3Vaak9zT1prcDNoekd2UjljN2VtZWQ2RERtUzdfendRQmU3MEwxWmlkZENrYjZQc216eTF5MC1URGhKQWNRRXFxb2hLemFiejJ6czk1d3p4X2xVdTE3cldXRnFDSGdZVmN5cm96a0FyRzNYVjdScklOMzl1RldnTGM5NDZTOElVQW92MXplMlc1RG1hNl9YeHJkMWgya0MtcGI5Q29pWmFCbFU?oc=5",
-    "date": "Mon, 21 Dec 2026 02:57:14 GMT",
-    "score": 1.0
    }
   ],
-  "india_score": 0.194,
+  "india_score": -0.278,
   "global": [
+   {
+    "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9UekpveWV6WENtUjdzazIzNk5raVhfazFsU2FnV0FYbmhnYzFMT3MyQlBlRktVMFNDQUFVSDlHYkRySHExQ2F4TVV5QlVBczlFblVwS19kUjNjWlM5c1hMYjdIMWhJV3d4MExZdVFyWUMxdXVhYXpRR3lNcm5hTzJpZVFqaWdHZmVwWGREVzlsQTdZWUdWNFZnTTZfZkU4?oc=5",
+    "date": "Mon, 21 Dec 2026 11:01:00 GMT",
+    "score": -1.0
+   },
    {
     "title": "Stock markets decline in early trade on rising crude oil prices - The Hindu",
     "source": "The Hindu",
@@ -338,11 +345,11 @@
     "score": 0.33
    },
    {
-    "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk - Business Standard",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUU9nd2M3Y0ZBNG1ITXFONi12bjg1ZWdCMHgwaFpaWFdUeDNWemtDNzZGN0twRUd5MGVSWVViQnQ3UUFNUlFOVm1NZUhnQ2Q4SWlaR0JjbHBQUjJLVm14ZFltU1Z6YV9VZ2QzYzgtZG1rZDd0eTROWk52VlFUMEpDTURJcjJWNzF6Y0ZaOTZHWmFXM2ZNaFZJdi0tRjZIYTF0OERVWWh3RnpHcDVyaF8wTjdrZzJPUnNLUno1NW5DdnRhdHBIZWJRYUlRcDR5SDhnMmfSAdcBQVVfeXFMTVkxZFlRNkpoYkg0RWpRLVdSWHZmZVRkM2dSSnY2TDFsNkY0VUlKSUNTV3I0ZUI0T19QYVJvVHRLckZMU3pud0pXb1YyTi1ZWEJSR01RTUMwUzhPSUJNNFFhOUlZTkVEV00yT1ZYNm1Ucjh6RTl3c0dOYnhxY0I3NERaWUVsRkFPakYyVTU2OWtLRjBuLWRWLURqc1lWVWVtY3RmeTV3c0ctUXRxVmV3cmU3VG9LRjZydlMzbngtQV9zM19EeXlwTnk4cDdzWURjZnR5cTJKVEU?oc=5",
-    "date": "Mon, 21 Dec 2026 02:09:54 GMT",
-    "score": -0.5
+    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk",
+    "source": "CoinDesk",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWJPT1BlSm9rNTFTd2hwOWdWQUtVcFY5QkpTaFVXb1N5Ry1CVHg3QWZ4eWVjME55SlNTdGtHbUhyQndtai1fWVN2SnVTcWlyVVlKeXhxdndyMERFS3E5NWlXZGZpTmtzYXFRX1JvZHNhTzVtRG1tMzlGall3cU9BRjVSVERabHNNZXBiSkJLTmxzdXIyaXdYQUk1N3dFdGlmSEd6Z3M1WXFQcXh1TTQxaWNGVkxYdw?oc=5",
+    "date": "Mon, 21 Dec 2026 09:18:10 GMT",
+    "score": 1.0
    },
    {
     "title": "Oil shock: West Asia conflict adds $25 bn to India’s crude oil import bill in just 7 months - Upstox",
@@ -350,6 +357,13 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeV9EYUM2M3RHUzRaVXNsU3dqQWZGQkFSSXBsdGJ2NWhERkMzSElFQ3RGcmU4ZElDTWhXNlc3dVAtYnF6NUU0YTN1MlR1dGdVWjY2X2dWOXA4YWJNUGZDczZhTjJMNmFtVjQwVVhmaXR0T2lGRVQwQ2tVNC1sSGdqa0tTamZITTMtZGJoUk8tRTJWR1F5QVpkZlRyLWpOOVpXaWxNSy1uRFJodmRIUVhvME1oZnRHZGZJSURpVGluN05KQXA5UzRWb2I1RnJGWkdjclI0MzdaaERIQmwyOVY5eHBB?oc=5",
     "date": "Mon, 21 Dec 2026 09:09:22 GMT",
     "score": -1.0
+   },
+   {
+    "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk - Business Standard",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUU9nd2M3Y0ZBNG1ITXFONi12bjg1ZWdCMHgwaFpaWFdUeDNWemtDNzZGN0twRUd5MGVSWVViQnQ3UUFNUlFOVm1NZUhnQ2Q4SWlaR0JjbHBQUjJLVm14ZFltU1Z6YV9VZ2QzYzgtZG1rZDd0eTROWk52VlFUMEpDTURJcjJWNzF6Y0ZaOTZHWmFXM2ZNaFZJdi0tRjZIYTF0OERVWWh3RnpHcDVyaF8wTjdrZzJPUnNLUno1NW5DdnRhdHBIZWJRYUlRcDR5SDhnMmfSAdcBQVVfeXFMTVkxZFlRNkpoYkg0RWpRLVdSWHZmZVRkM2dSSnY2TDFsNkY0VUlKSUNTV3I0ZUI0T19QYVJvVHRLckZMU3pud0pXb1YyTi1ZWEJSR01RTUMwUzhPSUJNNFFhOUlZTkVEV00yT1ZYNm1Ucjh6RTl3c0dOYnhxY0I3NERaWUVsRkFPakYyVTU2OWtLRjBuLWRWLURqc1lWVWVtY3RmeTV3c0ctUXRxVmV3cmU3VG9LRjZydlMzbngtQV9zM19EeXlwTnk4cDdzWURjZnR5cTJKVEU?oc=5",
+    "date": "Mon, 21 Dec 2026 02:09:54 GMT",
+    "score": -0.5
    },
    {
     "title": "Asian Equities Rise Amid Improved AI Sentiment - WSJ",
@@ -366,31 +380,10 @@
     "score": 0.0
    },
    {
-    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk",
-    "source": "CoinDesk",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWJPT1BlSm9rNTFTd2hwOWdWQUtVcFY5QkpTaFVXb1N5Ry1CVHg3QWZ4eWVjME55SlNTdGtHbUhyQndtai1fWVN2SnVTcWlyVVlKeXhxdndyMERFS3E5NWlXZGZpTmtzYXFRX1JvZHNhTzVtRG1tMzlGall3cU9BRjVSVERabHNNZXBiSkJLTmxzdXIyaXdYQUk1N3dFdGlmSEd6Z3M1WXFQcXh1TTQxaWNGVkxYdw?oc=5",
-    "date": "Mon, 21 Dec 2026 09:18:10 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "Crude Oil Futures Fall on Muted Demand - Rediff Money",
-    "source": "Rediff Money",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHp0S3U2cGhTckRMeWtLejJmZHFGVTNIYlYwR2lCYVBTaVFRUGRucGFkcVoyNk5URDZHcXJOcFpxT2FmSE9PSE4tY1pRLU01WHBhanFhcXlTc0Z5bnRTb19tLTJXV3B2LVFINGxsbGRFbV9sZ0k3cHp0OWdpRGstTkowcUhxcFNNTHBaS0tGeFZ3NGc20gGaAUFVX3lxTE9EbDZTYzEwRVZfQ2VlQTZGNG1RVFpGTGlOQmxkbjNrenRXZFVESVcwcC1ITW8yd0VRQTZIRFh4czlMb0tBM09GN1gyamRNdGpCNkN0YUcyZC1FeDlHOHY4ZjFMZm5vZWVRTzFhdTJKRUxEUkFCMnNUOVlWUnhHc3Jiemhob1dMb0tYLWw4LWRNM2R1ZXk1b1AtdXc?oc=5",
-    "date": "Mon, 21 Dec 2026 06:29:03 GMT",
-    "score": -1.0
-   },
-   {
     "title": "Crude Oil Prices Ease Globally, 21 Dec 2026 - CMB News",
     "source": "CMB News",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1haNWwycjJKTVFxLUV5OTRRRjVLQk54NVJjbDNJMWFzaDliY0xGNkZYWVgydWdGTXBxQ082a0xvMEkycDhPcVEtcnNtQm9PZGpnemxNUzFMZVhRRkgzdkVjZVVMMTVKNlZ3ZTRnaUJOeTdfY2gtc28wYi1ucklRTDdPVGhNRHZta0RVQmROSXFxNWxJMDQtdA?oc=5",
     "date": "Mon, 21 Dec 2026 07:48:56 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Sensex, Nifty Decline in Early Trade as Rising Crude Oil Prices Weigh on Sentiment - Deccan Chronicle",
-    "source": "Deccan Chronicle",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcU40ZnNEcHBBNHRYQmZ4bDloSFRIdGVfWThDYlNUVy11MjZMV3hvbWxreGFqV1JzenNhSUk2OFItVEFFS0JBWkxDeFdJU0RmYUllQ2Rfai1GbDAzamRTZXBjQk9yampycFJYTi1jVC0tb3dYbU1aVFE1ZEFJbUdOUzU1bllka2JjT2t5MURpYjZ5elZsVmUtbWZWd0otV21UdVJmUWZ3UXlvMEs1TWYwYjZqemF3M2VBR2VLeUlqLXU5MTNteHBnR3c2Q1NlSHN6MmU1RGZ5NNIB3AFBVV95cUxNWjd1Yi1rVHRwSDMtWmVKcklhQXJDaXVuMWR6Qmh3RHJnTFpkdjUyajQ4RUNZcXVlemtLMjY1dXd3VmNtamtGN25XeXRUNmpKOVJFck11cldhUXZNLVNUaWlORmFqSWtmd1UyRllWZThiNFlacW1RREdheGFRNkotU3UzQndVQWYzWE9Za2ZKR3lCcHBiREFuY3c2bEI1eFpCNlZRbkY5cnBEMmZlS2h5eHBaZnktUnh4eGptRDk1WVp1djI3ZE5xenM0cURMZ0JkUXJqdThndDVMRmdv?oc=5",
-    "date": "Mon, 21 Dec 2026 04:57:21 GMT",
     "score": 0.0
    },
    {
@@ -399,11 +392,18 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0g4QWwxUmZ5ckNiQjB4ZTZyZDM4V0szMnZXREZvZXhCOE53cjVZdk5DOWZGaXNxaW5qSUJfbHNlN1JWRlBRTlB5dzVRRmpIN2FXNFFDandVWld4OEIwUld0cW5MUTVQM3pCRk5HMTNaOTlrOFh0Wk94T010MnJwWGt1YlQ0cXF4V2F4eGIwcTU4Vk9CMklBejhCOWZLdURheV9GYVpCaGdRaEt1RGZPS0FSV015ZFljZ1dfYXNXVVloNUwwc01nU2V30gHSAUFVX3lxTE1qb1pYVjhLeVE4RWdMZzk4ZXR5aGJFbkRRWEFFbFhOT255dU43MTNNLVhoTk4tYW1jYzlfQ2xtbGY0TjBUVVFSbHZ2Vk85Vkd1eUI0MGN5MFlGUkQtYjdlb1FIeUp6VjdiWnc5cWlXWnh2MkJyLU1nMWdHWmdkU0hneDM4QmYzcVVpS085b0lyQnZrSGxyNXlHRWF2bWlaOWFvckFaNWFVSHdPRjVieUNncVBfVXlXUXRkeFJUWnZrM25USnl5M3dZczNwbk9GcFdqdw?oc=5",
     "date": "Mon, 21 Dec 2026 01:23:03 GMT",
     "score": 1.0
+   },
+   {
+    "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank - FXStreet",
+    "source": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUd0bHdXNXB2cHNKLTdyZDVxdm5aUUJjb0g4LTJIUkF6ZEkyOFowb250N19Fb2RLbVhSMHBLcXhyWU9JZ1pYbFRoelVxZFQxRkZ4UkRTNDJsNU5hRXVncGstdGxGSU84b0pTaU41dFpFd1puVEo3TURBZmNmNmZkX1BCTl9LQjEwSV9jOFFhRFV2aURGc0doOE45ZkN0YS1ERER3dUxWUDRWZw?oc=5",
+    "date": "Mon, 21 Dec 2026 09:07:01 GMT",
+    "score": 0.0
    }
   ],
   "global_score": 0.152
  },
- "updated": "2026-12-21T10:28:12+00:00",
+ "updated": "2026-12-21T11:25:12+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
   "option chain banknifty: HTTP Error 404: Not Found"
