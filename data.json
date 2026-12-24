@@ -1,40 +1,40 @@
 {
  "indices": {
   "nifty": {
-   "price": 25526.0,
-   "prev": 25562.55,
-   "chg_pct": -0.143,
-   "rsi": 51.98,
-   "ema20": 25600.22,
-   "ema50": 24980.53,
-   "sma200": 24013.23,
-   "macd_hist": -119.453,
-   "atr": 301.17,
-   "pivot": 25618.85,
-   "r1": 25704.85,
-   "r2": 25847.15,
-   "s1": 25476.55,
-   "s2": 25390.55,
+   "price": 25490.45,
+   "prev": 25526.0,
+   "chg_pct": -0.139,
+   "rsi": 51.03,
+   "ema20": 25578.63,
+   "ema50": 25018.87,
+   "sma200": 24017.78,
+   "macd_hist": -119.742,
+   "atr": 283.26,
+   "pivot": 25454.8,
+   "r1": 25597.2,
+   "r2": 25668.4,
+   "s1": 25383.6,
+   "s2": 25241.2,
    "hi20": 26150.55,
-   "lo20": 25312.4,
+   "lo20": 25247.85,
    "intra": {
     "session_date": "2026-12-23",
     "bars": 26,
     "last_bar": "15:30",
     "open": 25409.6,
-    "high": 25526.0,
+    "high": 25517.2,
     "low": 25312.5,
-    "last": 25526.0,
-    "ema9": 25463.28,
-    "ema21": 25438.8,
-    "rsi15": 62.52,
+    "last": 25490.45,
+    "ema9": 25456.17,
+    "ema21": 25435.57,
+    "rsi15": 58.82,
     "or_ready": true,
     "lv_next": {
-     "p": 25454.83,
-     "r1": 25597.17,
-     "s1": 25383.67,
-     "r2": 25668.33,
-     "s2": 25241.33
+     "p": 25440.05,
+     "r1": 25567.6,
+     "s1": 25362.9,
+     "r2": 25644.75,
+     "s2": 25235.35
     },
     "or_high": 25451.55,
     "or_low": 25354.9,
@@ -52,22 +52,22 @@
    }
   },
   "banknifty": {
-   "price": 62990.5,
-   "prev": 62906.95,
-   "chg_pct": 0.133,
-   "rsi": 52.08,
-   "ema20": 63204.26,
-   "ema50": 61146.2,
-   "sma200": 57088.22,
-   "macd_hist": -397.479,
-   "atr": 965.68,
-   "pivot": 63233.97,
-   "r1": 63591.43,
-   "r2": 64275.92,
-   "s1": 62549.48,
-   "s2": 62192.02,
+   "price": 62907.85,
+   "prev": 62990.5,
+   "chg_pct": -0.131,
+   "rsi": 51.49,
+   "ema20": 63138.01,
+   "ema50": 61275.67,
+   "sma200": 57114.61,
+   "macd_hist": -399.404,
+   "atr": 918.03,
+   "pivot": 62756.57,
+   "r1": 63261.93,
+   "r2": 63533.37,
+   "s1": 62485.13,
+   "s2": 61979.77,
    "hi20": 64843.45,
-   "lo20": 62251.2,
+   "lo20": 61822.9,
    "intra": {
     "session_date": "2026-12-23",
     "bars": 26,
@@ -75,17 +75,17 @@
     "open": 62603.55,
     "high": 63027.6,
     "low": 62251.75,
-    "last": 62990.5,
-    "ema9": 62841.1,
-    "ema21": 62740.94,
-    "rsi15": 61.67,
+    "last": 62907.85,
+    "ema9": 62824.57,
+    "ema21": 62733.42,
+    "rsi15": 59.02,
     "or_ready": true,
     "lv_next": {
-     "p": 62756.62,
-     "r1": 63261.48,
-     "s1": 62485.63,
-     "r2": 63532.47,
-     "s2": 61980.77
+     "p": 62729.07,
+     "r1": 63206.39,
+     "s1": 62430.53,
+     "r2": 63504.92,
+     "s2": 61953.22
     },
     "or_high": 62799.55,
     "or_low": 62316.95,
@@ -103,22 +103,22 @@
    }
   },
   "sensex": {
-   "price": 82815.05,
-   "prev": 83277.82,
-   "chg_pct": -0.556,
-   "rsi": 50.43,
-   "ema20": 83301.45,
-   "ema50": 81025.63,
-   "sma200": 77166.85,
-   "macd_hist": -444.008,
-   "atr": 1008.06,
-   "pivot": 83396.38,
-   "r1": 83683.61,
-   "r2": 84089.41,
-   "s1": 82990.58,
-   "s2": 82703.35,
+   "price": 82965.33,
+   "prev": 82831.56,
+   "chg_pct": 0.161,
+   "rsi": 51.52,
+   "ema20": 83270.86,
+   "ema50": 81102.32,
+   "sma200": 77175.33,
+   "macd_hist": -444.778,
+   "atr": 1007.12,
+   "pivot": 82786.66,
+   "r1": 83420.62,
+   "r2": 84009.67,
+   "s1": 82197.61,
+   "s2": 81563.66,
    "hi20": 85230.97,
-   "lo20": 82347.31,
+   "lo20": 82152.71,
    "intra": {
     "session_date": "2026-12-23",
     "bars": 26,
@@ -156,69 +156,69 @@
  },
  "global": {
   "sp500": {
-   "price": 7349.1602,
-   "prev": 7301.3301,
-   "chg_pct": 0.655
+   "price": 7378.4399,
+   "prev": 7318.0698,
+   "chg_pct": 0.825
   },
   "nasdaq": {
-   "price": 25017.2793,
-   "prev": 24888.1797,
-   "chg_pct": 0.519
+   "price": 25028.9629,
+   "prev": 24745.9805,
+   "chg_pct": 1.144
   },
   "dow": {
-   "price": 49799.8281,
-   "prev": 49574.6289,
-   "chg_pct": 0.454
+   "price": 50106.4609,
+   "prev": 49781.2305,
+   "chg_pct": 0.653
   },
   "nikkei": {
-   "price": 60196.6289,
-   "prev": 61438.7617,
-   "chg_pct": -2.022
+   "price": 60517.1094,
+   "prev": 60196.6289,
+   "chg_pct": 0.532
   },
   "hangseng": {
-   "price": 22593.4902,
-   "prev": 22214.8008,
-   "chg_pct": 1.705
+   "price": 22625.2402,
+   "prev": 22593.4902,
+   "chg_pct": 0.141
   },
   "ftse": {
-   "price": 10906.6104,
-   "prev": 10753.5,
-   "chg_pct": 1.424
+   "price": 10907.4004,
+   "prev": 10802.2998,
+   "chg_pct": 0.973
   },
   "dax": {
-   "price": 26295.6406,
-   "prev": 25786.9707,
-   "chg_pct": 1.973
+   "price": 26305.6191,
+   "prev": 25939.9297,
+   "chg_pct": 1.41
   },
   "crude": {
-   "price": 81.72,
-   "prev": 84.34,
-   "chg_pct": -3.106
+   "price": 81.15,
+   "prev": 81.29,
+   "chg_pct": -0.172
   },
   "gold": {
-   "price": 3602.5,
-   "prev": 3607.3,
-   "chg_pct": -0.133
+   "price": 3645.6001,
+   "prev": 3618.6001,
+   "chg_pct": 0.746
   },
   "usdinr": {
-   "price": 92.835,
-   "prev": 92.3764,
-   "chg_pct": 0.496
+   "price": 92.77,
+   "prev": 92.7483,
+   "chg_pct": 0.023
   },
   "dxy": {
-   "price": 106.421,
-   "prev": 106.16,
-   "chg_pct": 0.246
+   "price": 106.231,
+   "prev": 106.37,
+   "chg_pct": -0.131
   },
   "us10y": {
-   "price": 5.03,
-   "prev": 5.01,
-   "chg_pct": 0.399
+   "price": 5.028,
+   "prev": 5.011,
+   "chg_pct": 0.339
   },
   "vix": {
-   "price": 13.0725,
+   "price": 13.38,
    "prev": 13.62,
-   "chg_pct": -4.02
+   "chg_pct": -1.762
   }
  },
  "oi": {},
@@ -230,6 +230,48 @@
  "news": {
   "india": [
    {
+    "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus - Kotak Neo",
+    "source": "Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUZScTQ4Q0hyTnRwSVNWSERhU2tWX3cyTy1qOG5aN2Y2TU1PZUh1ejJmV1pBMGtINVpFQXR2cTlDVTRYamlBWTFpYTR5MGttenlkWEUybDlZWEVSRl96b0d2eWRYc3JobGNqc2Rid09Uajl5R3VuUXZwLU5hcGRSaEpZQVdRT2p0cWtEZWhzbVB5S2xreDRZYzlhbzNvQ0pEUDY3eDBNTzJoQXlyanVqRXhvVTdmenRRYnl0MXRtbUtZdnlCbWQyVFN2U2k5UU5CX21OVGRCSVo4SF94WGxKRQ?oc=5",
+    "date": "Thu, 24 Dec 2026 02:31:06 GMT",
+    "score": -1.0
+   },
+   {
+    "title": "Sensex, Nifty open with marginal gains amid mixed global cues - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkl0cXhFRXQ2cURSWFZ1TlBtNm9jM0FLOG1oc2tLMFBGVU1pVkhIbEEyTEJtVndfaS1oajk5S0VFMmE2a1BMbTU1UE53R2l3U3J2SWVhNVV1aE1ZWTNFbU05U2NUajlYQlU1T1N5c3UxUWdtcUlfU2dSUkhzN0xaZ194Ti0tTndHMkx3Y2dNbw?oc=5",
+    "date": "Wed, 23 Dec 2026 19:55:10 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 24 - NDTV Profit",
+    "source": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaER4MlBUMWN2T0ViM3JiRktINmVhajI4VWRDdTVhV2hDTmhrejVlZmZmQ1cxRWc5YWE4ZHBfLWhDTnBqWHkwTXVqc1R5MGZrRWNPaDAxN0pZN290YzhNVUZweXRBeWdQUHJDOGJ2SkZhNFRwT2FmTG5GQTRQRHNlSk9YcHQtTWRLYmYxSjk0Q3puNUVWNl9aZ3JwVXJqNEtoRWhJZGotajBzejBLUW9DcHlfSGpmUmZ0NXdhM1FscjRTRlJjQmVlT0tUMElyNm9ZQmQzSi0tNm5WeGM2VXFxaHVlRmdnUWoxQm5leGRJdlJyc1U0Yl9ERmxteC01TXBh0gGIAkFVX3lxTE9VRTJHM0taWlZ1cHF2T0UtcDJtWG9jY1IyZ3R4Zl9LVWZiaUlfMFl3cl9yLWItRkMwQXB4d0hrTVFOUm5RMi1jMnlXVUlkNVJlUDY2ZjRnQ3BOZ2pyTE9vTDVNcUVOcWxpNXo0YW0yTVF6aWsxclhRMDBMblg2UnhkU3hJc1l5UlkxQVhsNDB5X1JwMkJQV0RWTU90d3NISXhxZzdmcDA2czJSUTlRZjE4LTlfYWMtS3JkalZFU1FFa3dGb2w3WGZNMURKS25ZamR0bWNKSVY4enpTRnVyMDhOTUlnUEVtdGNMSkhNaEJkWTV1NjBKN1A0SkttZnpmM1NVLWtRLVZjYw?oc=5",
+    "date": "Thu, 24 Dec 2026 02:08:27 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
+    "date": "Thu, 24 Dec 2026 01:12:05 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "Sensex and Nifty pre-opening: Trading setup for the day - The Economic Times",
+    "source": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWhKeldscUxIU3BqMnpHeFVNRVVFXzczT2NEclVpMUl0RlJPZnZYSHBzWTJsX3VPcmpoSE0zRG9XQlNmXy1lUXZ2eDBIS2tUTFF0SFFxR0JGbUZsUDg5T1FSOW1sSldBak5qU2ktaHdoSUFxbTY4NnJWR1BFWUZUZmdubzVXbW9FcHdtNHNNRTdwZ1VwRTNCM2NNNV9KbW13Z0UtaTAxYktnTkc3M0VHY19RSzRZdTdlMEgwVm44WEI0TkZiZ2lJ0gHMAUFVX3lxTE5GUV8zNHhYRndtMGJEWDZmSkJqbktjZ2tOTlpXUHlqMkxpZnpra0xyQzdHMFdJckVPVjBHc0V1ODdKLWZMZU5qMXpGSzZMSHNlUTlvQ2F0YUYwLVV2emR5ZjlQc0RXd25WUjJBcW43aDhFcmFxMEtfQkwwa01UbjVmeHlJRVpxYmR1bEZjbXJRdUFlSWFGaktEdU5jOE1FOXYtSVkzTmdUT1ZiSmtKM3VVQkV0VXlyN19qa2JUSUh5SWxkWXpDWU5HUVVraQ?oc=5",
+    "date": "Thu, 24 Dec 2026 00:30:00 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "Sensex, Nifty open lower as IPO rush, Middle East tensions weigh on sentiment - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjFxNE5Zb3pIWVB4MU45Q1RGRk9UOHU5NmZmLUNkeHVaalc0U2NLMlNqQkhJaGlSWkwtdXdldHV2TW1Bd0k2WmtaS3VJNG0waUFXVUhCU3lza0g3VmxpeGJlRWtWR29tYlZoWldKNVBvcmY4MUtWZkh5ZjlXZGRVdEt3bTBPRmNZYnNJZVhEWDlJMk10NWl2OXRIUi11bnpFdFBV?oc=5",
+    "date": "Wed, 23 Dec 2026 19:43:10 GMT",
+    "score": -1.0
+   },
+   {
     "title": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500 - Kotak Neo",
     "source": "Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHBOQk5VRWxWbTRNS0tzZ2gzVGRKLWV0bUVJLWFnVUJZbVFYaW12OTlsMkxvbkkzYUVXZmxETEdfWVM0Wm4wMTZZQUZEODJwZTNma2ZjcVpXejF2ZG9Sdm5uaTRkUDBGMDBMNlg0WFlFR1FRTDV1TTJybEpDRWhtTDBRZlEweFRrTDFMbjAtdllfWW1TSGtwSzZ6dDZqRFZjRVpCM2RrLWVKRXV4NDRLWXdvRW50Ymdxc1VFbC10dWlfbW9EN2ttTXc0UW9EbHlXLXpUSVJHNFd0dw?oc=5",
@@ -237,173 +279,131 @@
     "score": 1.0
    },
    {
-    "title": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels - Livemint",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcjVYYlNkQUdLcDFnVndqWW1uUjBCZVJiMjhMYTk5ZzRZa1R5V0Fiam0tUkVaamc1NU9rY1dwY0ktOXdPektkYlBUbDFpdVhlaTViaDhBVnBoU3JTSDZ0aUVzaVlmbm85VTRjd19LbWx6N1lxcWYwN0VLcmxQc194eFFaRDRHTXJwMnE4OXdzWHN6WkI1azliRjJ3Tk1Mbmd1U0VEWVRVazRwaTJsX1RRLW1xUE96WVFrcWozbmFhbC1HUHF6SHJGRW1Oc3JJTV83dkVDVUNtaTNPWkZKM2EyX05zWmVqckE1V011ZXFPVnFPMVh4Z3NfY2ZESk95MDVWNGtJQU1hSjJlbVhmdkNIcVh2QdIBmAJBVV95cUxPa1UtemgtdFpidnZYRFIxQmF6QlMzSTF4MkdKVGd4MTNKUmRwbDZVUEwzeGhtRUVsQWppN0N1eExhbi1yajBEOVlkMEktdUQ2d0J2SUdSV3pyYVVLMmJUeUVOdTIwemxqdVM5dWc2cVZHaC15bFE2OEs0Rzg0LTNyUmh2WHNmYUtQUGVjSTVmeDJvR0xMZFZtQ0QweGZKcE1pQ1NfZzJfYTJJcHo3NVlCWU9UcjJnYjA4anZuclVGODcyTHNfUlN4TjNqVzVLSk1Mb3RLaUxWY0MtQ0w1ZGIwUzY4MHJwVTV2QU5RbkNGclVIanowQVRDel9wSkswckJEWjIxc3I0WTBycnh0X09JRXUwUWpXVFRT?oc=5",
-    "date": "Wed, 23 Dec 2026 12:46:30 GMT",
-    "score": 1.0
+    "title": "Sensex, Nifty decline as geopolitical tensions and rising oil prices pressure markets - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnEtOEpza2RBX1U2Z3VETVNvOG5wcW9yYXJscFY1Ql9YbjNRZDctR2thT08zclRnbzVVSmtvN29UMzdTSGY2MzBtSnFpRWhlU3lFZVRYNk13UEdRakRYR09wR28tYmJldHhDZjVOZDFwZTg4engxUVVWci1NWU5STGhNR0JtdndtX2dXU21tenhlcU9ZWUE4NGI2YWE2bFZBNFpaeXdWTnhNeHdZYlF3?oc=5",
+    "date": "Wed, 23 Dec 2026 19:40:40 GMT",
+    "score": -1.0
    },
    {
-    "title": "Market wrap, Dec 23: NIFTY50 ends at 25,526, SENSEX closes 130 points higher; Cipla, Eternal lead top gainers - Upstox",
-    "source": "Upstox",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMkVaX3VERUZHaEo3WkFtLTRaQkF3RUtfZGMwVDlMM0IzVGgxeVQ5bTBWUEttbktWdklNeV9Hd0dBczcwMVVtVG56c0JvS09jb0FyT3BJNk9HcUplMlQyZmNIcEQxZ0JRbUI4QUhSR2FwZnE2U0pZclgyaG5xRWRKcHhtWHBfR0xQVzZmNFJSaTRHRFlSRFVtZmF1RTM5Vnczc1JybkItTzFTR053Q2hWdDRGUUszdVZfbVhoNHljbi1FV3F6c0xnazVjR1FzSkZjYU15dk1rYnZRS0FJZ3dEbldYTVFfWFEyaWNfaVRSOEo1cHowc0dF?oc=5",
-    "date": "Wed, 23 Dec 2026 10:21:59 GMT",
-    "score": 1.0
+    "title": "Sensex, Nifty Open Higher as IT Stocks Lead Gains Despite Weak Global Cues - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDZVUXVuQzRKY2xPemlPZXJLRWxzbWxYbW9BUXlXZkk2WHJRS21iZ1NRVG16bXJLYVhTZkl4S2M0OXpzbFJZYnhfanFwV2tiSUlTUjJhelZqWEt4YUxoeXZxd2taWGVwOWFkWV9NUWNuc1g0dThoR0FJRmttYUhfMHRNcVY1LWowTzRtZFd2cDZCSzRLVWViQVBsTkM5ODh4?oc=5",
+    "date": "Wed, 23 Dec 2026 19:24:17 GMT",
+    "score": 0.33
    },
    {
-    "title": "Ionic Wealth sees Nifty at 30,400 in 2027; prefers large caps over mid, small caps - Fortune India",
-    "source": "Fortune India",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaU1hOUF2RE9lcU9yT1hvRjNZdFJuRTgwYUhmcFBIRFJHdGRGSE54N19qby1Fd2hVZzBBZlVMSlZhYl81MUtnbWhRRmpfYWwyajgwb29PbHVMMVk0RGRoSTg3YS1mTWg4MW9BTWQ1cTN3N25RVjRCOVd6NXhuYi04d09XR1B2eC1SRjFrYXhUWHN0b2FRT3lxblJlUGZxRVA1d3VCLWtRR1Z5M3N5TnN1R0pQdy12RUd6SktoSi1BTGvSAc4BQVVfeXFMTXVEaXBvQzhzYVIybVdwWjZZRVFmZmRCTlJlTHFPcjRELTRwMUM0eUFyczhnbGtKY3p2dF94M2hyV2dydWdnVmkyUlFMVDBHLVlVXzRaeTktbGVnYTNWemN1SHVUMUFNQlBIcGxYZF9wblAtOEpENEZiMEl6MjlORm9STTM3dGFTX1IzZlp2LVNOYmxPY0loTGlTVGstQ3c2Q3RXVFFiMDdYRU5aQWFQc3BFMk1iNWY5UUdSQ2s4c2l6cW1udno1cGM3MWw3dUE?oc=5",
-    "date": "Wed, 23 Dec 2026 11:43:29 GMT",
+    "title": "Sensex, Nifty open flat as Fed signals two more hikes in 2027 - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFJVN2gzZXVaMWpzWEEyUE01c2xJbUdmQUQxa3pPRjBhQi1teWh5c1Q4Q1kxYnM0UlNKWmtjRjV5Wl9LYmF3WXJjc2ItdWVwOXVGLXk0MFBtWnFqQ2haX0FIX01tYmF3NXptLW1PZzRzLUJ1NVpIM2pid3hLci1HQlNRd0twZ2NOc3JYZExCRQ?oc=5",
+    "date": "Wed, 23 Dec 2026 19:46:51 GMT",
     "score": 0.0
    },
    {
-    "title": "Markets recover after early decline;\noil prices, global cues lift Sensex, Nifty marginally - The New Indian Express",
-    "source": "The New Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWkpZY1lRbnJ5SmZsMjhwR0k0Q1VNd0k1dFp6QTltbXJuaEZfVE5jNDRYU2JEUUtycngyRzVnbEEtUF9YcWZ0UnpoMmhNeUE1bk02aTFfRXkySzVXeTA3YXAzTTJKaVBzdnV1azctNkNzN3BvTVdHUlplWmdIbGZOSjhkNE1qUnZQMnMzbVcxSGJhZFFwaDl4U01sUG85dk5GUXVkVjVNeVpKUTJUVTZ4dFpVNkNIM2stWUFsLTYyS21tT1dRTDhxSzRrUS15aF9FbVNMYXlKd9IB5AFBVV95cUxQWWw2dEtQc0V6LVFGZVl0ZFctdFZTbFJvNGR3NG1XWkx2SE5naTd6VkYzVl9LUlBXZGdfa3BueDFweWFsMURNZC15VC1TbkY4UkM2Ti1HcmMtc2ZONWpSMXlsNkVZYkRIYVlId2dpdFhQR1U5c0RTSGpGd0FiaXR1alBOVXE2VGZkNnR5SWw5eDVUT21oYzE1ZVZTOTNrWnRraVdaei1BUHpGV3N5QXpDREtoQmNMdXdCUmx6c25KZWJQdUFFaWFXamJyb3FmUGZ5dzk1OUV1M2piY1pKUGFZSlBMS1g?oc=5",
-    "date": "Wed, 23 Dec 2026 11:32:27 GMT",
+    "title": "Sensex, Nifty open flat as investors weigh strong domestic fundamentals against oil price risks - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFlJNGljXzBhT3IwcnlDb2RZajRyT0hVT1VuNkxmLUpCMHhMRGhXQjJnb1FOenNsZ2l6MVItZ1Bxa1hmNnhvLXZqdGVEb0NXWU0tMW12MlhSTG9jYWNod2FaamxxTk9TSG5OMmMya3ZwanU5eXdqeHVxdGQ0WnEySGo2V1BORlNORmhmazlOdFY3WjI3TmZxaHFQTmtrLTRVNzJIM1NsM2VKeDhiaWo4cnZoQXl5ZXRUQ29DZA?oc=5",
+    "date": "Wed, 23 Dec 2026 19:17:05 GMT",
+    "score": 0.33
+   },
+   {
+    "title": "Sensex, Nifty rebound in early trade led by IT firms, HDFC Bank - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGZ0QmdtUnpuUUhmd2x0LUhJamdwZVZqU3hxMnRPUGVBM2ZrNHJfY3pWcmd1N0dHVzlzMzlnQ0UtR0xGb0ZUbGc2SUFXbEpLalBpVzNfTy1VcTFZQTVRYkx6RTNiaHZDelJNYklKLWdheUFwSl9PMXppZS1aWnJwMkRhLU5mYkV3TlUzWG1vZmo?oc=5",
+    "date": "Wed, 23 Dec 2026 19:13:38 GMT",
     "score": 1.0
-   },
-   {
-    "title": "Sensex Gains 134 Points, Nifty Reclaims 25,500 As Markets Rebound; IT Stocks Drag - TradingView",
-    "source": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3BvQVBqcEFWOUVZdUlROVJiWDRXNlRsN3FTbHFZTV9DLUhNa2kxRVktbVVWdXZaeGNPal9MbGZRWXJFSElBYVpPOFdMdTBESHJWa2IxRHJrLUZPQ1hoSG8wZ2VpeGthVF9xYkVickpRYTNsb1p6Wm1mbldlVjhyWnQ2RGFlSDdKNUdndEZoOWVHUmJHbWNrYjhCdl9nY0Z1eVdBTG5UTXhvR0xzM3VYV3FfQU9jZ1hfVkpUUE9YUU04cm9DOVF2alpUb25vTU5nNFE?oc=5",
-    "date": "Wed, 23 Dec 2026 12:32:18 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points - The Hindu",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHllTVBRT0pQb0NMX01yMVhwSGkwa0FhR2hMSzBwTXd6NFZHVERGLWVFa1lMQlRtSTdudTZNOFJ6TlRrcUlWc09nTHAxSjVKYy02UXBzR0hnREd2UXhKdjJaMlZHclM3am53UGJuUmFYcHVoMHd0RVhjNE1hVXJ1VFFtNHlUZW9TLUtMMG9HTThjMXd2ckFSeEZjZGRKRTdpeDRQN0dJSGUxVVBHOEN0X040OXlFWEdadXhZNzIySTRfSXc4akdGWW9tS1RYZHFNVmRUcGtOUWd6RW5CRzhRaV9jNNIB6gFBVV95cUxNTHdsWGtUMm50TTNOdkZyOC1hVXVYbHhmbkxuT0FPQ2RDWDdpbU1Xd0V4UWNWSjk0em1kOXhibVB4X1hDSEdmVXFsOFBNOUVSU185VnVtMXV1MnV6TlVTVEtPd21RTnVaakpSN1htUFJMdHY0a055b05YODZVN3hldDB3Q1pDWmJZNmE2ZVhBemQzbUtVcFI5Q0JGbkpyWXdFbmttRTlKUnNuY3JYMHpiOG1fWVRiM0FnVXowcUduN0VudU5DNUNTU2dEYjRGdFZVOFppM0tkMnd0TkhvT192WjN2TnVIY2V0a2c?oc=5",
-    "date": "Wed, 23 Dec 2026 11:18:11 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Nifty At 30,400 By December 2027? What Ionic Wealth Expects, And What Could Go Wrong - NDTV Profit",
-    "source": "NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2hSZjN6MWlyOG9jQnlzTE9aRW9wQlZGbHBUeU9mMFR2XzFNaVJNelJaQlhRYktVdW9ZMFI3aTREX1dCMldFa0dzSl9NbTh1Y1FMMDFYVThTaVF4REdkN0RUN1FOQl8wOU12LVJBeTVXVEZ5Qzc0ZFIwNk5xLTAtQVhLUmwtYXFWX3pRdDFxQ0RtT1hrakxCZVROeFJyNGhramR1NTZ5Y2JPNmIzUGpDUFQxcXRQbjl1dVNNSF9seEowbGVT0gHMAUFVX3lxTE1WeXE2ZjFEVzJ0S2VLSHYtNGZ1UWU2VTVTUFhyM1lpXzBrTnphdzIwV1FyTVhuRWtiMUF0RTZDV3VZREs4bmlINkZQWXJ0VnNvekQ5b1ZDVjJ5LWJLUlJ0NTNlV2VLVWxvaGV5ZVdlVUFVQTdvdlJTNERjTjk0andqeWM3MFhKYldZUlBfUEx4Sm5HSlh1dXVFc0l0TDA5cWpLZkpqMEkzcjB4ZXRuRkU4bTZiQko2MU5wUVdKTTdTZS1iektyQ2o5Q3liRQ?oc=5",
-    "date": "Wed, 23 Dec 2026 13:19:58 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Market Midday, 23 December 2026: Sensex and Nifty Fall; High Oil Price and FII Selling Hurt Sentiment - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDNrMWQ5SklTb0M4dEZlM3IyakhEemJwRF9OTXVJV1AxbDMtcGdYZ2l1NUV3MVNMTEpSMXZER0xjYTVpMFRJVGRDd2k2b0tuTTdCNW9LdWFvS2xORUtraGFYdFlZQUN1RnRCT3pEVGVpTHYydW5XLTlXTDJiNGFRN2tsbzBjSkpYWkxnT0d6UzJCYmN6dEV2cWdsWmtyU1ZPb25yZHZzQWhaYmFjR2dPVkZ5bjZYVXdaRGF6T1R0V0JlWnV6dUVvckFwaWsxTHAwaW5SdTBtVFk?oc=5",
-    "date": "Wed, 23 Dec 2026 06:51:14 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93 - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEZSWDBwQmI0TFliNFZIdHozU3BkYm5Fd3E2SDlTeUhhOFZIVWp1cnQtcU5HQkRHSlIyam5GRUZFdWUzUGRyYTlHSHNYaHIwSXptMy1mcjJxeHN6N2trU3dzbzllNW4zdkZOZkZ1MVB4V21iNmxHOG0zT0NDbnFYOEI0X2hlRUdTYmdBMmxjeHEwWVFBRVd2dzBUUTBKXzBfd0l3bEZscVNhdk5ScWw4a9IBtwFBVV95cUxQR1JEV2UwWGs5TEg5a3hZWHVpM3pNWWJTVnF0R0NBaUxzT21FeXM1eUl2a0w1dFFQdWpzZlV2Z2dKd0ZQaFpQV0VDOU13Q2MwNWNZUE52RE5nLXF0M0xkZFhxdk1TVk5obDVFU0c2UkJ4OUtwNmFLZ3k2cWlkQ2RONVBjMEgzVm1DZ3cyc1Nud0RkeFBsQ2o4amxIdndicy1wUEpLcndIRENLX1pxSTVYWTJkV210ZXc?oc=5",
-    "date": "Wed, 23 Dec 2026 08:52:03 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-    "date": "Wed, 23 Dec 2026 06:36:36 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
-    "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONU42bXhQU0ZvYVZwQXFjYWZRcUxkYXVEM2F4Z2tyT0FhcG5SSXdGcFotcU9nQkhEM0RyOXRRejZhT1Y3WEpJS2VMYWJLelZCVkJLR05CZm42ZWxxT3BXajEtaGpsMnFYaDREYWNGZlhROXhKenEySk9XblZmYmZFNHpXd19kNUYwQmVUeHVYRktpSUptbGdWWGNFQlhMQzJkOWJ2SjJRR01RaW5veFhMUW5fNEZWa2JjSHJzck1Ockw1NDA3dUpCV2FvbHRxRG45T0lOZHZHSTdoczNKc0ZHS3cxbFNiQk9V?oc=5",
-    "date": "Wed, 23 Dec 2026 05:37:40 GMT",
-    "score": -1.0
    }
   ],
-  "india_score": 0.083,
+  "india_score": 0.138,
   "global": [
    {
-    "title": "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo",
+    "title": "US Stocks Rally: Wall Street Rallies On China Deal, Nvidia Rebound. Will India Benefit? - NDTV",
+    "source": "NDTV",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOVlQb3FwX2RraWNLQlBENUtrV1RnVDNyOWxaQmxQSjJoNWtfN01mY3p5czNiZVFndTB1dU1VRl9XdjVoTGpEWm5BRGg2NlFvRXdGS05UeGF3MURfVGxPSnZPck5MV0I2MEp6WEFyV1N3dmp2dmtGSldUOGFyZVB3MDN1b1ZTeXVHRWpOZkhfRVR1emp5RHJ1T1NkY1gyS1p1enlfRG94dWIzZ2pXYU5ORkU1ZG44eDdaNDV4eWNKc3VvODFGYm1JcW5aRGJJQdIB1gFBVV95cUxPQTlSZ3lud0JMZnlPc0pDZWw5NlMwOGdaRXJMRHdfR01KamR2SllhNlBhQ1ZpMWNsNlRJMVNGcVMxZmZsWG1TMllZSlN5bjU1d3RjU2JvdUpLQmh4VElQUFZFVmNpaGhhZE9HMnQ2V0FoaVhNZ3BUREFxbGxUWVZqbHdmV0lzbjZqQThoMUFkd0NkeHV0d1RrUHNnTVBjUGgtU1RSbnZMazhfUl9zMkpneUZ4eWJJUkx5enNqM01Ccy04NlZRUXotZ05WcDNURUNNckFsZThn?oc=5",
+    "date": "Thu, 24 Dec 2026 02:18:01 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus - Kotak Neo",
     "source": "Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUR1QUM3RVdqZG1xRE5FaUtFUlF1UUY5WC1mUmRSR19tQjRfdGVMZHB1WWxHWUdXeWdUUVRaazRCb25OM2hRMlJGWE1Ya25KM2dqTDlXS25nQVhlSVRWdlJpTHRKWDlWM2xvSEhyNDB3VEk5enZQdVhfYUhRZXdiN1Q2aEtvTWNtcmNqeFNDaDNUczFOMjBqSHNSa1JXcUE0Tm8weGVFaDB3QnBVZ3hFUThEVFRRV1FTT1Zxa2FpbXc1QkZGV0p3R2gxcFRfWS1NZFNjcGp0S1NJTk9kVWswM0xpUjhhS2ZZM2tV?oc=5",
-    "date": "Wed, 23 Dec 2026 13:09:50 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points - The Hindu",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHllTVBRT0pQb0NMX01yMVhwSGkwa0FhR2hMSzBwTXd6NFZHVERGLWVFa1lMQlRtSTdudTZNOFJ6TlRrcUlWc09nTHAxSjVKYy02UXBzR0hnREd2UXhKdjJaMlZHclM3am53UGJuUmFYcHVoMHd0RVhjNE1hVXJ1VFFtNHlUZW9TLUtMMG9HTThjMXd2ckFSeEZjZGRKRTdpeDRQN0dJSGUxVVBHOEN0X040OXlFWEdadXhZNzIySTRfSXc4akdGWW9tS1RYZHFNVmRUcGtOUWd6RW5CRzhRaV9jNNIB6gFBVV95cUxNTHdsWGtUMm50TTNOdkZyOC1hVXVYbHhmbkxuT0FPQ2RDWDdpbU1Xd0V4UWNWSjk0em1kOXhibVB4X1hDSEdmVXFsOFBNOUVSU185VnVtMXV1MnV6TlVTVEtPd21RTnVaakpSN1htUFJMdHY0a055b05YODZVN3hldDB3Q1pDWmJZNmE2ZVhBemQzbUtVcFI5Q0JGbkpyWXdFbmttRTlKUnNuY3JYMHpiOG1fWVRiM0FnVXowcUduN0VudU5DNUNTU2dEYjRGdFZVOFppM0tkMnd0TkhvT192WjN2TnVIY2V0a2c?oc=5",
-    "date": "Wed, 23 Dec 2026 11:18:11 GMT",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUZScTQ4Q0hyTnRwSVNWSERhU2tWX3cyTy1qOG5aN2Y2TU1PZUh1ejJmV1pBMGtINVpFQXR2cTlDVTRYamlBWTFpYTR5MGttenlkWEUybDlZWEVSRl96b0d2eWRYc3JobGNqc2Rid09Uajl5R3VuUXZwLU5hcGRSaEpZQVdRT2p0cWtEZWhzbVB5S2xreDRZYzlhbzNvQ0pEUDY3eDBNTzJoQXlyanVqRXhvVTdmenRRYnl0MXRtbUtZdnlCbWQyVFN2U2k5UU5CX21OVGRCSVo4SF94WGxKRQ?oc=5",
+    "date": "Thu, 24 Dec 2026 02:31:06 GMT",
     "score": -1.0
    },
    {
-    "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast - Financial Times",
-    "source": "Financial Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5",
-    "date": "Wed, 23 Dec 2026 12:00:07 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Crude oil prices dip as Trump rules out immediate attack on Iran - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdC13UE8tb1A0MUVmMjBQbFR0Ml9fRDVaVjdBbXNkOUtxZVpHRkIxX1RCREwzT0ExekJ5RS1BR3FwSlp4TVNjR0xjXzdZbFRsRkIwVjIxNXB6cXpIM2FZMEVJbldWQS1yNmljVF9TYzlFS3k3eUJjcUNYLTAtNmVYdmhsVmdIclJ0V0JDcUR6VzlraWtDSmtCQ1BsczRkOVlJY21nbXlWNlJvb2xoZ1hLa1pPMklaRTFxOHI5RW9sd0RpSFNoUDFOanowZDVfeGpVNWNYQUFRZ0twQm5XTklzdXNMWkpoeTJOV0VINGdvNFNJSEXSAfoBQVVfeXFMT3VONm95UFlITXhwU3VYbnZQWHNXcllGMGdPNFRBM2RhM05KU3ZsbDZJQ2hjSkxKNHVXODZDQS1OaVA0bmVsdmNsUHQ5TFBOV1JTNWNmM2pMY3E0US1teW50a1Z1d0JXdVk0MDRjd1JpYjNZMVlzTUx6NUszak5mcUtlM2dmVXFiaGhBZmNRbzNHSGtFeW1EWG5DZUdCN3ladjVtV0RGLUNZV0QzZGZLd2lyUWhmckJ3eUxyZ3RLNGdWb0FZVHVNRGxSamRpMFBIeUVGZFIxRk9jV2JwVUhJWXBMckhFRlBOZjkwbWxjbGR3c25oTlNmVFJUdw?oc=5",
-    "date": "Wed, 23 Dec 2026 04:56:20 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Crude oil prices may fall to $70/barrel in 2027 as external conditions improve: SBI Report - DD News",
-    "source": "DD News",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5",
-    "date": "Wed, 23 Dec 2026 02:55:17 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance - Forex.com",
-    "source": "Forex.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaHdTdVJRbUpQZ0xFVFdlV0lFV0E2U1hZZXRub2Ewd3REaGJBd0VMSjJra1FIVTJGV1JYMmZOTm5YZHZ6VEo2NWhFSF9fYjRWSzdhVTNUWDEzU2hXemhpdmtYYUlOTjFZbGwzTy03VWUxcFBvY0hZcEtfa1VIS1RxWXRONHh0dl9xTXdrS1R4aGJROU5hblZxYzVTakhZLTRNTV9LN1R4emttMmtKdnBxbjRn?oc=5",
-    "date": "Wed, 23 Dec 2026 10:28:18 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - The New Indian Express",
-    "source": "The New Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObnRjeWpiQk9keVVFdnoyeHN6Q2lBVEdHa0EyeGpmcE9EMnFISDlMT2hBN3FWRWVDWUo4SjdFRGNHYU9ka3hpazBZOThMbFN3T0hmNE9xWElSMnBWZ1M5T3lCcDEtNElCSS1CZXJDV0ZjZzZOTzVkVnR2Qm5CTFhXZ1dNbk5pTUJ3Tml3bDZDUGN5QTN4V0hWOWF5NnR4emRGUzE3ZXh3dlhkaDBIUUFzVHgyWjlnU2tHekdLNWdRLW5fYUNmd0hBUng3d2NZYURPVGRWa3VJLVDSAeYBQVVfeXFMTmpUVVVtYy1ZX1hxVHBkUnR4NjFKVlZOUVgyS2o1a3d5NnFycXhtV1NVbkJuTHRwMEowZUg4N1BNeWlLWnVSOWxwSTd1Szl3ZFNFQWtzNVpDSDk0bTRTWmRuV2NCVWFTcGRzZmVwM2lLWGhZSGN1WUFUcWZ5R3R1S3dxeGRZVHJXZjVUZjNiZUt3NFNYSHVxNVZrR3ZEcVF6UmV0cngzUlVqMWlXUUVHRmhXdWd3bGhvU3FvSk1ZZEpockR1XzlvQVZTWWJrZzhSQVNjc3hnTFd1Vmd1VTh1S3E5Rjl0Zmc?oc=5",
-    "date": "Wed, 23 Dec 2026 04:43:30 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions - WSJ",
+    "title": "U.S. Crude Oil Supplies Post Weekly Increase - WSJ",
     "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
-    "date": "Wed, 23 Dec 2026 04:55:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+    "date": "Wed, 23 Dec 2026 16:18:00 GMT",
     "score": 0.0
    },
    {
-    "title": "WTI Crude Oil CFD Trading - ThinkMarkets",
-    "source": "ThinkMarkets",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPVElnb3pMQzJXX1hpeGJhcm9qZHlXUzl3UlFrZjFRUUhmYzR4M1RCZlB2MzVXS21HdGFSSUo3a3NTTnk4MWZtcnVjZUUwRTdSZkF6bm5qNFJoQUVRUXZIY1FxT3kyRlcycUhFOHNMbTJRMmoxN2ZZcW1B?oc=5",
-    "date": "Wed, 23 Dec 2026 00:43:14 GMT",
+    "title": "EIA: US crude oil inventories up 800,000 bbl - Oil & Gas Journal",
+    "source": "Oil & Gas Journal",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+    "date": "Wed, 23 Dec 2026 18:32:06 GMT",
     "score": 0.0
    },
    {
-    "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-    "source": "EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-    "date": "Wed, 23 Dec 2026 09:06:30 GMT",
+    "title": "Asian Markets Today: Nikkei Rises 1%, Kospi Gains On Christmas Eve As Wall Street Rally, US-China Truce Lift Sentiment - NDTV Profit",
+    "source": "NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaFFuZmtVWHdaRHp1RGpfdFBhSUpxd2o3WE1rNm1wWGJ6dWtnYTZpazF3bm1sVm1fVWlFWTBPTU9uMVY5emxKbGxEdWFTLWtoZ3h4TzgzdkVJT1BHZGxubkxXZTgzMzFaeHg1NmV3TjM5R2pRaDEtdUtEbkZNU1Y4bGFtYXl0X083eDB1YkVWU3praGVJMlRod1hlNFR2MjFDdTJacXE1cVVqV1lmTkJ1QmRQTElrM3dHTVhmSm91c1NNa3U1WVEtTXN6N0FzemZuQnNjeEx6TkpYY29vUWVEcXo4ekVsM3d2WkYzRkQxRdIB9wFBVV95cUxNU1QwSkR0NmFQTEhwam9oZHVmb0gzTFVtR245S1FxcEFydm9QMUtjbGNuOVYyM1ZUUDlhUzNBdXUxd2xqaEFraUFiV3JKVk82TWg1STFTZlRiYUhkNnNNN2QxdTN1ZzN5M0MyVnFpN19sdUtWWVJwSVU1Mzl5MmdFSlp1VHp6NldSZEx3Z0ZneElBVkprc3lDMVB6NXB0U01BVG16eXh1M0N4SGhFb1VqNEJzVGc2Q1pJX1JwRFRCUVZZTlJjQUo3TGRHQUJUVmdIYVVmSDFDV0lfSHpMRkpVcmdkQnRXOTNoSFgzUWQ3amRUVW9rUjRB?oc=5",
+    "date": "Thu, 24 Dec 2026 00:49:12 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "WTI Crude Oil futures fall 3.8%, snapping 5-day rally. - CME Group",
+    "source": "CME Group",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlFuQVlROVc0TVQwczBtRHZoREt2UTIyRjR0ZjRSd1A3MXZoWW8xSHptMWcwTGI4YUwtSGdXUFlNRy1EaXpONTN6d1F0amVrTWFPWnpLRU5wYkk2NUhTZXhUbFFuZXVTOW1iQTllUm1yZ3g4NzF4eGZpN2NfVENEdDFvWkdZX0t0WERGRFBwbFZYRldTam14elhlZTF2RG5UUjJtVHlfTmtySUk1ODRVY0VNd3JTeVRfYnVON0xkREJqSHJvZXFR?oc=5",
+    "date": "Wed, 23 Dec 2026 23:21:06 GMT",
     "score": 0.0
    },
    {
-    "title": "Indian Markets Snap Slide as Crude Oil Prices Fall; Sensex Up - Rediff MoneyWiz",
-    "source": "Rediff MoneyWiz",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHVGVjAxdGZWeTVaWUJ2UFNOemRnOHRsZnlrX0ZLWEpDQVEtbVctWUR6QmFjRnlBSjZSZWhYb2xYWlFBTzkwUW4tZVUxQUxrcnZ0Y3BCZXdTRDVvakQ0a3g0aDREcnhLTTFhWXAtTHd0VW1keDdWbHBnUm1ndmJIa0FoV09jVk9iZXd3Si1sY3p3UGJnMnBvTVBSdDlsWWtUVERCemY3YXlZQWwtSVVpU1lB0gG3AUFVX3lxTE02OENhbGRCMFRIWEVJeldXNEJsd2JFYXRIbUVtYnVLdUpOdzhvYlkyYTZNWEpycTIzQ2pWaktQYnJUSV9NcmtlNWZLaWs0TkY0eDRZOUVHUm5jeEIzUDd4UUFMa0k5R05VWGY2RWxUSFBRSGdwUXFCTnVaWlNQSGRqWXdWOFdNYXBOTDFUV0UzUHBfbTFGQU00Sy02czBpWnB5a0g3THVHay15R3ZBYWdsRUc5WDZWQQ?oc=5",
-    "date": "Wed, 23 Dec 2026 10:57:10 GMT",
-    "score": -1.0
+    "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report - Kitco",
+    "source": "Kitco",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlQxSlJ2R3BsTjRqR3dPSW03aFJFV0tpTDUtd0JVTUtPUlBmeTQ3ZF95VGg0dnM4a1FLaDBBQ3NScDl4MjRuWHB5MEdVMzB2azV4VDVzbHFjeUFVMnUzZlRsdFpzd2JxOExqRzJ6YlAyaHNGTzNRbHFXSWlZTUgya3FadHlnZ1pBNnlyTjVnTkpDTDN6S0t4dTNyeWdsU1ltRjFqQzNfVFBjS2FPczZCSDVrQVM?oc=5",
+    "date": "Wed, 23 Dec 2026 21:47:18 GMT",
+    "score": 1.0
    },
    {
-    "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - Yahoo Finance",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRy0xZk1jX3lHY1VldHdkU2Y2VlRXZE1zTkpwa25yV0pIUlJ1YV9QQ0dlMEowYzU4RTA1VGktbDZFTUo2bU40OXdGNWQzN0ctM0ZsQlM3UGhvdnRxak1MWXc4OURZWWJZYWxUS3Rqck8tMHg3MzR4X0FWdF9BYklJMnp4OWZSOUQ5TW5tcEJBTWV6Q1BTX01FTzhHZXc2ZkM4bkR2dA?oc=5",
-    "date": "Wed, 23 Dec 2026 05:30:00 GMT",
-    "score": -1.0
+    "title": "Asian markets gain on Wall Street tech rally, US-China trade truce extension - CNBC TV18",
+    "source": "CNBC TV18",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWdtVnJxNnVJaHQwN2NMTnpXS2ZGZFYwVVY1U2dqcnd5Y3FLSkwyUWlIemFpSzZrQjZxd0RaU1owQzd3ZHo4YmNDd1VYZll6dFFITFpHVXdjWmF5RWtfRlM5Zy1rQllnWXZmVy12aVNBU2VRbC1EQkJFRDRvMGdEaS1xXzZ1TDlwWU5DbTFrT0J0VGtiWl9Pb1FzVU42dGFhY3kxVGt4RnJqcWM1YTRqaTh5SUx0UnVjbXdNMlJYcy1jcV90Z3plNTBwdDJzNTlqZGFSdGx5VEY4TmvSAeABQVVfeXFMTmUwYkNmXy1KSVZETlNLaFdQMmFVcnVjeHY0ZExfSWVSeGNhQ0ExQVczV0owV1Bwb0I3c0pZd3JhS1ptYVJ0ZGNxcjJybEtXcUhKTkRTRXd3LTd4NlNLZUxiSHJUc3FtcTg0X0t5eDhTaE5ZblV3bXEwZnhMUE5MZjVPWTRlZS1Da0JiMUxjUm5DVUFiRkd4WEgtRm5Xc29UcFVZTFpLY0tMVDBENlVJM0xDNVU2dFJoSjhMQ1gyLVprUlRTU3RRd3I3QUt4cFFaMTdiRk0wLXhud2l0T0xrSFM?oc=5",
+    "date": "Thu, 24 Dec 2026 01:31:39 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "Energy Substantiation WTI Crude Oil Exchanges WTIC Markets | Buy & Sell & Trade - CryptoRank",
+    "source": "CryptoRank",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PUWxObURsaUczNW1ETkh3QkYyRG5EOUd3R2lUa1VoQ3h2OHZXRlFOcGwzenhObWg5WXp3Y0ZSeHpMMGNlSWpNYnFXX3Z3cW1WN0E5WGJNeG55N0NTR0FSZ3hONHZLOUNOODc3dVVtdm1yM3JwcjRhcmdRTlJQdw?oc=5",
+    "date": "Thu, 24 Dec 2026 02:16:27 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "GIFT Nifty mildly down, signals cautious start for Sensex, Nifty even as Asian markets rally, crude oil... - Moneycontrol.com",
+    "source": "Moneycontrol.com",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSzZmVjREMHFHM0lLR0V1bEpoRUQ3MnFacFZOdlMtRk5OZGs2SW9lYko1Q0NRQnBUSmZ5SDY1WmhoeG41UF9ZcEZHRkllaUhodHhjM2xFVE1Zd2lHYUVvenFiSkJBNjJXMVlEbnpRbjFZekNoMzVqWUxhb2tMYVlOdE1iYUlvX095RFMzUTNYQXRncVBDVGduVUVsTy1lTHRLSm1uallBNmlRaHdhbHI4aEw1ZDBnVEY4ZjNIakMteGN5Qnc3a2lNdk5vekJ2S0pHY09mWG9QUU54ZVZteG5ZVW1Hb2FuVm9BU25odXFnRlBmTGlHUG5RMGkyaTV0MnRC0gGGAkFVX3lxTE1QSFdhOTExc05jY2JrZjh2dUMtOExmeHpmZE94NnRybVBtQ1FBbF9pQVFfWi1EQjZwWEZGbDJFcDRoSkFaanp0eGpqeEsybjBMcTNUZC15NTQ3aDZnLVR5T2JCUWhzSjkzbVZLN29vRDlMZ0hLTFRfV1dvVldfSm5pQ09zWmt6NEliZGM5c19yTXR3UWptUWp5eGlXMDZIRGFkZWpZcU5SamdlYktsbjBBWnhHelNJdldYYnhxNHVYNlhhYkpiaFlzbm5wbEVLeEk0eElkY2JuYUJhUWhyRi0yYUI3SWhqUV9ob2VXcXMwTy13R3h2czZEQUVaUTN3cUo4aVZiS3c?oc=5",
+    "date": "Thu, 24 Dec 2026 02:30:14 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "US Stock Market today: Wall Street indexes S&P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times",
+    "source": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNk9ILXNjclMwLVo5X1FTUmhrb0FPRmNQcmRpZDZMbVFBOWFXQURTdU1HbHZld1ZWdU5hb0x5SFdzc0lkXzNNUW5hY1BXbmdiY00wMXRQZTJOYS13N2V1TDg1cGEySTJQZGV6UFZscTZCbDVwVzlLZVhjbkJ0d3R0TzBvMW5iWWdIenlDR014YU1wdU05amFNZzdGOVNuOTVpSW52RFVNdDRVTWRxeDMyUXRXUDVMSndZaEFiVUFhcE9nb19TQmwtYjJuazhrQXNZZzFoSDRKdXVIa203bGF0QmJwdHdEMkVRT2FfbEo5NzM1YkxPLS1lWlBNRWRLaXpQellmZUVEYVlkWFFrT0pwMFZB0gGXAkFVX3lxTFBYYjVQMkdwc2xrQ29fY0ktT3pBaGdRUjh4dUVVVU1nZ2FiMkJmdlF4cll6cnlKUzdYcXBZM3lJZWpTam9lbDNzNERMaWpSUTdILVhTaXIya0V6VHlaN291UGJMbVJvekxOSzRKanprd3Q5Q1hvLXg5NGFyaG96bE5NaXFoSFFvM3B2MlRpRGFqTEJkVjUyZmpZbVpNekxiMXQxNVBBVU1GM0Rkdi1wLXJqVmxlOWVHbGxia0JKaW82U0hYOFJmMjdrbVI2ZHdwX29ZU3RicWpuWWs5X1lZYmtib1RjVDJKdUtLWk1wbXlHeVJNZkN0SEZWcU5LeC15UlRtSGE2SGlURzZSRExKZUM4b296R2NiNA?oc=5",
+    "date": "Wed, 23 Dec 2026 23:04:47 GMT",
+    "score": 1.0
+   },
+   {
+    "title": "Wall Street gains, oil dips after US inflation report - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+    "date": "Wed, 23 Dec 2026 21:43:38 GMT",
+    "score": 0.0
    }
   ],
-  "global_score": -0.5
+  "global_score": 0.417
  },
- "updated": "2026-12-23T14:24:25+00:00",
+ "updated": "2026-12-24T03:41:36+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
   "option chain banknifty: HTTP Error 404: Not Found"
