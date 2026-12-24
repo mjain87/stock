@@ -1,15 +1,15 @@
 {
  "indices": {
   "nifty": {
-   "price": 25330.8,
+   "price": 25293.2,
    "prev": 25526.0,
-   "chg_pct": -0.765,
-   "rsi": 47.17,
-   "ema20": 25563.43,
-   "ema50": 25012.61,
-   "sma200": 24016.98,
-   "macd_hist": -129.93,
-   "atr": 297.91,
+   "chg_pct": -0.912,
+   "rsi": 46.34,
+   "ema20": 25559.85,
+   "ema50": 25011.14,
+   "sma200": 24016.8,
+   "macd_hist": -132.33,
+   "atr": 299.59,
    "pivot": 25454.8,
    "r1": 25597.2,
    "r2": 25668.4,
@@ -19,22 +19,22 @@
    "lo20": 25247.85,
    "intra": {
     "session_date": "2026-12-24",
-    "bars": 18,
-    "last_bar": "13:27",
+    "bars": 22,
+    "last_bar": "14:20",
     "open": 25490.45,
     "high": 25496.1,
-    "low": 25285.25,
-    "last": 25330.8,
-    "ema9": 25327.35,
-    "ema21": 25349.18,
-    "rsi15": 44.31,
+    "low": 25262.1,
+    "last": 25293.2,
+    "ema9": 25295.41,
+    "ema21": 25323.08,
+    "rsi15": 40.37,
     "or_ready": true,
     "lv_next": {
-     "p": 25370.72,
-     "r1": 25456.18,
-     "s1": 25245.33,
-     "r2": 25581.57,
-     "s2": 25159.87
+     "p": 25350.47,
+     "r1": 25438.83,
+     "s1": 25204.83,
+     "r2": 25584.47,
+     "s2": 25116.47
     },
     "or_high": 25496.1,
     "or_low": 25412.85,
@@ -52,14 +52,14 @@
    }
   },
   "banknifty": {
-   "price": 63148.1,
+   "price": 63014.75,
    "prev": 62990.5,
-   "chg_pct": 0.25,
-   "rsi": 53.18,
-   "ema20": 63160.89,
-   "ema50": 61285.08,
-   "sma200": 57115.81,
-   "macd_hist": -384.072,
+   "chg_pct": 0.038,
+   "rsi": 52.27,
+   "ema20": 63148.19,
+   "ema50": 61279.85,
+   "sma200": 57115.15,
+   "macd_hist": -392.582,
    "atr": 952.81,
    "pivot": 62756.57,
    "r1": 63261.93,
@@ -70,22 +70,22 @@
    "lo20": 61822.9,
    "intra": {
     "session_date": "2026-12-24",
-    "bars": 18,
-    "last_bar": "13:27",
+    "bars": 22,
+    "last_bar": "14:20",
     "open": 62902.1,
     "high": 63234.5,
     "low": 62669.15,
-    "last": 63148.1,
-    "ema9": 63083.93,
-    "ema21": 62982.29,
-    "rsi15": 63.67,
+    "last": 63014.75,
+    "ema9": 63024.8,
+    "ema21": 62979.18,
+    "rsi15": 54.5,
     "or_ready": true,
     "lv_next": {
-     "p": 63017.25,
-     "r1": 63365.35,
-     "s1": 62800.0,
-     "r2": 63582.6,
-     "s2": 62451.9
+     "p": 62972.8,
+     "r1": 63276.45,
+     "s1": 62711.1,
+     "r2": 63538.15,
+     "s2": 62407.45
     },
     "or_high": 63106.35,
     "or_low": 62669.15,
@@ -103,40 +103,40 @@
    }
   },
   "sensex": {
-   "price": 82303.5,
+   "price": 82196.83,
    "prev": 82965.33,
-   "chg_pct": -0.798,
-   "rsi": 46.64,
-   "ema20": 83178.73,
-   "ema50": 81149.42,
-   "sma200": 77185.65,
-   "macd_hist": -475.149,
-   "atr": 990.81,
+   "chg_pct": -0.926,
+   "rsi": 45.94,
+   "ema20": 83168.57,
+   "ema50": 81145.24,
+   "sma200": 77185.12,
+   "macd_hist": -481.956,
+   "atr": 996.04,
    "pivot": 82794.4,
    "r1": 83241.48,
    "r2": 83517.63,
    "s1": 82518.24,
    "s2": 82071.16,
    "hi20": 85230.97,
-   "lo20": 82152.71,
+   "lo20": 82146.66,
    "intra": {
     "session_date": "2026-12-24",
-    "bars": 17,
-    "last_bar": "13:12",
+    "bars": 21,
+    "last_bar": "14:05",
     "open": 82990.57,
     "high": 82990.57,
-    "low": 82220.22,
-    "last": 82303.79,
-    "ema9": 82341.47,
-    "ema21": 82440.76,
-    "rsi15": 39.59,
+    "low": 82147.38,
+    "last": 82196.83,
+    "ema9": 82247.89,
+    "ema21": 82358.08,
+    "rsi15": 36.08,
     "or_ready": true,
     "lv_next": {
-     "p": 82504.86,
-     "r1": 82789.5,
-     "s1": 82019.15,
-     "r2": 83275.21,
-     "s2": 81734.51
+     "p": 82444.93,
+     "r1": 82742.47,
+     "s1": 81899.28,
+     "r2": 83288.11,
+     "s2": 81601.74
     },
     "or_high": 82990.57,
     "or_low": 82665.0,
@@ -181,9 +181,9 @@
    "chg_pct": 0.46
   },
   "ftse": {
-   "price": 10907.4004,
-   "prev": 10802.2998,
-   "chg_pct": 0.973
+   "price": 10941.0703,
+   "prev": 10907.4004,
+   "chg_pct": 0.309
   },
   "dax": {
    "price": 26305.6191,
@@ -191,24 +191,24 @@
    "chg_pct": 1.41
   },
   "crude": {
-   "price": 80.95,
+   "price": 80.92,
    "prev": 81.29,
-   "chg_pct": -0.418
+   "chg_pct": -0.455
   },
   "gold": {
-   "price": 3670.6001,
+   "price": 3670.5,
    "prev": 3618.6001,
-   "chg_pct": 1.437
+   "chg_pct": 1.434
   },
   "usdinr": {
-   "price": 92.857,
+   "price": 92.9275,
    "prev": 92.7483,
-   "chg_pct": 0.117
+   "chg_pct": 0.193
   },
   "dxy": {
-   "price": 106.261,
+   "price": 106.317,
    "prev": 106.37,
-   "chg_pct": -0.102
+   "chg_pct": -0.05
   },
   "us10y": {
    "price": 5.028,
@@ -216,9 +216,9 @@
    "chg_pct": 0.339
   },
   "vix": {
-   "price": 12.9925,
+   "price": 13.165,
    "prev": 13.07,
-   "chg_pct": -0.593
+   "chg_pct": 0.727
   }
  },
  "oi": {},
@@ -258,18 +258,18 @@
     "score": 0.0
    },
    {
-    "title": "Sensex falls over 630 points, Nifty slips below 25,350; Bharti Airtel, HUL, Adani Ports drag - Fortune India",
-    "source": "Fortune India",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjFHT0ZPOTN5UDRxUXF2REl1Y0l6VXlmYXpMZ2lMM2U4OHdkdHZPbVNYUWpTWVZpS0FjV0RWWEVzMnpna0xDQmUycWhZZkFvVGZTamtTZVA0T2ppdFFjVGFJdlRVUVRSRzJrOHlqVWNRV1cxenFPZEFxZV9OQ09fQUgxanFoWTZaa3NnTWVfaXpTcE1MX2U4MVloVjh0U19YdTdJQ3RhYklRY3duRXVsc2c0T1U4THFDUDlmZFpiOHhpeUgxbXFZTlRqbktRbkJLbEk40gHgAUFVX3lxTE5HQXhaZE1Kay10bVJKVDR6YnYzRWJYZWdPeVlyV1J3aFp1cnhKckZoMVRBeGwwT1dsekh5YVdENUlCRXJ0MXJ0TnZaVUNDTDdXd3ZpcGt1OERITXN5Y091Ukl4MVZWWDlxV2ZnQzM0dkh2Zl8zZEJKRC1adlZfYVNvQzNxS0dvLXFaNTkyS1J2ODFhcFdFSlZnMHVPb2JMVmZvd2hTZm1fTmpLNDZOTGJEci1IQ2tWYW43NzNvbTE1VTBYRzNGQUVWcF9IWHluX2RETHZrNktHLVJEU1lSbExE?oc=5",
-    "date": "Thu, 24 Dec 2026 05:37:15 GMT",
-    "score": -1.0
-   },
-   {
     "title": "SENSEX drops over 600 pts, NIFTY below 25,400 in noon deals; Aeroflex Ind, Bondada Eng, Zaggle Prepaid among buzzing stocks - Upstox",
     "source": "Upstox",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc0xVbmNhUG1PazFTbWdyakdCX0dvZHNGZWFWa3JMRHRST25UejVZMTFkclpuOWUxOXF0bTF5UzJqU1E3ZWRXS09mN0NFRDdyS2dIZzAtcWtLdUtjNjNuOE5DS2ZEYmRLQ0ZOcnBqSWRPaUxaWE1hU29vVWxRNlc2WWtsUnNienoxUm1DeWtRVmNKN1l2T0lhUmpTTXRUaGlRSlExZjFMTUhYYllrNFhxX0MzODFjNDcwaVMxTC1DQkgwMngzUjA5Mk52WDV5dko4OFBreVhmbUdJYVRheHBheTFFaUFUSFM2aTJveHNicEgwZWVjdWxNekJmOVNVUUE3YWtNRE1SeVZtUQ?oc=5",
     "date": "Thu, 24 Dec 2026 07:48:53 GMT",
     "score": 0.0
+   },
+   {
+    "title": "Sensex falls over 630 points, Nifty slips below 25,350; Bharti Airtel, HUL, Adani Ports drag - Fortune India",
+    "source": "Fortune India",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjFHT0ZPOTN5UDRxUXF2REl1Y0l6VXlmYXpMZ2lMM2U4OHdkdHZPbVNYUWpTWVZpS0FjV0RWWEVzMnpna0xDQmUycWhZZkFvVGZTamtTZVA0T2ppdFFjVGFJdlRVUVRSRzJrOHlqVWNRV1cxenFPZEFxZV9OQ09fQUgxanFoWTZaa3NnTWVfaXpTcE1MX2U4MVloVjh0U19YdTdJQ3RhYklRY3duRXVsc2c0T1U4THFDUDlmZFpiOHhpeUgxbXFZTlRqbktRbkJLbEk40gHgAUFVX3lxTE5HQXhaZE1Kay10bVJKVDR6YnYzRWJYZWdPeVlyV1J3aFp1cnhKckZoMVRBeGwwT1dsekh5YVdENUlCRXJ0MXJ0TnZaVUNDTDdXd3ZpcGt1OERITXN5Y091Ukl4MVZWWDlxV2ZnQzM0dkh2Zl8zZEJKRC1adlZfYVNvQzNxS0dvLXFaNTkyS1J2ODFhcFdFSlZnMHVPb2JMVmZvd2hTZm1fTmpLNDZOTGJEci1IQ2tWYW43NzNvbTE1VTBYRzNGQUVWcF9IWHluX2RETHZrNktHLVJEU1lSbExE?oc=5",
+    "date": "Thu, 24 Dec 2026 05:37:15 GMT",
+    "score": -1.0
    },
    {
     "title": "Sensex, Nifty open with marginal gains amid mixed global cues - DD News",
@@ -286,17 +286,17 @@
     "score": -1.0
    },
    {
+    "title": "Sensex sheds 612 pts as IT, FMCG stocks drag; Nifty near 25,300 - BusinessLine",
+    "source": "BusinessLine",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkxjbjRJaURmVzVEdkpqV2RQbzFxcXlQYl9fU3NEc3ZqZTFlVVlaajRXV19jQTF3YnZpOHF6QjVUR2hoak9yeTRuMFZCc2g2eG1nNTJXcHQwYzlsZ041R2VNX1Z4V05aNzNfdzNKeHU0dm94VFlVT0FoeU9vSjBXTnRXOUYxV3JUTVp2YkhtNlJsRmJ6d2hCSHNUZ1hEVmdhbk1IcnVBLVpMWEhXVGdmNEEzQWQ0c1M4NFNBcG9ONzBPOWJQNzdpNnA0MmJmVmvSAdYBQVVfeXFMTi13UUhPS3lZT3dqMGwyZDFUSGd1YTBEVzlzZm44enFCemdkazJIMTVMVWlGUDM5akZiaUhCT21WMVNMT2EzczRVWXN1TVBaaThOTS02Z3h2ZlZJSjR2VVFKMjVQUlRwTnA3SHE2VVhGdTZyWkJ4b08zSXJrclFvOFVPS1QtUEdUX1p2cW52SUFmVUdWdmI0YnpNelJ2bG5lVXU4SDE0N243UVpIekRIQW9XRGg1QWQ2UVFadFZ5aDdkU0w3R29XNkZiTXBQSXlpZXJtY2RfQQ?oc=5",
+    "date": "Thu, 24 Dec 2026 07:26:47 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus - Kotak Neo",
     "source": "Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDhUMFVkWHpzbEFlcWRJeS1YQVNHbUNRQnlLSHM2WjFVdno3MU9XdGxZSlhTMFMyY0hUT29VUWhaZENOa0czR3JpYk52Y1owbjZKUS05TFdFVVJmRFRXTzRjVVlfUHVtN2tMMXhrYl9udVVOa040TU5xMUEwNG9GTUMwOUZCTjJ5Y2ptaHRFdGR3N0ZhUTFWUDd0anZDeDRPa0xFTFBiZHBpY0l6UmpYN2sySWZFbHUwa3FETFJOeFZDTmlsbG9XVlFDSEdUTE10SnY4UFNad0N6WWZQbVpyaWNB?oc=5",
     "date": "Thu, 24 Dec 2026 02:31:06 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzdGWnpyMkN2cHIwM0xBOXg4NGcweTBtQmZ2SjhXZVF5TG5DamdLc1RHVExhd0JodUhkRHRjZFhXUk5Ub1l5MTFiM255TldHTXlJamRlZzJkQzI2dEFfU0ViUTJHc3R3cEV4ZnM4b2x1ZWR6aU1ObXhabS1JTTlEZGx2OXNJTmRhT3d5MVZtYkluNGZwTVJDN1V2R0ZEWk5obTVHZUlWcVVBTks4ZTlpLVpwMTRNeVdHZHNlemdaQ0o1empwdHczRU5qMNIB0gFBVV95cUxQcWRUNnh4NFBQYTRxcmFHbThPYXpuSktFeHlZVGdseThDVk1mM2dmZkRrbW16Ulh5VjNiRktnM2xCVVF6YV80aVZtWDc3MEJqc095Z3lxbHpHYjJuNDliVm5lVWZFV180YVpSbWNXdmIxcEhtWkI5ZUs4aGZ5UE9PZkdJXzBFd1RvVWdhekMwQUFmbHpyMlhPLThpVG04YUh3aWRHNkNiMW1jQkY5Zi1CS1p2bmd1akFYYkhpMzBiOFBkTENhUlJ2SnYxLWZZLS0tTnc?oc=5",
-    "date": "Thu, 24 Dec 2026 04:14:19 GMT",
     "score": -1.0
    },
    {
@@ -314,7 +314,7 @@
     "score": -1.0
    }
   ],
-  "india_score": -0.333,
+  "india_score": -0.25,
   "global": [
    {
     "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine",
@@ -403,9 +403,10 @@
   ],
   "global_score": 0.111
  },
- "updated": "2026-12-24T07:57:29+00:00",
+ "updated": "2026-12-24T08:50:45+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
-  "option chain banknifty: HTTP Error 404: Not Found"
+  "option chain banknifty: HTTP Error 404: Not Found",
+  "news global: HTTP Error 429: Too Many Requests"
  ]
 }
