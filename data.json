@@ -25,9 +25,9 @@
     "high": 25496.1,
     "low": 25253.45,
     "last": 25280.4,
-    "ema9": 25280.68,
-    "ema21": 25305.92,
-    "rsi15": 40.44,
+    "ema9": 25280.73,
+    "ema21": 25305.94,
+    "rsi15": 40.41,
     "or_ready": true,
     "lv_next": {
      "p": 25343.32,
@@ -76,8 +76,8 @@
     "high": 63234.5,
     "low": 62669.15,
     "last": 62977.1,
-    "ema9": 62980.37,
-    "ema21": 62968.71,
+    "ema9": 62980.31,
+    "ema21": 62968.72,
     "rsi15": 52.03,
     "or_ready": true,
     "lv_next": {
@@ -258,6 +258,13 @@
     "score": -1.0
    },
    {
+    "title": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels - Livemint",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaGoyd1BhRC1oWjN2NnlLcjQydDhmSkQ4bWNONWk4RDNqUkVucktkMjN3elJHYXduWEVkWElRMHVqeVY0d0JOa18xSFFSVENpdmdBdmNtOWxtQ29wOW5TN00tdDBHVjBxSHk2ZnByRmNQcjFReFAtSjZjU2xmSHYxMWgzWTdKVGp6Vm5ONTRpemJUVlplb3dVR3dmVkhweU0xSFgxVmFBekp3LTZmRTNtYnE4cUh0SDBJekN1RXdTa0dPOGg3eURoUkdMLVBNWmd0UkxuODZKQzJJZmNuSk0wRWFwUVgzZEFxLUc5V19NWXY0Q1QzaGpnVlpfUS1FVE5PQ3pWUGhCTEpBcWvSAZACQVVfeXFMUDZYVzg4UVp5YU5mbFEzTHNyNGZOcDdyNU5Ya2pGVEh4T3U4RlJMeTNuc1d4UTYyRjVZamxIcnVad1ZoWEFqMXNnMWlkMmlsbmlXS0Fob2lUM1JnOVFQaVktbHdaUHZodDEweVlPb2s2enh3YnRWZEtkdXVSY21aSVEtd1dCMVZ4TXNMOEFvUTdZYkxXU01nby1Wb1ppSVdmM0l4N3drZHZOanZNZnFINmxTbk1kQmJrYjgycVUyNjVKZ2JiNjBnaDNVeDE4QXkyalRIZGxfUS1vbnUtZVQzdVZyZV9ScnBLaGs1V0NYT1BlSDk2eWhiU2ZCYkJsQmJvT0hNMXNCN1psc2ctUkdfdkY?oc=5",
+    "date": "Fri, 25 Dec 2026 09:52:03 GMT",
+    "score": -1.0
+   },
+   {
     "title": "Sensex Sheds 923 Points, Nifty Falls Below 25,700 As IT, PSU Banks Lead Sell-off - TradingView",
     "source": "TradingView",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDBLc2Y5SGYtMGNXQ1BxeWw0c3hGUFdSVUdOaDZ1cVF1bFdpQjBqNk1sRmtWaDJsUGxTVEFOWWZXVGVmcTRCVk0wSEpCRUdKQUFNeHdzejhhMWVjdVpodnBsazUtdTU1U3RtMmFVSkhwVEl6VWJpTVF0VzJkT3YxcTg2cmpQV2JlVk15ckRHcEVVQ25tZ2M4SmNabUhlSkRrR0tUdWtaU0NwNWE1SjhfOW9hV0hlcTU4UWVlUWNKaUREXzNhbk52N1NnQUprSUhY?oc=5",
@@ -265,24 +272,17 @@
     "score": -1.0
    },
    {
-    "title": "ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc1NWOFhIOEh4bzI0c3M0Y2RLU1R3czhNUTdPYllTVlhwZ1kzQ20tb1g0VlBqWDM5Q1pGdXQ4b3NMLUE2aUhmNXRnVF9fYWZIQnZfajBfTzdDU09ISTMxeTdoVy0zVzZkWnhGMnQ3RUszaFVTNjBJYmozb1NBSlUzOTF2aF9YZnhFRTY3Mk83UG1xMWlJRk9abEtoQlp2QzZOMDd0NFNEMnZPdUZPSGpLSm9oTzJ4Zk9FVThDcUNBVllnSS1BRTNTdW9RbmZzbkNqMHE3cW9vcEEyRWpQRW9taFJSNVQ4WnF3TVF1azhyYVlWV0YxalhiUk9BRFlYWTF0QmJnYndZWmRyU0VYc1hUQXJ5bUpFd9IBmwJBVV95cUxOU2VyM2J0SkxoME5mT3F4Ry1FRF9MQTEyNEZIYVZ3aUNpUHhKeVJnYTVBSDZLNlU3RjB0T3ZlTk01NTJKT1BFVTNySTRTdVF6eXVoSTBHZTlERFo1aWNBRFA2MjFrVTBGVG9HdXJtQ0hiZGdWUmRuM3JZenVKYjU2d0dRMF9IUW1rX1U4akVJcEM0UzRyZFhHWkhJS0J1M1kzUU9RX0V3MjdIUGI1OXBkNWxYTlctUkQ4dUNOOGtudUpoYTRaZ0dLdmc0ODZGbmhuTnhTRHMyMEM1Y1Q0Tno5Y2w2TXpjdTVXejJpSUZBRWtxUGEzOWdJRXBndlVhWVlWd2xmdGFXWXROTTB2ZDFRbFFkRW9KT2hnbVJZ?oc=5",
-    "date": "Fri, 25 Dec 2026 08:14:47 GMT",
-    "score": 1.0
+    "title": "Gift Nifty and Global Cues: Why It Moves Before the Market Opens - TaxGuru",
+    "source": "TaxGuru",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZd3V0SW1PUWJndVAteTh0Z3VpNVBXcU1NNTZIQWdOa3hPMVN5UEJleF81ZnZTZ1NKRUw0TWJnM3dVMWRYX1M1SGJVVDZuZFZQaDU1dlZUQVBMTXhTcGFzM2hsT09mai1VMGMxQmdlMWNkd0ZCTkZndUdxR08xQQ?oc=5",
+    "date": "Fri, 25 Dec 2026 09:35:03 GMT",
+    "score": 0.0
    },
    {
     "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
     "source": "DD News",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
     "date": "Fri, 25 Dec 2026 05:28:00 GMT",
-    "score": -1.0
-   },
-   {
-    "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4% - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVWdCRm80ZWhZS1V1czBkR0Nsd1N2OUNFUWh6VTZvNXVORFg1Um8xY3dJZkVTRldhY1BJejU2WDdDQjNTbDdCRVc0bUpuX2N0eEZnSFVPTXRWa1QyblZHbDcwSnlnd0xjQURHYUFlMXE1ZXJ0LUFpVVRjakY1OEFESF9sVU5VNEpic3hCV1YyV1RtUEJPaHpVbk8wNjBQWWt1RlNZWEY4YnAwV1BNM2VoQ2dySU9TMEFJdlBtZHFEX2QzNGRMQ2xvS0JaaU9wRHlJRUZITW9OY0FIaHVlTVI3WEhocXhhSncwbFdReE1nLXJLOEdqb1ZmTnctanEtcElk?oc=5",
-    "date": "Fri, 25 Dec 2026 09:01:52 GMT",
     "score": -1.0
    },
    {
@@ -293,18 +293,18 @@
     "score": 1.0
    },
    {
-    "title": "Sensex falls 786 pts on US inflation data - The Times of India",
-    "source": "The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzdfWGtlaHE4U2ZUTmFTNWU2Nkg5VkR3bzZxNkVWYXN1ZGZ1OXR1M3hRdDJhamJjU0tEU3NINERfOUZRTUtrZWtpNFJGTVVfVW9CeEdMc3ZWOUR6dkRCbTQxUWgwZzVCLWduSjEtN1J0cGNQYUc0UmFWQUhJcWprT1ZhMkZtcXROSFYzQldLbUlhM3BCZUtxOWpxVWo5Y1JrSEhtclhVWTRaZXpfazZjTlYxWFp0bDNHVGJVSE43bGk1Zy1FUHfSAcsBQVVfeXFMT1lVVE1WNExLdWc0OUdGcGdEbzR2MlJGZEI3ODdPel82bkhqckRRVnpiMjA2Z0Y0enFWY3NlYVc4S0Vld2pJakVpNUhheVFhaEtMcGVXT3dfaURqczY2NDVaMFZyalYzLTA1MjRuSVBDTDRkckJkb3U3dWJWVUhHUGYxRzFndE9YeFR1NHFvVEgwSGhld3BjY3lzNTVvZ1pYUlZQenpQbEpqYTFsVmxndHg4SjZzYWJMVHphQm45dFBxeWV1ODhDQndKMFE?oc=5",
-    "date": "Fri, 25 Dec 2026 02:55:00 GMT",
-    "score": -1.0
-   },
-   {
     "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil - DD News",
     "source": "DD News",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
     "date": "Thu, 24 Dec 2026 18:51:27 GMT",
     "score": 0.5
+   },
+   {
+    "title": "Sensex, Nifty slide nearly 1% as crude oil prices surge amid Iran conflict - DD News",
+    "source": "DD News",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1BCT3dwVkVjQ2QyVU8xQ2VFYkVIV1RhUnUzeDY1R01OUzBJSGd3cmdPZVdsajN2WHRWQ2VKaEtJU1V2Tmd0dklfSXl2QkQ5OGk1dEEzZGo3YUJqRHBiUDl1bENkZHlWbXR4RzRqQ2F2SlM2Sm41SXV5MmtNUUk4WTU3bzg4M1U3TEZRWjBXX0hFMXBZYTUweUxRTXhaVDA?oc=5",
+    "date": "Fri, 25 Dec 2026 04:40:42 GMT",
+    "score": -0.33
    },
    {
     "title": "Sensex, Nifty extend winning streak to 3rd session led by auto, financial stocks - DD News",
@@ -314,7 +314,7 @@
     "score": 0.0
    }
   ],
-  "india_score": -0.375,
+  "india_score": -0.403,
   "global": [
    {
     "title": "Asian markets mixed as US-China trade truce offsets chip tensions - AFP.com",
@@ -322,6 +322,13 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMktUUWxfR3owYmp6ejFTSGgtaDdobGhXM0YxS2R3UjluNjFFc0RPN3VyclNHVkk4MkktQ1dOaG9uTHFmc0lOb3QxVWROMHNqdTdQTHRNNzdyVm9aUmdteXl1Rk9yVXAyck9pYnlxaEhIbGlsRS0wQ3A4N1JJTGptbzVDdTVDS0dJbDMxai1B?oc=5",
     "date": "Fri, 25 Dec 2026 09:02:20 GMT",
     "score": 0.0
+   },
+   {
+    "title": "Crude oil, geopolitical tensions drag Nifty towards first annual loss since 2015 - National Herald",
+    "source": "National Herald",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjFGNzBoMWc4WXF2WXlaR0RQRzNLS2RobmJzYzBiRjdvcGszWllNTXluQ3pIOFpvalgtS296SjNHWHpUSTUyNW9ROWdteUJLQzltRlFkcW55VGpBV2E5eVJWanVJeElQY29RdXd4TXBKSGJ6QTZzZGh1SS1FOGQ3Sk44aTNBSDRORWVYWnpUQTZleThzcVM3X193ZS04b0dvTHFnWXJteWo3bFpGbU1QWFNHX2Z4X1E4bmtsaTZmdC1sQdIBzwFBVV95cUxNSjNFZWtOSVpYU1JqUTNCTDRNeURiRFRkZWNZdTV4YUkzMUt6U29kYnlnSFN3VVZtWHNLTlhESjB6b2hsa2hIbmZXOWx1eU04ckJqaWlxbWY3SFpoeXUyWjZYTzlmTDhNcE1MMXMyRjg2end6MkNpcUkxWlo5NXY0WVViLTFWdWE0UHZ6N2dVVmN6cm12RmJkMHR6YUxBck85M1JTQjNwNWg3cjV3Mzc1S3NnVUNGVWhGM0ZqZWZYcWthaEFpMzQtWmJ0SzlpX1E?oc=5",
+    "date": "Fri, 25 Dec 2026 09:21:25 GMT",
+    "score": -1.0
    },
    {
     "title": "Crude Oil Prices Rise Above $90 on Supply Worries - Construction World",
@@ -352,11 +359,18 @@
     "score": -1.0
    },
    {
-    "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Nasdaq",
+    "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East - Nasdaq",
     "source": "Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5",
-    "date": "Thu, 24 Dec 2026 21:19:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5",
+    "date": "Thu, 24 Dec 2026 19:55:00 GMT",
     "score": -1.0
+   },
+   {
+    "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST - Robinhood",
+    "source": "Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5",
+    "date": "Fri, 25 Dec 2026 10:18:19 GMT",
+    "score": 0.0
    },
    {
     "title": "WTI Price Forecast: Failed Breakout Raises Downside Risk - FXEmpire",
@@ -380,30 +394,16 @@
     "score": 0.0
    },
    {
-    "title": "Asian markets end on positive note; European indices show upward trends - News On AIR",
-    "source": "News On AIR",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2hGenRQRHNTalFKQUp1cVEwODNYc1VVWWM1V0VYbzNZMnFtUDFzVi1tb1RDdnpEcnhsSEVzNkxmeW1MbmpNclJHZlFqdFR3NUpUczFQdVBiX3M2VVZ6c3VzTVA5cll2aFp1b013LUp5aFhPM2pNVnJ5X1dSdkVzclRoUkhBdEgxd2Zfai1reXdFRGhlMkZMejJKZ0U?oc=5",
-    "date": "Thu, 24 Dec 2026 12:25:00 GMT",
-    "score": 0.0
-   },
-   {
     "title": "Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran - Investing.com",
     "source": "Investing.com",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaWpHTWRoYjVqOEk5SDl2czl0XzhNX1YwU3Mxb3oxckVaMHlwcG1YV3RPc1F6T0lLZ0VrWjBUc2hZNkxIb0JTcm1MSm55eWZDQTVpRDF0UmNVaHV2SmZCRkxnUndwRlVyOXBQYzE0NUc5bFhFUHN0bkJIYjhvOTFMWEZiMS16NllOU3FocWdhRld4UW9hZUxhT20xVHExcE1JOWJORzlzc2N3UGd0Vm1zemZuUFdvcGR1ajNHZms2alA?oc=5",
     "date": "Fri, 25 Dec 2026 08:54:38 GMT",
     "score": 0.0
-   },
-   {
-    "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-    "source": "EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-    "date": "Thu, 24 Dec 2026 16:19:51 GMT",
-    "score": 0.0
    }
   ],
-  "global_score": -0.333
+  "global_score": -0.417
  },
- "updated": "2026-12-25T09:39:46+00:00",
+ "updated": "2026-12-25T10:26:42+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
   "option chain banknifty: HTTP Error 404: Not Found"
