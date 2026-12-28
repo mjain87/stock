@@ -25,9 +25,9 @@
     "high": 25390.65,
     "low": 25163.55,
     "last": 25390.65,
-    "ema9": 25343.73,
-    "ema21": 25324.57,
-    "rsi15": 64.91,
+    "ema9": 25343.8,
+    "ema21": 25324.64,
+    "rsi15": 65.01,
     "or_ready": true,
     "lv_next": {
      "p": 25314.95,
@@ -38,16 +38,16 @@
     },
     "or_high": 25299.1,
     "or_low": 25169.55,
-    "prev_close": 25263.35,
+    "prev_close": 25263.65,
     "prev_high": 25496.1,
     "prev_low": 25253.45,
-    "gap_pct": 0.066,
+    "gap_pct": 0.065,
     "lv_prev": {
-     "p": 25337.63,
-     "r1": 25421.82,
-     "s1": 25179.17,
-     "r2": 25580.28,
-     "s2": 25094.98
+     "p": 25337.73,
+     "r1": 25422.02,
+     "s1": 25179.37,
+     "r2": 25580.38,
+     "s2": 25095.08
     }
    }
   },
@@ -77,7 +77,7 @@
     "low": 62442.25,
     "last": 63391.75,
     "ema9": 63283.34,
-    "ema21": 63169.89,
+    "ema21": 63169.9,
     "rsi15": 66.71,
     "or_ready": true,
     "lv_next": {
@@ -186,34 +186,34 @@
    "chg_pct": 0.281
   },
   "dax": {
-   "price": 26353.0605,
+   "price": 26376.4707,
    "prev": 26305.6191,
-   "chg_pct": 0.18
+   "chg_pct": 0.269
   },
   "crude": {
-   "price": 80.84,
+   "price": 80.87,
    "prev": 80.93,
-   "chg_pct": -0.111
+   "chg_pct": -0.074
   },
   "gold": {
-   "price": 3606.3999,
+   "price": 3611.2,
    "prev": 3646.7,
-   "chg_pct": -1.105
+   "chg_pct": -0.973
   },
   "usdinr": {
-   "price": 93.495,
+   "price": 93.48,
    "prev": 92.849,
-   "chg_pct": 0.696
+   "chg_pct": 0.68
   },
   "dxy": {
-   "price": 106.419,
+   "price": 106.39,
    "prev": 106.06,
-   "chg_pct": 0.338
+   "chg_pct": 0.311
   },
   "us10y": {
-   "price": 5.028,
+   "price": 5.021,
    "prev": 5.028,
-   "chg_pct": 0.0
+   "chg_pct": -0.139
   },
   "vix": {
    "price": 12.945,
@@ -237,17 +237,17 @@
     "score": 0.33
    },
    {
+    "title": "India Nifty Looks to Beat Odds for 11th Straight Year of Gains - Bloomberg.com",
+    "source": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjJycXZIMFlpRlNjcldQNzhGS0Z2dmJpWkNpWXUxa0FtODlIbXdXajJQd2syOWpiOWYzX0RMT2NiaVhwSDlfVk5SQ0FuQU8zazJudnJoVjNBU1Jvck9zNGEyTnJCYS1rN3UzbXZSQm9JVUxBVUhCZURORGNSR1hUSFZ0UldfUDMtMVhIX3VfakhaY2dRa1RnOFM1NzlHUC1QNm1JaTB2aE43ekY0eU9qNThSYW9LWUJGV2xB?oc=5",
+    "date": "Mon, 28 Dec 2026 13:15:25 GMT",
+    "score": 1.0
+   },
+   {
     "title": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400 - The Hindu",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVDd0anQzcnNaZHlORjExX1JuYkhCUDFaQV9fTmt2WmtUczg3V3FSbnFQLWtUM0lRNXNxWFdlNUZsXzdBdWZTYzFQZXJKMFRhdktzN3JyMS1TcnlmQ0F0Szc1M3hLYmJJRmdtaEUyQlhwM1NJaHNNYUJ2NkY0R1oyNUlDemtOekt5MTYtaTBEZkd4NWpjaGtvR1F2SGpVcUZQN2ZnRXNyNkdPNjY3U1B6dWhmLVpIOEQ1VXlmcS1Oa0VtaS0xQkJYOEs5d1Y2V01EMnZZOG1pWlNxQmhKd2hB0gHmAUFVX3lxTE5DaXNYR3ptTHp1UjlHUjNEa1RlT090RDB4MmRUZVJwblVGcDVqRXBqQUpveDlhaTZoS0dIX3UyckhOeUt1MlFuMDRaeW1PVGxsMEVEV0xZQXgxVEIwN2lIX0lIX3cxYXMydjUybk9VQUpZMWtlaHU1eFc2NnhYUWo2RERVVEVzNnB1WjJNdGlqRzdxUDJmcnNuSGNwR2NEN3BUX3Izb2NTNXJ5OXhmWEdCcFFlOEo1M1Y3NXJHU1EwTVFCLWNHX2o2dk8ycThwbWpvaTJsbXZyY2NPV0F5TThTLTlYUjNn?oc=5",
     "date": "Mon, 28 Dec 2026 11:13:30 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "India Nifty Looks to Beat Odds for 11th Straight Year of Gains - Bloomberg.com",
-    "source": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjJycXZIMFlpRlNjcldQNzhGS0Z2dmJpWkNpWXUxa0FtODlIbXdXajJQd2syOWpiOWYzX0RMT2NiaVhwSDlfVk5SQ0FuQU8zazJudnJoVjNBU1Jvck9zNGEyTnJCYS1rN3UzbXZSQm9JVUxBVUhCZURORGNSR1hUSFZ0UldfUDMtMVhIX3VfakhaY2dRa1RnOFM1NzlHUC1QNm1JaTB2aE43ekY0eU9qNThSYW9LWUJGV2xB?oc=5",
-    "date": "Mon, 28 Dec 2026 11:45:25 GMT",
     "score": 1.0
    },
    {
@@ -258,6 +258,20 @@
     "score": 0.5
    },
    {
+    "title": "Sensex Rises 340 Points, Nifty Reclaims 25,350 As Markets Recover From Early Losses - TradingView",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTNBMGZzdHU4YzZXWGJ6eXhhcHN0YmFFaGdKTW9Nc3NTZnF0OURSVDZFYy11LTRQQS1BcHpzNmI2VmRqUGF6cTU4QTA0T3RENW5jU0FYM0JiVlAxMzlFZW5EQTVFd18tUlBUQnZNZXg3LS1xbC01YVRCYUpqdjk5ekgzVXJ3VVBIcFdaT0FBYldCdzBIWkJiRTVnRHZtNFdzWHFJLTQxM3d5LXE0RGRjN0lKV1d2ejNpNTJLX0NkdWRfa1c4ZjhBd3lpTHh2TEtYZ0FyTU5n?oc=5",
+    "date": "Mon, 28 Dec 2026 13:02:45 GMT",
+    "score": 0.33
+   },
+   {
+    "title": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&O expiry? Check expert view - Livemint",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcHFQMkExLW01Y0VMQWFFSjVzbUM0TzM2bHRQWnBXaXRpaHBmX2E1WXlMN1dGNV9scXItNXdqVnRkQlNEQzI3blBJSWpablliRnZiOHozWUtlMjBJQUxfaV9TS0kyR2JzYllrWTUtV0JKSi02WWMydlVwUWowM0M3UVVVVnR2ak4xSjQ0RFhaVHk0cmVVNnNXMGtGVmVDRldLbWFvN1FfWUF2Q1c3VFozbnRCNmhxMU5WY3djRVNvcHdLY0pFdlFvY04xTGRSRHBCalU5cE43QnA0M3ZpZDBLUmZaZjVjNHQxcHBiSGFRZnBkV1pSZFU1SUtReVY4SXJ3RkVIaXM0RktoWnBUOS01QXlHONIBmAJBVV95cUxQTFBnU01FcmlxazBDZmdua0pCUG5MZW4wS2hOQUlyc2NxUVpIRy12YkpyQnQzYUx0LUI2eXpHX0RsUC1TRUotUEFiZFBPcEczTURpeUZ3ekJ2TzVIdFlFRTBBNVZzTjRGT0RxOTM3UFpoWm5GY09xMzVTblV2QXRyS2pkLU1PblZGajVOd0tCU2FtLXR3XzRKMFE4WlVsVEJDY0FmekJWSTFobWxINFE2cEVWZi1WdXQ5eFhtSTZ3RVh0NmIxWDVzWnE5R2tHNjFKaXFod0d6Z2c5VXZEQ25oLTBaWWN3UVloejRfVE5lMVRDYXFSaUNEZDlEcHRFUFA4ZGItX19VRENSUGRZR3lRRmRzWE92ZS1h?oc=5",
+    "date": "Mon, 28 Dec 2026 12:25:28 GMT",
+    "score": 0.0
+   },
+   {
     "title": "Sensex, Nifty end at day's highs after sharp recovery: 5 reasons behind today's market rally - CNBC TV18 - LinkedIn",
     "source": "LinkedIn",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWxpcGc4R3BqcmVQVlJhOWF6RTEyby1zQ0l1MlNQMGR1aUNFNHoxNlB0NTRMSGdUa2lQN2pHWnVWX1J1QWJuRlI5TUtCWk9ZMUg3SnM0T0ZORHZIUTNydjMtaGV2SWo4RC1qSHR4OGk3M2YxV0JzY1FHNEFiX2ozUGJiNGJoRVV4ZVBiWEw4V1hxZi02ck56bHNCYXhBTl9BaHlsSkdidHVsOS1CTHB1VDFad3U1V3JU?oc=5",
@@ -265,32 +279,11 @@
     "score": 1.0
    },
    {
-    "title": "Nifty 50 poised for new highs in 2027, says Motilal Oswal; check brokerage's top 10 picks for next year - TradingView",
-    "source": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONzFOQ0wzM3lERGw5eUJFcmNsRFRsY3pPeWd4TjRLQWlYbVpXcHUyVVVXYTFDaE0yOUE2LXlpMFVBRGdrNjQya2FHQ2lCZjk2dGZMWDVoYUF1M01yVTJrR25CRjNGdmt4WXpFN2RhRlRyeE93WmFrWHUzLUNCRDZ5dnc4cXRRYUloaDJobmdjNmFOX3B0WVNmeDh1S2UxdzFuYjRiT3p2bWItMmZZTDJkMHFveXozUEpWWFVFTk1rUzFmbDZVZVNxX2RiNnh4MHZnbTRIR1ZpQ212RWMzdGNFc0JlRnByZzNHTkM1OExLdFluRnBjckVZ?oc=5",
-    "date": "Mon, 28 Dec 2026 12:19:46 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Nifty Prediction Today – December 28, 2026: Nifty futures: Rebound offers hope for bulls - BusinessLine",
-    "source": "BusinessLine",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQa3VvUHFlSWhMOFpEVFFMS2dDU0FKaFQ3NGJfSXhJaFd4R18wbXVPTHhFa3o2UmttZUJqRXVPb0Yxc3pNaUJtQ3FiSk5zYk95V3pNa2JYT1M2cHZDUjk3cW80MnBtN2ZWbTRzWG9BcHRzdjdiNUF2VnA2LUtnUHRZd1MyMHE1TFF3VjhRVDNoUElDd2gxbWpQbmNmTlVwSTUtOXhuSlMxcHEteU9ySE5sT2RaN2lzRkRjbkloQ0lvU09aUTNueVVnUEZheUNkN2RfSVpJVmNDNjExT1lQYmptUUZWbWc4Y0ExMDRzOWw1WG5uU0JXTFY0TV9RUlczQdIBhAJBVV95cUxQSUNrZ2pUdnFKSHVNS0dHQWoyb21JZnZfVWlUbmM5NDN0N2R3TmFsaTlNU0VjSVFueUszRmVLYUk0WDNFYk9oTDE0WGZQbDdSWEFqbjVWazJCTk5teVZUeDRqQ1dsMVp3QkpOUU5pOC1MZk5FV1UxcksxUkpLTW9YYUNMR1VXSzg3c1lTYlhsLXF2aHYycm0yZWREM0tIQ25YWm5kcHFmdGM3MHVGLXZhRFkyZzEzX2thQ3NtdHhPMTF6bE5LRnR4cEFYXzd5VnZvbk9GWS1Lemt3UlZOM1B2enNhS0FfbFpadFpKX0s2azhqV29jdGJGM0tkR2FGMUlyYmk5Tw?oc=5",
-    "date": "Mon, 28 Dec 2026 05:29:11 GMT",
-    "score": 1.0
-   },
-   {
-    "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUQzSUx2bEVfV0NuOXJQT2ZtM0owaGhHM0dyUERqUDctc2NadkdkbzJSUmZkSUJMZkVJS2wyd0FqVlh6ZjM0TkFCc1RfVVRHek9Ld2ZyYUJfbi1udEI5aDNRSF9zd2RadjMzcS1FRF9aYTh3V0NKUDloRTZya1NuTWlhcDFkTnp6UC1nZEFaVjRhcURmSnIxeDBFYjA3b3lfVG5WRk9BeV9jUmFVWUlwSnJqM1hJT2dsc1RJRXZvVWJMc2pDU1EtY2JlVEh6YmFWT2I3QmUtcHRlZUlWWWlxT2ZDZUZMMDQ1UVZGVC1PU3RwLWwyVzNBZ2U0WFdUNnpLOHVoc9IBigJBVV95cUxNQmpqYUx5Y283YThHbFVFeUtWYnZXMUJpNWVZYmZlUzIxeS10enVzWmhwZTRLUmJGX2xraVpfTldoVDdQcXBJN0lBN3hlN1lyVG9GLXowLTE1bDFGLVBvZW1iZ0Z0ZDRPRmROaTdySnQ2dEV1RDhhRXM3R0oycl92d1dqV3JBSDRLTEZoS2w2R09DdjBKRmdkanJ0QUJaYzA3UVotUWhjb1JMY3JzZEZpTXNNTVZLb05oeExKbzlNUV9jMnQzMzlxSkJVY0pQUThmZmROQTh2NkdYZWw0NlFkVUFYMzhWU3BCSU5pUU1JZW1LQWQ2eloxR2RCTmpNNXplLTFTUVVOMmwtUQ?oc=5",
-    "date": "Mon, 28 Dec 2026 01:21:11 GMT",
-    "score": 0.0
-   },
-   {
-    "title": "Sensex climbs 340 points in volatile session - Rediff.com",
-    "source": "Rediff.com",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUUNGeXZ3YmNwMlNKWnQyYnVVWUVWdUxJS0NiRzY5RGJsZHBKdzliTUJadTF1MjJLY1I5MzZ4TjZvNWh1YkRCa0tyYURJdk5HM3BVLWRpZXJoaGsyRkVSYzJxb3lzcy0wV3Y1YjhxcTg4bXpub3pTX2hwMWtwQzNxQ1lBZnZ3SFlDa0hjRmdrS3ljRjlBVW00M3o5VnZtUk5wUmZmdDJEQkZZV21TN24tWHBtNTZFZ0xWVllYdjNpVkM3NGNoVTBv?oc=5",
-    "date": "Mon, 28 Dec 2026 11:30:12 GMT",
-    "score": 1.0
+    "title": "Sensex, Nifty Close in Green Despite Global Market Weakness - Moneylife",
+    "source": "Moneylife",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnVKRGVYN2E2QVR2SzRGV1JpVDRicVZJS3hmem9ZdjlxajFuYkY3SlF0dTYwel9tSFZUWXhLei1BZHpYR2pfVW96UU1jdWN4NVJRNG5nTGdjSnlCWUhzMUt2Rk8wUDduUXhDN2w0X2t1V3dJaVpPc2hMZkJRQURldmJaRGdMYk5qcUdNel85TVlMRGZUZXlvdldDbnR2c2RaTEFuUA?oc=5",
+    "date": "Mon, 28 Dec 2026 12:52:21 GMT",
+    "score": -1.0
    },
    {
     "title": "Market Midday, 28 December 2026: BSE Sensex and Nifty 50 Pare Early Losses; Move into Positive Territory - Kotak Neo",
@@ -300,21 +293,28 @@
     "score": 0.0
    },
    {
-    "title": "Max Healthcare, Dr Reddy's Labs, Tata Consumer, Shriram Finance top gainers and losers on Nifty and Sensex - The Economic Times",
-    "source": "The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPM3FDVUxEeG9qNjlZY01uS0ZBSnVFVkpNMTFXZVJnMTNwYnExanlqeHlIYjZWTWtwWUwzQ3djT3U4MjRNcUlBQzJ5ZXVpVkFLMXoxZzR5SkFlSFV5TjZ6RVJBVm40ZktCRGs4N3Eya2kxOGctaVdBMTVBbGg5dFBlVWN0aERTU1BPclJFeHpDd0phY1U5N0NEdDlYOGZzRkI3dXEyTG03MmxoTkdzOEpERU1SZk5fU0NDbXRLbzdIakExSlVucXNJZlc0QjB2ZTJZaW05Rk5TaHpHNEE3elJjeHdaUjZVX3BfcXRMTERiUW1HZGEtT3puSGgxYmhtektGQlE5UHdFSWtENlVSNGhLdUNPYTXSAZoCQVVfeXFMTV81T25WTHgzRXR5TlZZNVVZTEMtMDJiQnlJRG5YV3FUOUE2d0ZvUG5Tb1k3bzFwclFaaExzdU1FaGFYbUhqYUd6dkdFQXpqc0VzdzlWWTYtS0djaHN5c0pGQUJzUGVZdks3czM3UE84TGlVMUlGV1NpZDkyeWtRdnpHVWVzUHF4RW9NV0RTNDluNDI3Tjh0em9UQnhIc3Nmb29MeEt6NVVGNV9pNXdQNTgxdWxOYVZRd1NmRGdvN3Vsb29taEdoWVU1MW9HVXVoVFg1RExoS2JwQWJWUXZkbGlGVHFzMG9RNU4wVUgtWGFzdzIyTDY0RjcwLUhPZjAtY21LMkp0d1pJYUJHRHN5QUpnb1Y4VnZ5UUdB?oc=5",
-    "date": "Mon, 28 Dec 2026 11:14:38 GMT",
-    "score": 1.0
+    "title": "Budget, Q3 earnings to set market direction in 2027 as Nifty heads for near-flat 2026 close: Axis Direct's H.. - bfsi.economictimes.indiatimes.com",
+    "source": "bfsi.economictimes.indiatimes.com",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRnFnWmhOS2l3Q1RhRUEyLVBwQUVHN0tqeklMOVl2SDl6YXhnUVJNT29mTWdzQ1dhNzVHNzRKamYxMk5PRnZvUkdqWlpaQ3IxdHRvcDdBSEMyTzEwdFlaUVI2YkJRaDBlOUJORWFJTjRDRk54YzV3U08wNzJ4azE5ZE5rbVdBdlBfa0JZNjZ5dVV4MDhKNVh1dGZmYl9uLXl6VVVoMEVvNUtVV3NFYWxNRTJPbVZiWDhKLVBrVVUxR1drYUM3UGlrTGFlRUljb0VPNi1YVjdUNVdKbjJBV3BfX1ItWXNrOW9iRXlEN3g2ZXBRTi1FamtsSWp1clpCRXZzTGhFcU9R0gGLAkFVX3lxTE9IcjJuOTZSbVhEX1dlNVVyVFZMaWViY2JXV1RZanZ0a0cwWGVLVUNnaHdLTDg4Ml9xUlFOajRUUGdzYUUtYmZGZ2JSNmRzUFZtS0I4SXFmeHhWQXBva2liXzR4NFlpdVNCNkNWbS1BUmV6MGVEX2VnMWQ5RHNOYTJlM2RIM1BIcmR2LXlFS3h3SWtqZTU0eGg3cVpXV2RtYUNETnUwX3RBbHl4RDZpR1I3RkM0aGdKU2RpbVpwbDlEYjRBSE85RElKck1wMXNEQkJtX3ZQWFBqUUI4U2taRDRtU2RxdzRIOXpvTU9pbno4VE5aVHl1LUhDVDU5TGN3ZVNLX05IWVpVMkEySQ?oc=5",
+    "date": "Mon, 28 Dec 2026 13:27:45 GMT",
+    "score": 0.0
    },
    {
-    "title": "Technical View: Key resistance for Nifty lies at 25,600 with support at 25,200, say analysts - Moneycontrol.com",
-    "source": "Moneycontrol.com",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPenZLYW1DdTlQM0Vxblg5YVQ5a3V3SFRUb2pjbGJpR2NkeHBzRkF4cS1xd0JDVWZPRmt1UlcyaFZFNUZEd2licjR1ZHZIVEdfalhickxsQWg1NkpNNkM5RnhoWTlfMWNYa042ZWUtYVgtY0JkbU5GaGl1OUV0d20wOVhJOVZkSTJINmdBTjZ4V0Jnb0xqdnduV2lGNjluWTZjanhmRTByZGozVUJyeVRxYllsMVcyQ2p3SnhQdWQ1MXg2Z0FnZE1XMDFLMU1SbkxraTlMdktvanU0akFTbGhvX1dycm5Ma081TzdB0gHwAUFVX3lxTE9KZFdkcU1nUU1JbWNVM1hxcU5xb1pId0dnNzFaQWVpelk5MjVacTRqZFR2UEVTS1ptdzJqQU1TQ05sbnFtQzY1US1jX0liMkJSMTB1bF9lWTEwV3pENG9tU05mU2poQmNjdVIwQ3dMdmdJanFEajR1bzdvQjNabTh3alc2ZU91eUxCOEI5V28xRk5YTDZRbEk4eXY3ckZWU0dXRUdoX0lCOHVScmE1TnY3YW4yb0xXMDNEdUU5WUtKSHFOZjdyZ0JYaFVzZ1VuWlNVMzdYUnBjc3ZEc0tiLXlhbEdkX0JxeHVkSThRc0JiRA?oc=5",
-    "date": "Mon, 28 Dec 2026 11:31:32 GMT",
+    "title": "Nifty 50 poised for new highs in 2027, says Motilal Oswal; check brokerage's top 10 picks for next year - TradingView",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONzFOQ0wzM3lERGw5eUJFcmNsRFRsY3pPeWd4TjRLQWlYbVpXcHUyVVVXYTFDaE0yOUE2LXlpMFVBRGdrNjQya2FHQ2lCZjk2dGZMWDVoYUF1M01yVTJrR25CRjNGdmt4WXpFN2RhRlRyeE93WmFrWHUzLUNCRDZ5dnc4cXRRYUloaDJobmdjNmFOX3B0WVNmeDh1S2UxdzFuYjRiT3p2bWItMmZZTDJkMHFveXozUEpWWFVFTk1rUzFmbDZVZVNxX2RiNnh4MHZnbTRIR1ZpQ212RWMzdGNFc0JlRnByZzNHTkM1OExLdFluRnBjckVZ?oc=5",
+    "date": "Mon, 28 Dec 2026 12:19:46 GMT",
+    "score": 0.0
+   },
+   {
+    "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUQzSUx2bEVfV0NuOXJQT2ZtM0owaGhHM0dyUERqUDctc2NadkdkbzJSUmZkSUJMZkVJS2wyd0FqVlh6ZjM0TkFCc1RfVVRHek9Ld2ZyYUJfbi1udEI5aDNRSF9zd2RadjMzcS1FRF9aYTh3V0NKUDloRTZya1NuTWlhcDFkTnp6UC1nZEFaVjRhcURmSnIxeDBFYjA3b3lfVG5WRk9BeV9jUmFVWUlwSnJqM1hJT2dsc1RJRXZvVWJMc2pDU1EtY2JlVEh6YmFWT2I3QmUtcHRlZUlWWWlxT2ZDZUZMMDQ1UVZGVC1PU3RwLWwyVzNBZ2U0WFdUNnpLOHVoc9IBigJBVV95cUxNQmpqYUx5Y283YThHbFVFeUtWYnZXMUJpNWVZYmZlUzIxeS10enVzWmhwZTRLUmJGX2xraVpfTldoVDdQcXBJN0lBN3hlN1lyVG9GLXowLTE1bDFGLVBvZW1iZ0Z0ZDRPRmROaTdySnQ2dEV1RDhhRXM3R0oycl92d1dqV3JBSDRLTEZoS2w2R09DdjBKRmdkanJ0QUJaYzA3UVotUWhjb1JMY3JzZEZpTXNNTVZLb05oeExKbzlNUV9jMnQzMzlxSkJVY0pQUThmZmROQTh2NkdYZWw0NlFkVUFYMzhWU3BCSU5pUU1JZW1LQWQ2eloxR2RCTmpNNXplLTFTUVVOMmwtUQ?oc=5",
+    "date": "Mon, 28 Dec 2026 01:21:11 GMT",
     "score": 0.0
    }
   ],
-  "india_score": 0.569,
+  "india_score": 0.263,
   "global": [
    {
     "title": "Profiting From Wild Swings in Asian Markets - WSJ",
@@ -345,18 +345,18 @@
     "score": 0.0
    },
    {
-    "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
-    "source": "Rediff MoneyWiz",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWRmb3hYUmNLVzItM3lNVjl2ekhYVW96UUttdjJCMkdvYmwxWGhtWWdYMUg0U1hMU2RPbUVYb3lENkVXdE5maDZFbTdGMkdRUUdoT2ZLckJ2V1NpMGdqR3FqZXh4V084cm5rTkVPa2NhQUVjN3dQdFZnMlA2RzJhQnpSLWViRndCaVpjYWhNTmVqSmtnSlJnd3ZCeXktSDV2UFHSAacBQVVfeXFMTTJ0REhDMHJ5Qnl6dzNIbE9Tbk1LY1ZTaFJGTVUyWS10QnV6ZVYzNEtQNDJYWmF2d003dGo1OE9GTVRSSkxBeE0xRmpjN0F0SUl3ZTl1c3g2d21Yc2gwN2xYekw1VG1uaTZ1X0VHY2JOQXBLZ1hTZ0JVNVgzSnE5UGlXY05adFBIMGhkeEktejRMWV90QjAxVnR2czd3MVFUN0hJTUNKd00?oc=5",
-    "date": "Mon, 28 Dec 2026 07:42:11 GMT",
-    "score": 1.0
-   },
-   {
     "title": "Crude oil prices may slide in 2027 as supply exceeds demand: Dinesh Somani - CNBC TV18",
     "source": "CNBC TV18",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0xZZXE0NGVIdElCT0lZNkRRTWpGeF9zVE16V2pGS3pEZG1aYjc0U0Z5VDlkbnZLcEI5WUxoOGUtaXFjLVMxUDItVmFhcGdsVlpLVkJjUXd3YkVucnI2RkVfYVctTldGUGFWNU5VN3VNM0EzS3Bac1g5SGlSSnA3Y3pRT1BlN0NaY1ZJNEJpMl9RTmt3ckxWWnVWUk1pWHNYTVdNYUoxZkhFSThXY1ZjTW94ZFR0U1nSAbwBQVVfeXFMUGRReEVicDJRRzNUODktN3F4MlB3cEZnWDlVYTlpVXlHampSTXl6VTFGMzJrX0pWUDd4LUNsUVFOZzVYWlRfVjR1NmlIMTlHeW9uMnhqeGpvU3RKb3JFcTBOa1FYYmlPNkh6ZV8xZjBpRnFWVVZpTnJySF9KeEF5bjBNU0l3UG5ORFdKWmNmLW53SmtlZ3g0MVgzbUN2QmJ1Mnp6VDRlRkpVS3dwUHl2THNLRE1SWDNJRXdPRUM?oc=5",
     "date": "Mon, 28 Dec 2026 10:30:08 GMT",
     "score": -1.0
+   },
+   {
+    "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
+    "source": "Rediff MoneyWiz",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWRmb3hYUmNLVzItM3lNVjl2ekhYVW96UUttdjJCMkdvYmwxWGhtWWdYMUg0U1hMU2RPbUVYb3lENkVXdE5maDZFbTdGMkdRUUdoT2ZLckJ2V1NpMGdqR3FqZXh4V084cm5rTkVPa2NhQUVjN3dQdFZnMlA2RzJhQnpSLWViRndCaVpjYWhNTmVqSmtnSlJnd3ZCeXktSDV2UFHSAacBQVVfeXFMTTJ0REhDMHJ5Qnl6dzNIbE9Tbk1LY1ZTaFJGTVUyWS10QnV6ZVYzNEtQNDJYWmF2d003dGo1OE9GTVRSSkxBeE0xRmpjN0F0SUl3ZTl1c3g2d21Yc2gwN2xYekw1VG1uaTZ1X0VHY2JOQXBLZ1hTZ0JVNVgzSnE5UGlXY05adFBIMGhkeEktejRMWV90QjAxVnR2czd3MVFUN0hJTUNKd00?oc=5",
+    "date": "Mon, 28 Dec 2026 07:42:11 GMT",
+    "score": 1.0
    },
    {
     "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18",
@@ -366,10 +366,10 @@
     "score": 0.0
    },
    {
-    "title": "Jakarta Stocks Slip as US-China Chip Tensions Weigh on Asian Markets - Jakarta Globe",
-    "source": "Jakarta Globe",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTlNZVNITG9MQ2RIYlJlbU5nWFNOTEZDa2t2bVoxTkxLMzhlSjI4YUtCMmNoXzdoNm1FN0tyRkJVMGxZYzZGWThZR25UdXFuMm5Vc0xSb3RfMS1LbkxkcUVQQWNwQ1pWbnlqVlNDdHZiUHo5RlE4M2dUVkVQc2xXQmRMSlhzb2lSSmpMaEh4eThiUllLRVpDUy1pcnBvVXNtUkE?oc=5",
-    "date": "Mon, 28 Dec 2026 09:05:00 GMT",
+    "title": "8 Top Wall Street Predictions in 2026, and What to Watch for in 2027 - Business Insider",
+    "source": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWdZaVlRZWZTT0UwcmJwUUo2ZWRpWUFkN0Nqd1dJSjZOa0hqT05lNXZScHZmSkFVSEdVRElxN3RtblZua2EzelVSUjVHTjlIOUg5SGw2ZWo0SlFiLXlvemNINHBpM0Y0YTVRNnlTZ0xCN2VVU1p1aWc4RGN0OURETWQ0cVFFa2dOZmtWM3JaR2xGdmlPblllLWdXd2Etdw?oc=5",
+    "date": "Mon, 28 Dec 2026 10:15:00 GMT",
     "score": 0.0
    },
    {
@@ -380,10 +380,10 @@
     "score": 0.0
    },
    {
-    "title": "Oracles of Wall Street: The top market calls of 2026, and what to watch for in 2027 - Business Insider",
-    "source": "Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWdZaVlRZWZTT0UwcmJwUUo2ZWRpWUFkN0Nqd1dJSjZOa0hqT05lNXZScHZmSkFVSEdVRElxN3RtblZua2EzelVSUjVHTjlIOUg5SGw2ZWo0SlFiLXlvemNINHBpM0Y0YTVRNnlTZ0xCN2VVU1p1aWc4RGN0OURETWQ0cVFFa2dOZmtWM3JaR2xGdmlPblllLWdXd2Etdw?oc=5",
-    "date": "Mon, 28 Dec 2026 10:15:00 GMT",
+    "title": "Jakarta Stocks Slip as US-China Chip Tensions Weigh on Asian Markets - Jakarta Globe",
+    "source": "Jakarta Globe",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTlNZVNITG9MQ2RIYlJlbU5nWFNOTEZDa2t2bVoxTkxLMzhlSjI4YUtCMmNoXzdoNm1FN0tyRkJVMGxZYzZGWThZR25UdXFuMm5Vc0xSb3RfMS1LbkxkcUVQQWNwQ1pWbnlqVlNDdHZiUHo5RlE4M2dUVkVQc2xXQmRMSlhzb2lSSmpMaEh4eThiUllLRVpDUy1pcnBvVXNtUkE?oc=5",
+    "date": "Mon, 28 Dec 2026 09:05:00 GMT",
     "score": 0.0
    },
    {
@@ -394,16 +394,16 @@
     "score": 0.0
    },
    {
-    "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
-    "source": "Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
-    "date": "Mon, 28 Dec 2026 04:02:30 GMT",
+    "title": "MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade - alivenews.co.in",
+    "source": "alivenews.co.in",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVg1Z1RVU3E2aW00WEc4MTNpWk5TOUc3OFlYdUZ0SUJxZkpqTF9BMDNFcXVtanB1dHdGaF9Ua0pONU5HMzNDdzJHODg4eEQ2Sk9TR1ZUbVBOOHg3MTVVN0ZLRG1JaTg1MThfcEI3Qml5V0h0b1lzbmFOS0VBeTk3SA?oc=5",
+    "date": "Mon, 28 Dec 2026 13:18:37 GMT",
     "score": 0.0
    }
   ],
   "global_score": 0.0
  },
- "updated": "2026-12-28T12:47:14+00:00",
+ "updated": "2026-12-28T14:27:20+00:00",
  "errors": [
   "option chain nifty: HTTP Error 404: Not Found",
   "option chain banknifty: HTTP Error 404: Not Found"
